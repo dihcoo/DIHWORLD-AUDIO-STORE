@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Your DIHWorld Audio Account</title>
+<meta name="robots" content="noindex">
+<meta name="dih-api" content="https://api.dihworldaudio.com">
+<link rel="icon" href="../assets/images/dihworld-audio-logo.jpg">
+<link rel="stylesheet" href="../assets/css/pages.css">
+</head>
+<body>
+<a class="close-x" href="../" aria-label="Close">&times;</a>
+<main class="page">
+  <div class="brand">DIHWorld Audio</div>
+  <h1>Your account</h1>
+  <p class="muted" id="who">Sign in with your e-mail. No password needed.</p>
+
+  <section id="signin" class="card">
+    <form id="f">
+      <label for="email">E-mail used at checkout</label>
+      <input id="email" type="email" autocomplete="email" required placeholder="you@example.com" style="margin:8px 0 12px">
+      <button type="submit">Send sign-in link</button>
+    </form>
+    <div id="sent" class="msg hidden">Check your inbox for a sign-in link. It works once and expires in 15 minutes.</div>
+  </section>
+
+  <section id="app" class="hidden">
+    <div class="tabs">
+      <button data-tab="dl" class="on">My downloads</button>
+      <button data-tab="strips">My strips</button>
+      <button data-tab="machines">My computers</button>
+      <button id="out" class="secondary">Sign out</button>
+    </div>
+    <div id="tab-dl" class="card"><h2 style="margin-top:0">Installers</h2><div id="dl"></div>
+      <p class="muted">Install with your DAW closed, then rescan plug-ins.</p></div>
+    <div id="tab-strips" class="card hidden"><h2 style="margin-top:0">Channel strips</h2>
+      <p class="muted">Strips unlock when you own (or subscribe to) every plug-in on them. Trial strips download one at a time.</p>
+      <div style="margin:8px 0 12px"><button id="allstrips">Download all unlocked strips</button></div>
+      <div id="strips"></div></div>
+    <div id="tab-machines" class="card hidden"><h2 style="margin-top:0">Activated computers</h2><div id="machines"></div>
+      <p class="muted">Deactivate a computer here to free a seat for a new one.</p></div>
+  </section>
+  <p class="muted">Questions: <a href="mailto:info@dihworld.com">info@dihworld.com</a> · <a href="../legal/refunds.html">Refunds</a> · <a href="../legal/terms.html">Terms</a> · <a href="../legal/privacy.html">Privacy</a></p>
+</main>
+<script>
+(() => {
+  const API = document.querySelector('meta[name="dih-api"]').content.replace(/\/$/, '');
+  const $ = s => document.querySelector(s);
+  let session = null;
+  try { session = localStorage.getItem('dih_session'); } catch (e) {}
+  const save = v => { try { v ? localStorage.setItem('dih_session', v) : localStorage.removeItem('dih_session'); } catch (e) {} };
+  const call = async (path, body) => {
+    const r = await fetch(API + path, { method: body ? 'POST' : 'GET',
+      headers: { 'Content-Type': 'application/json', ...(session ? { Authorization: 'Bearer ' + session } : {}) },
+      body: body ? JSON.stringify(body) : undefined });
+    const j = await r.json().catch(() => ({}));
+    if (r.status === 401) { save(null); session = null; show(); }
+    if (!r.ok) throw new Error(j.error || 'Request failed');
+    return j;
+  };
+  const esc = s => String(s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+  const err = (el, e) => { el.innerHTML = '<div class="msg">' + esc(e.message) + '</div>'; };
+
+  $('#f').addEventListener('submit', async ev => {
+    ev.preventDefault();
+    try { await call('/auth/magic-link', { email: $('#email').value }); $('#sent').classList.remove('hidden'); }
+    catch (e) { $('#sent').textContent = e.message; $('#sent').classList.remove('hidden'); }
+  });
+  $('#out').addEventListener('click', () => { save(null); session = null; show(); });
+  document.querySelectorAll('[data-tab]').forEach(b => b.addEventListener('click', () => {
+    document.querySelectorAll('[data-tab]').forEach(x => x.classList.toggle('on', x === b));
+    ['dl', 'strips', 'machines'].forEach(t => $('#tab-' + t).classList.toggle('hidden', t !== b.dataset.tab));
+  }));
+
+  async function loadDownloads() {
+    const el = $('#dl');
+    try {
+      const list = await call('/downloads/installers');
+      if (!list.length) { el.innerHTML = '<p>No products on this account yet. <a href="../#pricing">See plans and bundles</a>.</p>'; return; }
+      el.innerHTML = list.map(x => `<div class="row"><span>${esc(x.sku.replace(/^DIH-/, '').replace(/-/g, ' '))}</span>` +
+        (x.available ? `<button data-sku="${esc(x.sku)}">Download</button>` : '<span class="tag">Preparing</span>') + '</div>').join('');
+      el.querySelectorAll('[data-sku]').forEach(b => b.addEventListener('click', async () => {
+        b.disabled = true;
+        try { const r = await call('/downloads/installer', { sku: b.dataset.sku }); location.href = API + '/dl/installer?t=' + encodeURIComponent(r.token); }
+        catch (e) { alert(e.message); } finally { b.disabled = false; }
+      }));
+    } catch (e) { err(el, e); }
+  }
+  async function loadStrips() {
+    const el = $('#strips');
+    try {
+      const list = await call('/strips');
+      el.innerHTML = list.map(s => `<div class="row"><span>${esc(s.name)} <span class="muted">${esc(s.pack)}</span></span>` +
+        (s.state === 'unlocked' ? `<button class="secondary" data-strip="${esc(s.name)}">Download</button>`
+          : `<span class="tag locked" title="Needs: ${esc(s.missing.join(', '))}">Needs ${esc(s.missing.length)} more</span>`) + '</div>').join('');
+      el.querySelectorAll('[data-strip]').forEach(b => b.addEventListener('click', () => getStrips([b.dataset.strip], false)));
+    } catch (e) { err(el, e); }
+  }
+  async function getStrips(names, bulk) {
+    try {
+      const r = await call(bulk ? '/strips/download-all' : '/strips/download', bulk ? {} : { strips: names });
+      if (!r.token) { alert('Nothing to download: ' + Object.values(r.refused || {}).join('; ')); return; }
+      location.href = API + '/dl?t=' + encodeURIComponent(r.token);
+    } catch (e) { alert(e.message); }
+  }
+  $('#allstrips').addEventListener('click', () => getStrips(null, true));
+  async function loadMachines() {
+    const el = $('#machines');
+    try {
+      const list = await call('/license/machines');
+      el.innerHTML = list.length ? list.map(m => `<div class="row"><span>${esc(m.instance_name)} <span class="muted">last check ${esc((m.last_check || '').slice(0, 10))}</span></span>` +
+        `<button class="secondary" data-iid="${esc(m.instance_id)}">Deactivate</button></div>`).join('') : '<p>No computers activated yet.</p>';
+      el.querySelectorAll('[data-iid]').forEach(b => b.addEventListener('click', async () => {
+        if (!confirm('Deactivate this computer?')) return;
+        try { await call('/license/deactivate', { instance_id: b.dataset.iid }); loadMachines(); } catch (e) { alert(e.message); }
+      }));
+    } catch (e) { err(el, e); }
+  }
+  async function show() {
+    const on = !!session;
+    $('#signin').classList.toggle('hidden', on); $('#app').classList.toggle('hidden', !on);
+    if (!on) { $('#who').textContent = 'Sign in with your e-mail. No password needed.'; return; }
+    try { const me = await call('/me'); $('#who').textContent = 'Signed in as ' + me.email; } catch (e) { return; }
+    loadDownloads(); loadStrips(); loadMachines();
+  }
+  (async () => {
+    const t = new URLSearchParams(location.search).get('signin');
+    if (t) {
+      history.replaceState(null, '', location.pathname);
+      try { const r = await call('/auth/verify', { token: t }); session = r.session; save(session); }
+      catch (e) { $('#sent').textContent = e.message + '. Request a new link.'; $('#sent').classList.remove('hidden'); }
+    }
+    show();
+  })();
+})();
+</script>
+</body>
+</html>

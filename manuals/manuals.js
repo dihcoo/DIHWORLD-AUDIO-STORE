@@ -245,8 +245,17 @@ fetch("plugin-data.json?v=20261005-ai-presets-r4")
     [...new Set(plugins.map((plugin) => plugin.family))].forEach((family) => {
       familyFilter.insertAdjacentHTML("beforeend", `<option value="${family}">${escapeHtml(familyLabel(family))}</option>`);
     });
-    const requested = new URLSearchParams(window.location.search).get("plugin");
+    const params = new URLSearchParams(window.location.search);
+    const requested = params.get("plugin");
+    const requestedChapter = params.get("chapter");
     setPlugin(requested || "DEPTH_IMPACT_HYBRID_X", false);
+    // The "?" button inside each plugin's editor appends &chapter=documents
+    // so the user lands directly on the user-manual card instead of the
+    // overview description. Chapters that don't match are ignored.
+    if (requestedChapter && chapters.some(([id]) => id === requestedChapter)) {
+      activeChapter = requestedChapter;
+      renderManual();
+    }
   })
   .catch(() => {
     resultCount.textContent = "The manual data could not be loaded.";
