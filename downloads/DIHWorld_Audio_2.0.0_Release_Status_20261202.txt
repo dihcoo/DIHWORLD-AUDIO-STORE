@@ -1,0 +1,12 @@
+DIHWorld Audio 2.0.0 — Release Status
+Verified: 2026-12-02
+
+The Complete Collection includes 42 audio plug-ins, DIH Control Hub and DIH Routing Studio, all version 2.0.0. The 42 audio plug-ins and Routing Studio include Audio Unit and VST3 formats. Control Hub is a MIDI Audio Unit.
+
+The individual PKG and DMG installers and the Complete Collection PKG and DMG are Developer ID signed, Apple notarized and stapled. The Complete Collection was installed and its installed signatures verified on 2026-12-02. DAW scanning and user inspection are separate steps.
+
+3-5-7 series: Cathedral, SacredVerb and TRIPLER.
+3-6-9 series: DEBO and DrumKrushGlue.
+These are series names; each plug-in version is 2.0.0.
+
+Customer accounts and entitled downloads are not yet live. Installers are held in protected storage; this page does not provide public installer downloads.

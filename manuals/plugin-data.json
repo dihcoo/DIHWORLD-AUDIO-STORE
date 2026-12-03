@@ -3,11 +3,10 @@
     "id": "GOLD",
     "name": "GOLD",
     "family": "VOCAL_MIC_SOURCE",
-    "version": "1.0.1",
+    "version": "2.0.0",
     "formats": [
       "AU",
-      "VST3",
-      "Standalone"
+      "VST3"
     ],
     "placement": "Insert Safe",
     "placementNote": "Creative mic-color stage after a level-matched reference comparison; use only when deliberate harmonic character is wanted.",
@@ -97,7 +96,7 @@
     "id": "SILVER",
     "name": "SILVER",
     "family": "VOCAL_MIC_SOURCE",
-    "version": "1.0.1",
+    "version": "2.0.0",
     "formats": [
       "AU",
       "VST3"
@@ -263,7 +262,7 @@
     "id": "WPR",
     "name": "WPR",
     "family": "VOCAL_MIC_SOURCE",
-    "version": "1.0.1",
+    "version": "2.0.0",
     "formats": [
       "AU",
       "VST3"
@@ -620,7 +619,7 @@
     "id": "AEGIS_NOVA",
     "name": "AEGIS_NOVA",
     "family": "VOCAL_MIC_SOURCE",
-    "version": "1.0.1",
+    "version": "2.0.0",
     "formats": [
       "AU",
       "VST3"
@@ -782,7 +781,7 @@
     "id": "TRIPLER",
     "name": "TRIPLER",
     "family": "VOCAL_MIC_SOURCE",
-    "version": "3.5.7",
+    "version": "2.0.0",
     "formats": [
       "AU",
       "VST3"
@@ -983,7 +982,7 @@
     "id": "EchoLocate",
     "name": "EchoLocate",
     "family": "VOCAL_MIC_SOURCE",
-    "version": "1.0.1",
+    "version": "2.0.0",
     "formats": [
       "AU",
       "VST3"
@@ -1154,11 +1153,10 @@
     "id": "ANUBIS",
     "name": "ANUBIS",
     "family": "DYNAMICS_GUARD",
-    "version": "1.0.1",
+    "version": "2.0.0",
     "formats": [
       "AU",
-      "VST3",
-      "Standalone"
+      "VST3"
     ],
     "placement": "Insert Safe",
     "placementNote": "guard/dynamics",
@@ -1310,11 +1308,10 @@
     "id": "OTIS",
     "name": "OTIS",
     "family": "DYNAMICS_GUARD",
-    "version": "1.0.1",
+    "version": "2.0.0",
     "formats": [
       "AU",
-      "VST3",
-      "Standalone"
+      "VST3"
     ],
     "placement": "Insert Safe",
     "placementNote": "dynamics support; secondary silver mastering-support dot",
@@ -1410,11 +1407,10 @@
     "id": "DEBO",
     "name": "DeBo",
     "family": "DYNAMICS_GUARD",
-    "version": "3.6.9",
+    "version": "2.0.0",
     "formats": [
       "AU",
-      "VST3",
-      "Standalone"
+      "VST3"
     ],
     "placement": "Insert Safe",
     "placementNote": "pressure-activated dynamics, aggressive drive, density, and controlled output",
@@ -1545,11 +1541,10 @@
     "id": "LOOKOUT",
     "name": "LookOut",
     "family": "DYNAMICS_GUARD",
-    "version": "1.0.1",
+    "version": "2.0.0",
     "formats": [
       "AU",
-      "VST3",
-      "Standalone"
+      "VST3"
     ],
     "placement": "Insert Safe",
     "placementNote": "dual-envelope transient/sustain shaper; Attack/Sustain directly move transient and sustain gain up to +/-18dB; Eye of Heru advisory guidance is secondary, not the primary function; cyan primary dot with green observation and silver mastering-support dots",
@@ -1645,7 +1640,7 @@
     "id": "MARIANA",
     "name": "MARIANA",
     "family": "BASS_LOW_END",
-    "version": "1.0.1",
+    "version": "2.0.0",
     "formats": [
       "AU",
       "VST3"
@@ -1747,7 +1742,7 @@
     "id": "MONOLITH",
     "name": "MONOLITH",
     "family": "BASS_LOW_END",
-    "version": "1.0.1",
+    "version": "2.0.0",
     "formats": [
       "AU",
       "VST3"
@@ -1901,7 +1896,7 @@
     "id": "DEPTH_BOOST_PRO",
     "name": "DEPTH_BOOST_PRO",
     "family": "BASS_LOW_END",
-    "version": "1.0.1",
+    "version": "2.0.0",
     "formats": [
       "AU",
       "VST3"
@@ -2053,7 +2048,7 @@
     "id": "NTRPL",
     "name": "NTRPL",
     "family": "BASS_LOW_END",
-    "version": "1.0.1",
+    "version": "2.0.0",
     "formats": [
       "AU",
       "VST3"
@@ -2235,11 +2230,10 @@
     "id": "DIH_DRUM_MORPHER",
     "name": "DIH Drum Morpher",
     "family": "DRUM_INSTRUMENT",
-    "version": "1.0.1",
+    "version": "2.0.0",
     "formats": [
       "AU",
-      "VST3",
-      "Standalone"
+      "VST3"
     ],
     "placement": "Creative Transform",
     "placementNote": "instrument/plugin generator",
@@ -2339,11 +2333,10 @@
     "id": "BALLPARK",
     "name": "Ballpark",
     "family": "DRUM_INSTRUMENT",
-    "version": "1.0.1",
+    "version": "2.0.0",
     "formats": [
       "AU",
-      "VST3",
-      "Standalone"
+      "VST3"
     ],
     "placement": "Creative Transform",
     "placementNote": "instrument/drum function",
@@ -2421,11 +2414,10 @@
     "id": "DRUMKRUSHGLUE",
     "name": "DrumKrushGlue",
     "family": "DRUM_INSTRUMENT",
-    "version": "3.6.9",
+    "version": "2.0.0",
     "formats": [
       "AU",
-      "VST3",
-      "Standalone"
+      "VST3"
     ],
     "placement": "Bus Preferred",
     "placementNote": "drum-family percussion adhesive; use on drum bus or parallel drum-impact return; secondary dynamics guard/cyan dot",
@@ -2508,7 +2500,7 @@
     "id": "APIS",
     "name": "APIS",
     "family": "COLOR_AMP_TAPE",
-    "version": "1.0.1",
+    "version": "2.0.0",
     "formats": [
       "AU",
       "VST3"
@@ -2594,11 +2586,10 @@
     "id": "PTAHTUBE",
     "name": "PTAHTUBE",
     "family": "COLOR_AMP_TAPE",
-    "version": "1.0.1",
+    "version": "2.0.0",
     "formats": [
       "AU",
-      "VST3",
-      "Standalone"
+      "VST3"
     ],
     "placement": "Insert Safe",
     "placementNote": "tube color; vocal clarity required",
@@ -2691,11 +2682,10 @@
     "id": "KHEPRI",
     "name": "Khepri",
     "family": "COLOR_AMP_TAPE",
-    "version": "1.0.1",
+    "version": "2.0.0",
     "formats": [
       "AU",
-      "VST3",
-      "Standalone"
+      "VST3"
     ],
     "placement": "Insert Safe",
     "placementNote": "tape/source color; default mix canon 1/Phi; secondary silver mastering-support dot",
@@ -2855,7 +2845,7 @@
     "id": "SOVEREIGN",
     "name": "SOVEREIGN",
     "family": "COLOR_AMP_TAPE",
-    "version": "1.0.1",
+    "version": "2.0.0",
     "formats": [
       "AU",
       "VST3"
@@ -2980,11 +2970,10 @@
     "id": "AUSET",
     "name": "AUSET",
     "family": "FIELD_TONE_BALANCE",
-    "version": "1.0.1",
+    "version": "2.0.0",
     "formats": [
       "AU",
-      "VST3",
-      "Standalone"
+      "VST3"
     ],
     "placement": "Bus Preferred",
     "placementNote": "tone balance and dispersal field",
@@ -3091,11 +3080,10 @@
     "id": "AUSAR",
     "name": "AUSAR",
     "family": "FIELD_TONE_BALANCE",
-    "version": "1.0.1",
+    "version": "2.0.0",
     "formats": [
       "AU",
-      "VST3",
-      "Standalone"
+      "VST3"
     ],
     "placement": "Bus Preferred",
     "placementNote": "field/tone balance",
@@ -3160,11 +3148,10 @@
     "id": "DEPTH_IMPACT_HYBRID_X",
     "name": "Depth Impact Hybrid X",
     "family": "DIMENSIONAL_IMPACT_MOVE",
-    "version": "1.0.1",
+    "version": "2.0.0",
     "formats": [
       "AU",
-      "VST3",
-      "Standalone"
+      "VST3"
     ],
     "placement": "Insert Safe",
     "placementNote": "spectral clarity, harmonic depth, and hybrid spatial field",
@@ -3391,7 +3378,7 @@
     "id": "PARALLAX",
     "name": "PARALLAX",
     "family": "DIMENSIONAL_IMPACT_MOVE",
-    "version": "1.0.1",
+    "version": "2.0.0",
     "formats": [
       "AU",
       "VST3"
@@ -3558,11 +3545,10 @@
     "id": "NSR",
     "name": "NSR",
     "family": "DIMENSIONAL_IMPACT_MOVE",
-    "version": "1.0.1",
+    "version": "2.0.0",
     "formats": [
       "AU",
-      "VST3",
-      "Standalone"
+      "VST3"
     ],
     "placement": "Bus Preferred",
     "placementNote": "phi-based spatial delay, microphase, and flange field",
@@ -3725,11 +3711,10 @@
     "id": "NTRSTLLR",
     "name": "NTRSTLLR",
     "family": "FX_SPATIAL",
-    "version": "1.0.1",
+    "version": "2.0.0",
     "formats": [
       "AU",
-      "VST3",
-      "Standalone"
+      "VST3"
     ],
     "placement": "Bus Preferred",
     "placementNote": "spatial/nebula/wormhole bus",
@@ -3992,7 +3977,7 @@
     "id": "Cathedral",
     "name": "Cathedral",
     "family": "FX_SPATIAL",
-    "version": "3.5.7",
+    "version": "2.0.0",
     "formats": [
       "VST3",
       "AU"
@@ -4179,11 +4164,10 @@
     "id": "SacredVerb",
     "name": "SacredVerb",
     "family": "FX_SPATIAL",
-    "version": "3.5.7",
+    "version": "2.0.0",
     "formats": [
       "AU",
-      "VST3",
-      "Standalone"
+      "VST3"
     ],
     "placement": "Bus Preferred",
     "placementNote": "reverb and spatial aux",
@@ -4673,11 +4657,10 @@
     "id": "THOTH",
     "name": "Thoth",
     "family": "HARMONICS_PITCH",
-    "version": "1.0.1",
+    "version": "2.0.0",
     "formats": [
       "AU",
-      "VST3",
-      "Standalone"
+      "VST3"
     ],
     "placement": "Insert Safe",
     "placementNote": "harmonics/pitch",
@@ -4806,7 +4789,7 @@
     "id": "TEHUTI",
     "name": "TEHUTI",
     "family": "HARMONICS_PITCH",
-    "version": "1.0.1",
+    "version": "2.0.0",
     "formats": [
       "AU",
       "VST3"
@@ -4949,7 +4932,7 @@
     "id": "AU",
     "name": "AU",
     "family": "HARMONICS_PITCH",
-    "version": "1.0.1",
+    "version": "2.0.0",
     "formats": [
       "AU",
       "VST3"
@@ -5153,11 +5136,10 @@
     "id": "SLOTMACHINE",
     "name": "SlotMachine",
     "family": "CREATIVE_TRANSFORM",
-    "version": "1.0.1",
+    "version": "2.0.0",
     "formats": [
       "AU",
-      "VST3",
-      "Standalone"
+      "VST3"
     ],
     "placement": "Creative Transform",
     "placementNote": "creative transform",
@@ -5300,11 +5282,10 @@
     "id": "ARCHAEOLOGIST_X",
     "name": "ARCHAEOLOGIST X",
     "family": "CREATIVE_TRANSFORM",
-    "version": "1.0.1",
+    "version": "2.0.0",
     "formats": [
       "AU",
-      "VST3",
-      "Standalone"
+      "VST3"
     ],
     "placement": "Creative Transform",
     "placementNote": "creative recovery/excavation",
@@ -5473,7 +5454,7 @@
     "id": "SERQET",
     "name": "SERQET",
     "family": "CREATIVE_TRANSFORM",
-    "version": "1.0.1",
+    "version": "2.0.0",
     "formats": [
       "AU",
       "VST3"
@@ -5595,11 +5576,10 @@
     "id": "ANKH",
     "name": "ANKH",
     "family": "MASTERING_CORE",
-    "version": "1.0.1",
+    "version": "2.0.0",
     "formats": [
       "AU",
-      "VST3",
-      "Standalone"
+      "VST3"
     ],
     "placement": "Master Field",
     "placementNote": "final containment authority",
@@ -5750,11 +5730,10 @@
     "id": "SPHYNX",
     "name": "SPHYNX",
     "family": "MASTERING_CORE",
-    "version": "1.0.1",
+    "version": "2.0.0",
     "formats": [
       "AU",
-      "VST3",
-      "Standalone"
+      "VST3"
     ],
     "placement": "Mix Bus",
     "placementNote": "prepares material before field/finalization",
@@ -5891,11 +5870,10 @@
     "id": "MAAT",
     "name": "Maat",
     "family": "MASTERING_CORE",
-    "version": "1.0.1",
+    "version": "2.0.0",
     "formats": [
       "AU",
-      "VST3",
-      "Standalone"
+      "VST3"
     ],
     "placement": "Mix Bus",
     "placementNote": "mastering balance/justice stage with secondary observation/advisor dot",
@@ -6119,11 +6097,10 @@
     "id": "HORIZON_X",
     "name": "HORIZON X",
     "family": "MASTERING_CORE",
-    "version": "1.0.1",
+    "version": "2.0.0",
     "formats": [
       "AU",
-      "VST3",
-      "Standalone"
+      "VST3"
     ],
     "placement": "Mix Bus",
     "placementNote": "mastering finalizer and controlled lift",
@@ -6283,11 +6260,10 @@
     "id": "PLATINUM",
     "name": "PLATINUM",
     "family": "MASTERING_CORE",
-    "version": "1.0.1",
+    "version": "2.0.0",
     "formats": [
       "AU",
-      "VST3",
-      "Standalone"
+      "VST3"
     ],
     "placement": "Mix Bus",
     "placementNote": "master bus authority; secondary red-orange color/amp/tape support",
@@ -6375,11 +6351,10 @@
     "id": "IMHOTEP",
     "name": "IMHOTEP",
     "family": "MASTER_FIELD",
-    "version": "1.0.1",
+    "version": "2.0.0",
     "formats": [
       "AU",
-      "VST3",
-      "Standalone"
+      "VST3"
     ],
     "placement": "Master Field",
     "placementNote": "macro master-field structure and finish",
@@ -6486,11 +6461,10 @@
     "id": "SESHAT",
     "name": "SESHAT",
     "family": "UTILITY_OBSERVATION",
-    "version": "1.0.1",
+    "version": "2.0.0",
     "formats": [
       "AU",
-      "VST3",
-      "Standalone"
+      "VST3"
     ],
     "placement": "Observation",
     "placementNote": "observation-first advisor/meter; translates phi score into guidance without altering audio",
