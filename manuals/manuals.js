@@ -116,9 +116,10 @@ const altViews = {
 };
 const altViewFigure = (plugin, name) => altViews[plugin.id] ? `<figure class="reference-shot"><img src="plugins/${altViews[plugin.id][0]}.jpg" alt="${name} alternate view" loading="lazy"><figcaption>${name} · ${altViews[plugin.id][1]}</figcaption></figure>` : "";
 const visualPath = (plugin) => `plugins/${encodeURIComponent(plugin.id)}.jpg`;
-const manualPath = (plugin, kind) => kind === "USER" && plugin.manualPdf
+const PDF_VIEW = "#view=FitH&zoom=150";   // open PDFs wide so the print is readable
+const manualPath = (plugin, kind) => (kind === "USER" && plugin.manualPdf
   ? plugin.manualPdf
-  : `docs/families/${plugin.family}/${plugin.family}_${kind}_MANUAL.pdf`;
+  : `docs/families/${plugin.family}/${plugin.family}_${kind}_MANUAL.pdf`) + PDF_VIEW;
 
 function controlGuidance(parameter) {
   const id = parameter.id.toLowerCase();
@@ -155,6 +156,8 @@ function renderList() {
       <span>${String(canonicalIndex).padStart(2, "0")}</span><div><strong>${escapeHtml(plugin.name)}</strong><small>${escapeHtml(familyLabel(plugin.family))}</small></div>
     </button>`;
   }).join("") : `<p class="empty">No plugin or control matches that search.</p>`;
+  const act = list.querySelector(".plugin.active");
+  if (act) list.scrollTop = Math.max(0, act.offsetTop - list.clientHeight / 2 + act.offsetHeight / 2);
 }
 
 function setPlugin(id, scroll = true) {
@@ -219,7 +222,7 @@ function renderChapter() {
     chapterContent.innerHTML = chapterFrame("07", "DAW SETUP", "Routing in major hosts", `<div class="daw-grid">${daws.map(([daw, instruction]) => `<div><strong>${daw}</strong><p>${instruction}</p></div>`).join("")}</div>`);
   } else if (activeChapter === "documents") {
     const label = escapeHtml(familyLabel(selected.family));
-    chapterContent.innerHTML = chapterFrame("08", "FAMILY DOCUMENTS", `${label} downloads`, `<p>The customer manual is the primary companion for ${name}. The technical manual preserves advanced implementation and support detail.</p><div class="document-cards"><a class="primary" href="${manualPath(selected, "USER")}" target="_blank" rel="noopener"><span>PDF · CUSTOMER MANUAL</span><strong>${label}</strong><p>Use cases, controls, signal flow, presets, and practical operation.</p><b>Open user manual in new tab ↗</b></a><a href="${manualPath(selected, "TECHNICAL")}" target="_blank" rel="noopener"><span>PDF · ADVANCED / SUPPORT</span><strong>Technical Manual</strong><p>Engineering-facing behavior, implementation notes, and deeper reference.</p><b>Open technical manual in new tab ↗</b></a></div><div class="related-docs"><a href="docs/templates/42_PLUGIN_PLACEMENT_SCHEMATIC.pdf" target="_blank" rel="noopener">PDF · 42-plugin placement schematic ↗</a><a href="docs/guides/PLUGIN_CATEGORY_CHEAT_SHEET.pdf" target="_blank" rel="noopener">PDF · Plugin category cheat sheet ↗</a><a href="docs/guides/BETTER_BUS_MAP.pdf" target="_blank" rel="noopener">PDF · Better Bus map ↗</a></div>`);
+    chapterContent.innerHTML = chapterFrame("08", "FAMILY DOCUMENTS", `${name} downloads`, `<p>The customer manual is the primary companion for ${name}. The technical manual preserves advanced implementation and support detail.</p><div class="document-cards"><a class="primary" href="${manualPath(selected, "USER")}" target="_blank" rel="noopener"><span>PDF · CUSTOMER MANUAL</span><strong>${name} User Manual</strong><p>Use cases, controls, signal flow, presets, and practical operation.</p><b>Open user manual in new tab ↗</b></a><a href="${manualPath(selected, "TECHNICAL")}" target="_blank" rel="noopener"><span>PDF · ADVANCED / SUPPORT</span><strong>${name} Technical Manual</strong><p>Engineering-facing behavior, implementation notes, and deeper reference.</p><b>Open technical manual in new tab ↗</b></a></div><div class="related-docs"><a href="docs/templates/42_PLUGIN_PLACEMENT_SCHEMATIC.pdf" target="_blank" rel="noopener">PDF · 42-plugin placement schematic ↗</a><a href="docs/guides/PLUGIN_CATEGORY_CHEAT_SHEET.pdf" target="_blank" rel="noopener">PDF · Plugin category cheat sheet ↗</a><a href="docs/guides/BETTER_BUS_MAP.pdf" target="_blank" rel="noopener">PDF · Better Bus map ↗</a></div>`);
   } else {
     const generic = ["No sound: confirm the plug-in is enabled, the source reaches the insert, and Output is not fully reduced.", "No audible change: reset, raise one primary control deliberately, and compare using matched loudness.", "Unexpected image or phase change: return width, channel mode, and dual-mono controls to reset, then check mono.", "Session mismatch: confirm the current plug-in version and reload a current preset before rebuilding the setting."];
     const items = specialTroubleshooting[selected.id] || generic;
@@ -255,16 +258,11 @@ fetch("plugin-data.json?v=20261202-release-2")
     const requested = params.get("plugin");
     const requestedChapter = params.get("chapter");
     setPlugin(requested || "DEPTH_IMPACT_HYBRID_X", false);
-    // The "?" button inside each plugin's editor appends &chapter=documents
-    // so the user lands directly on the user-manual card instead of the
-    // overview description. Chapters that don't match are ignored.
-    // The "?" button goes straight to this plug-in's own user manual PDF (not the
-    // documents card page). Add &cards=1 to see the card page instead.
-    if (requestedChapter === "documents" && params.get("cards") !== "1" && selected) {
-      window.location.replace(manualPath(selected, "USER"));
-      return;
-    }
-    if (requestedChapter && chapters.some(([id]) => id === requestedChapter)) {
+    // The "?" button inside each plugin's editor opens this page for that plug-in:
+    // the full detailed manual (overview, signal flow, controls, meters, presets,
+    // workflows, DAW setup, documents, troubleshooting). It lands on the overview;
+    // &chapter=documents is only honoured together with &cards=1.
+    if (requestedChapter && (requestedChapter !== "documents" || params.get("cards") === "1") && chapters.some(([id]) => id === requestedChapter)) {
       activeChapter = requestedChapter;
       renderManual();
     }
