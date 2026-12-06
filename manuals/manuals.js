@@ -117,9 +117,8 @@ const altViews = {
 const altViewFigure = (plugin, name) => altViews[plugin.id] ? `<figure class="reference-shot"><img src="plugins/${altViews[plugin.id][0]}.jpg" alt="${name} alternate view" loading="lazy"><figcaption>${name} · ${altViews[plugin.id][1]}</figcaption></figure>` : "";
 const visualPath = (plugin) => `plugins/${encodeURIComponent(plugin.id)}.jpg`;
 const PDF_VIEW = "#view=FitH&zoom=150";   // open PDFs wide so the print is readable
-const manualPath = (plugin, kind) => (kind === "USER" && plugin.manualPdf
-  ? plugin.manualPdf
-  : `docs/families/${plugin.family}/${plugin.family}_${kind}_MANUAL.pdf`) + PDF_VIEW;
+const manualPath = (plugin, kind) => ((kind === "USER" && plugin.manualPdf) || (kind === "TECHNICAL" && plugin.technicalPdf)
+  || `docs/families/${plugin.family}/${plugin.family}_${kind}_MANUAL.pdf`) + PDF_VIEW;
 
 function controlGuidance(parameter) {
   const id = parameter.id.toLowerCase();
@@ -244,7 +243,7 @@ document.querySelector("#chapter-nav").addEventListener("click", (event) => {
 search.addEventListener("input", renderList);
 familyFilter.addEventListener("change", renderList);
 
-fetch("plugin-data.json?v=20261206-own-manuals")
+fetch("plugin-data.json?v=20261206-tech-manuals")
   .then((response) => {
     if (!response.ok) throw new Error(`HTTP ${response.status}`);
     return response.json();
