@@ -1535,7 +1535,8 @@
       "MIX BUS SETTLE [Stereo]": "MIX BUS SETTLE — Use it to add pressure and forward motion without a brick-wall default: the recipes move from open containment to deliberate loudness support, with Clarity preserving the important edge. Use this DEBO program as a controlled starting recipe for “MIX BUS SETTLE”; adjust the exposed processor controls in small, level-matched moves and keep the source role named by the preset in view. Factory recipe: Drive 60%, Maximize Db 0.4 dB, Depth 52%, Clarity 38%. Stereo variant: keep the linked center intact and audition width in the full mix.",
       "PARALLEL BREACH [Stereo]": "PARALLEL BREACH — Use it to add pressure and forward motion without a brick-wall default: the recipes move from open containment to deliberate loudness support, with Clarity preserving the important edge. Use this DEBO program as a controlled starting recipe for “PARALLEL BREACH”; adjust the exposed processor controls in small, level-matched moves and keep the source role named by the preset in view. Factory recipe: Drive 68%, Maximize Db 2 dB, Depth 70%, Clarity 40%. Stereo variant: keep the linked center intact and audition width in the full mix.",
       "MASTER FIELD [Stereo]": "MASTER FIELD — Use it to add pressure and forward motion without a brick-wall default: the recipes move from open containment to deliberate loudness support, with Clarity preserving the important edge. Use this DEBO program as a controlled starting recipe for “MASTER FIELD”; adjust the exposed processor controls in small, level-matched moves and keep the source role named by the preset in view. Factory recipe: Drive 62%, Maximize Db 0.5 dB, Depth 58%, Clarity 34%. Stereo variant: keep the linked center intact and audition width in the full mix."
-    }
+    },
+    "manualPdf": "docs/plugins/DEBO_USER_MANUAL.pdf"
   },
   {
     "id": "LOOKOUT",
@@ -2237,7 +2238,7 @@
     ],
     "placement": "Creative Transform",
     "placementNote": "instrument/plugin generator",
-    "description": "Sixteen-pad DIH drum sampler and host-timeline sequencer with sample loading, pad shaping, restored factory programs, pattern memory, capture, live sidechain/MPC morph, and performance controls. The current 1.0.1 factory bank is organized around distinct modern patterns including 808, trap, R&B, drill, Afro, Latin, house, pop, cinema, and Bay Area grooves. Selectable MPC C1 chromatic mapping covers Bank A Pads 1-16 on MIDI notes 36-51 while the released GM map remains available for existing sessions. WAV, AIFF, CAF, FLAC, MP3, and OGG loading plus live sidechain return are supported; user-owned third-party samples remain local and are not embedded in public installers.",
+    "description": "Sixteen-pad DIH drum sampler and host-timeline sequencer with sample loading, pad shaping, factory programs, pattern memory, capture and chop, live sidechain/MPC morph, and performance controls. Version 2.0.0 adds NOTE REPEAT (1/4 to 1/64 with triplets) from held pads, MPC, MIDI, the computer keyboard and DIH Control Hub, with LATCH, hold-to-stop and AUTO-OFF; a computer-keyboard mode that plays the selected pad in any of 15 scales; and optional scale-aware MIDI. The factory bank has distinct modern patterns including 808, trap, R&B, drill, Afro, Latin, house, pop, cinema and Bay Area grooves. Selectable MPC C1 chromatic mapping covers Bank A Pads 1-16 on MIDI notes 36-51 while the GM map remains available. WAV, AIFF, CAF, FLAC, MP3 and OGG loading plus live sidechain return are supported; user-owned third-party samples remain local and are not embedded in public installers.",
     "parameters": [],
     "presets": [
       "MODERN 808",
@@ -2327,7 +2328,8 @@
       "LATIN SWING": "LATIN SWING — A Latin/Brazilian swing pocket with tresillo-like kick, rim and hand percussion interlock, and a controlled 16-step call-and-response. Starting point: 118 BPM, 16 steps, 14% swing, 10% Morph, 26% Governor.",
       "SLIDE POCKET": "SLIDE POCKET — An 808-slide-driven trap pocket: spaced kick, low tom glide accents, and open room for the bass movement. Use the low lanes before adding more hats. Starting point: 100 BPM, 32 steps, 0% swing, 20% Morph, 46% Governor.",
       "BAY AREA": "BAY AREA — Contemporary Bay bounce with syncopated kick answers, clap backbeat, clipped hats, and restrained shaker grid. Start with kick punch, then adjust Swing. Starting point: 100 BPM, 32 steps, 14% swing, 30% Morph, 44% Governor."
-    }
+    },
+    "manualPdf": "docs/plugins/DIH_DRUM_MORPHER_USER_MANUAL.pdf"
   },
   {
     "id": "BALLPARK",
@@ -5130,7 +5132,8 @@
       "Horizon Pad": "Horizon Pad — Selects an open sustained pad voice for a wider harmonic field.",
       "Root Foundation": "Root Foundation — Selects a centered root voice for building a low or tonal foundation.",
       "Afro Horn Lift": "Afro Horn Lift — Selects a forward horn-like harmonic voice for rhythmic or Afro-inspired lifts."
-    }
+    },
+    "manualPdf": "docs/plugins/AU_USER_MANUAL.pdf"
   },
   {
     "id": "SLOTMACHINE",

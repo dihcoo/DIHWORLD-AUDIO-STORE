@@ -109,6 +109,12 @@ const escapeHtml = (value = "") => String(value).replace(/[&<>'"]/g, (char) => (
   "&": "&amp;", "<": "&lt;", ">": "&gt;", "'": "&#39;", '"': "&quot;",
 }[char]));
 const familyLabel = (family) => familyNames[family] || family.replaceAll("_", " ");
+const altViews = {
+  AU: ["AU_advanced", "ADVANCED page: wavetable oscillator, unison, filter, envelopes, LFOs, chorus and ping-pong delay"],
+  DIH_DRUM_MORPHER: ["DIH_DRUM_MORPHER_advanced", "ADVANCED mode: envelope, dynamic morph wave, step sequencer, key map, sampler and utilities"],
+  DEBO: ["DEBO_advanced", "FACE view: the full-screen DEBO artwork with the same DSP running"],
+};
+const altViewFigure = (plugin, name) => altViews[plugin.id] ? `<figure class="reference-shot"><img src="plugins/${altViews[plugin.id][0]}.jpg" alt="${name} alternate view" loading="lazy"><figcaption>${name} · ${altViews[plugin.id][1]}</figcaption></figure>` : "";
 const visualPath = (plugin) => `plugins/${encodeURIComponent(plugin.id)}.jpg`;
 const manualPath = (plugin, kind) => kind === "USER" && plugin.manualPdf
   ? plugin.manualPdf
@@ -197,7 +203,7 @@ function renderChapter() {
     const illustration = sidechainIllustrations[selected.id] ? `<figure class="routing"><img src="${sidechainIllustrations[selected.id]}" alt="${name} sidechain routing diagram"><figcaption>Cyan marks the host detector/key path. It controls the target processor and is not mixed into the audible output.</figcaption></figure>` : "";
     chapterContent.innerHTML = chapterFrame("02", "SIGNAL FLOW", "From source to output", `<div class="flow">${flow.map((stage, index) => `<div><span>${String(index + 1).padStart(2, "0")}</span><strong>${escapeHtml(stage)}</strong></div>`).join("")}</div>${illustration}<p class="fineprint">${selected.sidechain ? "The external sidechain is a detector/control path and is not mixed into the audible output." : "The host provides the main program signal; internal stages remain bounded by the plugin’s protected output behavior."}</p>`);
   } else if (activeChapter === "controls") {
-    chapterContent.innerHTML = chapterFrame("03", "INTERFACE TOUR", "Every exposed control", `<figure class="reference-shot"><img src="${visualPath(selected)}" alt="${name} plugin interface"><figcaption>${name} · current visual reference</figcaption></figure><div class="control-grid">${selected.parameters.map((parameter, index) => `<div class="control-card"><span>${String(index + 1).padStart(2, "0")}</span><div><h4>${escapeHtml(parameter.name)}</h4><code>${escapeHtml(parameter.id)}</code><p>${escapeHtml(controlGuidance(parameter))}</p></div><b>${escapeHtml(parameter.type)}</b></div>`).join("")}</div>`);
+    chapterContent.innerHTML = chapterFrame("03", "INTERFACE TOUR", "Every exposed control", `<figure class="reference-shot"><img src="${visualPath(selected)}" alt="${name} plugin interface"><figcaption>${name} · current visual reference</figcaption></figure>${altViewFigure(selected, name)}<div class="control-grid">${selected.parameters.map((parameter, index) => `<div class="control-card"><span>${String(index + 1).padStart(2, "0")}</span><div><h4>${escapeHtml(parameter.name)}</h4><code>${escapeHtml(parameter.id)}</code><p>${escapeHtml(controlGuidance(parameter))}</p></div><b>${escapeHtml(parameter.type)}</b></div>`).join("")}</div>`);
   } else if (activeChapter === "meters") {
     const body = selected.meters.length ? `<div class="meter-table">${selected.meters.map((meter) => `<div><strong>${escapeHtml(meter.display)}</strong><span>${escapeHtml(meter.measures)}</span><p>${escapeHtml(meter.reading)}</p></div>`).join("")}</div>` : `<div class="canon-note">No nonstandard reactive display requires a separate interpretation guide. Standard host and input/output meters retain their conventional meaning.</div>`;
     chapterContent.innerHTML = chapterFrame("04", "ANALYZER & METERING", "Read the interface correctly", `${body}<p class="fineprint">Meters observe; they do not improve audio by themselves. Bypass-match, check mono where relevant, and investigate sustained warnings before changing controls.</p>`);
@@ -252,6 +258,12 @@ fetch("plugin-data.json?v=20261202-release-2")
     // The "?" button inside each plugin's editor appends &chapter=documents
     // so the user lands directly on the user-manual card instead of the
     // overview description. Chapters that don't match are ignored.
+    // The "?" button goes straight to this plug-in's own user manual PDF (not the
+    // documents card page). Add &cards=1 to see the card page instead.
+    if (requestedChapter === "documents" && params.get("cards") !== "1" && selected) {
+      window.location.replace(manualPath(selected, "USER"));
+      return;
+    }
     if (requestedChapter && chapters.some(([id]) => id === requestedChapter)) {
       activeChapter = requestedChapter;
       renderManual();
