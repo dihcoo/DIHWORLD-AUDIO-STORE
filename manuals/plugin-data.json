@@ -4,6 +4,7 @@
     "name": "GOLD",
     "family": "VOCAL_MIC_SOURCE",
     "version": "2.0.0",
+    "manualPdf": "docs/plugins/GOLD_USER_MANUAL.pdf",
     "formats": [
       "AU",
       "VST3"
@@ -97,6 +98,7 @@
     "name": "SILVER",
     "family": "VOCAL_MIC_SOURCE",
     "version": "2.0.0",
+    "manualPdf": "docs/plugins/SILVER_USER_MANUAL.pdf",
     "formats": [
       "AU",
       "VST3"
@@ -620,6 +622,7 @@
     "name": "AEGIS_NOVA",
     "family": "VOCAL_MIC_SOURCE",
     "version": "2.0.0",
+    "manualPdf": "docs/plugins/AEGIS_NOVA_USER_MANUAL.pdf",
     "formats": [
       "AU",
       "VST3"
@@ -782,6 +785,7 @@
     "name": "TRIPLER",
     "family": "VOCAL_MIC_SOURCE",
     "version": "2.0.0",
+    "manualPdf": "docs/plugins/TRIPLER_USER_MANUAL.pdf",
     "formats": [
       "AU",
       "VST3"
@@ -983,6 +987,7 @@
     "name": "EchoLocate",
     "family": "VOCAL_MIC_SOURCE",
     "version": "2.0.0",
+    "manualPdf": "docs/plugins/EchoLocate_USER_MANUAL.pdf",
     "formats": [
       "AU",
       "VST3"
@@ -1154,6 +1159,7 @@
     "name": "ANUBIS",
     "family": "DYNAMICS_GUARD",
     "version": "2.0.0",
+    "manualPdf": "docs/plugins/ANUBIS_USER_MANUAL.pdf",
     "formats": [
       "AU",
       "VST3"
@@ -1309,6 +1315,7 @@
     "name": "OTIS",
     "family": "DYNAMICS_GUARD",
     "version": "2.0.0",
+    "manualPdf": "docs/plugins/OTIS_USER_MANUAL.pdf",
     "formats": [
       "AU",
       "VST3"
@@ -1543,6 +1550,7 @@
     "name": "LookOut",
     "family": "DYNAMICS_GUARD",
     "version": "2.0.0",
+    "manualPdf": "docs/plugins/LOOKOUT_USER_MANUAL.pdf",
     "formats": [
       "AU",
       "VST3"
@@ -1642,6 +1650,7 @@
     "name": "MARIANA",
     "family": "BASS_LOW_END",
     "version": "2.0.0",
+    "manualPdf": "docs/plugins/MARIANA_USER_MANUAL.pdf",
     "formats": [
       "AU",
       "VST3"
@@ -1744,6 +1753,7 @@
     "name": "MONOLITH",
     "family": "BASS_LOW_END",
     "version": "2.0.0",
+    "manualPdf": "docs/plugins/MONOLITH_USER_MANUAL.pdf",
     "formats": [
       "AU",
       "VST3"
@@ -1898,6 +1908,7 @@
     "name": "DEPTH_BOOST_PRO",
     "family": "BASS_LOW_END",
     "version": "2.0.0",
+    "manualPdf": "docs/plugins/DEPTH_BOOST_PRO_USER_MANUAL.pdf",
     "formats": [
       "AU",
       "VST3"
@@ -2050,6 +2061,7 @@
     "name": "NTRPL",
     "family": "BASS_LOW_END",
     "version": "2.0.0",
+    "manualPdf": "docs/plugins/NTRPL_USER_MANUAL.pdf",
     "formats": [
       "AU",
       "VST3"
@@ -2336,6 +2348,7 @@
     "name": "Ballpark",
     "family": "DRUM_INSTRUMENT",
     "version": "2.0.0",
+    "manualPdf": "docs/plugins/BALLPARK_USER_MANUAL.pdf",
     "formats": [
       "AU",
       "VST3"
@@ -2417,6 +2430,7 @@
     "name": "DrumKrushGlue",
     "family": "DRUM_INSTRUMENT",
     "version": "2.0.0",
+    "manualPdf": "docs/plugins/DRUMKRUSHGLUE_USER_MANUAL.pdf",
     "formats": [
       "AU",
       "VST3"
@@ -2503,6 +2517,7 @@
     "name": "APIS",
     "family": "COLOR_AMP_TAPE",
     "version": "2.0.0",
+    "manualPdf": "docs/plugins/APIS_USER_MANUAL.pdf",
     "formats": [
       "AU",
       "VST3"
@@ -2589,6 +2604,7 @@
     "name": "PTAHTUBE",
     "family": "COLOR_AMP_TAPE",
     "version": "2.0.0",
+    "manualPdf": "docs/plugins/PTAHTUBE_USER_MANUAL.pdf",
     "formats": [
       "AU",
       "VST3"
@@ -2685,6 +2701,7 @@
     "name": "Khepri",
     "family": "COLOR_AMP_TAPE",
     "version": "2.0.0",
+    "manualPdf": "docs/plugins/KHEPRI_USER_MANUAL.pdf",
     "formats": [
       "AU",
       "VST3"
@@ -2848,6 +2865,7 @@
     "name": "SOVEREIGN",
     "family": "COLOR_AMP_TAPE",
     "version": "2.0.0",
+    "manualPdf": "docs/plugins/SOVEREIGN_USER_MANUAL.pdf",
     "formats": [
       "AU",
       "VST3"
@@ -2973,6 +2991,7 @@
     "name": "AUSET",
     "family": "FIELD_TONE_BALANCE",
     "version": "2.0.0",
+    "manualPdf": "docs/plugins/AUSET_USER_MANUAL.pdf",
     "formats": [
       "AU",
       "VST3"
@@ -3083,6 +3102,7 @@
     "name": "AUSAR",
     "family": "FIELD_TONE_BALANCE",
     "version": "2.0.0",
+    "manualPdf": "docs/plugins/AUSAR_USER_MANUAL.pdf",
     "formats": [
       "AU",
       "VST3"
@@ -3151,6 +3171,7 @@
     "name": "Depth Impact Hybrid X",
     "family": "DIMENSIONAL_IMPACT_MOVE",
     "version": "2.0.0",
+    "manualPdf": "docs/plugins/DEPTH_IMPACT_HYBRID_X_USER_MANUAL.pdf",
     "formats": [
       "AU",
       "VST3"
@@ -3381,6 +3402,7 @@
     "name": "PARALLAX",
     "family": "DIMENSIONAL_IMPACT_MOVE",
     "version": "2.0.0",
+    "manualPdf": "docs/plugins/PARALLAX_USER_MANUAL.pdf",
     "formats": [
       "AU",
       "VST3"
@@ -3548,6 +3570,7 @@
     "name": "NSR",
     "family": "DIMENSIONAL_IMPACT_MOVE",
     "version": "2.0.0",
+    "manualPdf": "docs/plugins/NSR_USER_MANUAL.pdf",
     "formats": [
       "AU",
       "VST3"
@@ -3714,6 +3737,7 @@
     "name": "NTRSTLLR",
     "family": "FX_SPATIAL",
     "version": "2.0.0",
+    "manualPdf": "docs/plugins/NTRSTLLR_USER_MANUAL.pdf",
     "formats": [
       "AU",
       "VST3"
@@ -3980,6 +4004,7 @@
     "name": "Cathedral",
     "family": "FX_SPATIAL",
     "version": "2.0.0",
+    "manualPdf": "docs/plugins/Cathedral_USER_MANUAL.pdf",
     "formats": [
       "VST3",
       "AU"
@@ -4167,6 +4192,7 @@
     "name": "SacredVerb",
     "family": "FX_SPATIAL",
     "version": "2.0.0",
+    "manualPdf": "docs/plugins/SacredVerb_USER_MANUAL.pdf",
     "formats": [
       "AU",
       "VST3"
@@ -4660,6 +4686,7 @@
     "name": "Thoth",
     "family": "HARMONICS_PITCH",
     "version": "2.0.0",
+    "manualPdf": "docs/plugins/THOTH_USER_MANUAL.pdf",
     "formats": [
       "AU",
       "VST3"
@@ -4792,6 +4819,7 @@
     "name": "TEHUTI",
     "family": "HARMONICS_PITCH",
     "version": "2.0.0",
+    "manualPdf": "docs/plugins/TEHUTI_USER_MANUAL.pdf",
     "formats": [
       "AU",
       "VST3"
@@ -5140,6 +5168,7 @@
     "name": "SlotMachine",
     "family": "CREATIVE_TRANSFORM",
     "version": "2.0.0",
+    "manualPdf": "docs/plugins/SLOTMACHINE_USER_MANUAL.pdf",
     "formats": [
       "AU",
       "VST3"
@@ -5286,6 +5315,7 @@
     "name": "ARCHAEOLOGIST X",
     "family": "CREATIVE_TRANSFORM",
     "version": "2.0.0",
+    "manualPdf": "docs/plugins/ARCHAEOLOGIST_X_USER_MANUAL.pdf",
     "formats": [
       "AU",
       "VST3"
@@ -5458,6 +5488,7 @@
     "name": "SERQET",
     "family": "CREATIVE_TRANSFORM",
     "version": "2.0.0",
+    "manualPdf": "docs/plugins/SERQET_USER_MANUAL.pdf",
     "formats": [
       "AU",
       "VST3"
@@ -5580,6 +5611,7 @@
     "name": "ANKH",
     "family": "MASTERING_CORE",
     "version": "2.0.0",
+    "manualPdf": "docs/plugins/ANKH_USER_MANUAL.pdf",
     "formats": [
       "AU",
       "VST3"
@@ -5734,6 +5766,7 @@
     "name": "SPHYNX",
     "family": "MASTERING_CORE",
     "version": "2.0.0",
+    "manualPdf": "docs/plugins/SPHYNX_USER_MANUAL.pdf",
     "formats": [
       "AU",
       "VST3"
@@ -5874,6 +5907,7 @@
     "name": "Maat",
     "family": "MASTERING_CORE",
     "version": "2.0.0",
+    "manualPdf": "docs/plugins/MAAT_USER_MANUAL.pdf",
     "formats": [
       "AU",
       "VST3"
@@ -6101,6 +6135,7 @@
     "name": "HORIZON X",
     "family": "MASTERING_CORE",
     "version": "2.0.0",
+    "manualPdf": "docs/plugins/HORIZON_X_USER_MANUAL.pdf",
     "formats": [
       "AU",
       "VST3"
@@ -6264,6 +6299,7 @@
     "name": "PLATINUM",
     "family": "MASTERING_CORE",
     "version": "2.0.0",
+    "manualPdf": "docs/plugins/PLATINUM_USER_MANUAL.pdf",
     "formats": [
       "AU",
       "VST3"
@@ -6355,6 +6391,7 @@
     "name": "IMHOTEP",
     "family": "MASTER_FIELD",
     "version": "2.0.0",
+    "manualPdf": "docs/plugins/IMHOTEP_USER_MANUAL.pdf",
     "formats": [
       "AU",
       "VST3"
@@ -6465,6 +6502,7 @@
     "name": "SESHAT",
     "family": "UTILITY_OBSERVATION",
     "version": "2.0.0",
+    "manualPdf": "docs/plugins/SESHAT_USER_MANUAL.pdf",
     "formats": [
       "AU",
       "VST3"
