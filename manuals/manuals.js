@@ -122,6 +122,10 @@ const manualPath = (plugin, kind) => ((kind === "USER" && plugin.manualPdf) || (
 
 function controlGuidance(parameter) {
   const id = parameter.id.toLowerCase();
+  if (selected && (selected.id === "NSR" || selected.id === "NTRSTLLR")) {
+    if (id === "delaydivision" || id === "delay_division") return "Free uses the Time Delay control; the other eleven choices set the delay to a musical length at the host tempo (1/32 to 1/2, plus triplet and dotted values). With no host tempo it falls back to Time Delay. Set it from your DAW's automation or parameter list.";
+    if (id === "timedelay" || id === "time_delay") return "Sets the delay time by hand. Used when Delay Division is Free, or when the host gives no tempo.";
+  }
   if (id.includes("gainmatch")) return "Maintains a level-fair comparison between processed and bypassed signal.";
   if (id.includes("mix")) return "Blends the processed path with the unprocessed source.";
   if (id.includes("output")) return "Sets final level after processing; use it for matching, not effect intensity.";
@@ -243,7 +247,7 @@ document.querySelector("#chapter-nav").addEventListener("click", (event) => {
 search.addEventListener("input", renderList);
 familyFilter.addEventListener("change", renderList);
 
-fetch("plugin-data.json?v=20261206-tech-manuals")
+fetch("plugin-data.json?v=20261206-time-sync")
   .then((response) => {
     if (!response.ok) throw new Error(`HTTP ${response.status}`);
     return response.json();
