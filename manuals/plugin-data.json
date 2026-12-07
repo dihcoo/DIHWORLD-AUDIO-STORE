@@ -2377,6 +2377,16 @@
         "id": "gainmatch",
         "name": "Gain Match",
         "type": "Factory"
+      },
+      {
+        "id": "moundgain",
+        "name": "Mound Gain",
+        "type": "Factory"
+      },
+      {
+        "id": "switchhitter",
+        "name": "Switch Hitter",
+        "type": "Factory"
       }
     ],
     "presets": [

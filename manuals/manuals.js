@@ -126,6 +126,8 @@ function controlGuidance(parameter) {
     if (id === "delaydivision" || id === "delay_division") return "Free uses the Time Delay control; the other eleven choices set the delay to a musical length at the host tempo (1/32 to 1/2, plus triplet and dotted values). With no host tempo it falls back to Time Delay. Set it from your DAW's automation or parameter list.";
     if (id === "timedelay" || id === "time_delay") return "Sets the delay time by hand. Used when Delay Division is Free, or when the host gives no tempo.";
   }
+  if (id === "moundgain") return "The pitcher's-mound slider: raises or lowers the level driving the stadium, about 4.2 dB either way.";
+  if (id === "switchhitter") return "The SWITCH HITTER button: turns the switch-hitter saturation on or off.";
   if (id.includes("gainmatch")) return "Maintains a level-fair comparison between processed and bypassed signal.";
   if (id.includes("mix")) return "Blends the processed path with the unprocessed source.";
   if (id.includes("output")) return "Sets final level after processing; use it for matching, not effect intensity.";
