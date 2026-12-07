@@ -2372,7 +2372,13 @@
     "placement": "Creative Transform",
     "placementNote": "instrument/drum function",
     "description": "Drum impact and placement processor whose base progression and hit calls turn performance energy into an audible stadium-response field.",
-    "parameters": [],
+    "parameters": [
+      {
+        "id": "gainmatch",
+        "name": "Gain Match",
+        "type": "Factory"
+      }
+    ],
     "presets": [
       "BALLPARK CANON (Mu Metal)",
       "SINGLE TIGHT (Nickel Focus)",
@@ -2387,7 +2393,14 @@
       "FIFTH TOOL (Alloy)",
       "CROWDPULSE (Copper Ground)",
       "GRANDSTAND (Bronze)",
-      "EXTRA BASES (Titanium)"
+      "EXTRA BASES (Titanium)",
+      "KICK FOUNDATION",
+      "SNARE CRACK",
+      "TOM WEIGHT",
+      "DRUM BUS CONTROL",
+      "PARALLEL IMPACT",
+      "ROOM EXCITER",
+      "MIX BUS RESTRAINT"
     ],
     "meters": [
       {
@@ -2418,7 +2431,7 @@
     ],
     "channelMode": false,
     "dualMono": false,
-    "gainMatch": false,
+    "gainMatch": true,
     "sidechain": false,
     "imageRefs": [
       "Assets/Images/Ballpark.png",
@@ -2438,7 +2451,14 @@
       "FIFTH TOOL (Alloy)": "FIFTH TOOL (Alloy) — Chooses a named material response for the source; compare it against the dry track before combining materials.",
       "CROWDPULSE (Copper Ground)": "CROWDPULSE (Copper Ground) — Adds conductive warmth and body with a Copper-centered field.",
       "GRANDSTAND (Bronze)": "GRANDSTAND (Bronze) — Chooses a named material response for the source; compare it against the dry track before combining materials.",
-      "EXTRA BASES (Titanium)": "EXTRA BASES (Titanium) — Chooses a named material response for the source; compare it against the dry track before combining materials."
+      "EXTRA BASES (Titanium)": "EXTRA BASES (Titanium) — Chooses a named material response for the source; compare it against the dry track before combining materials.",
+      "KICK FOUNDATION": "KICK FOUNDATION — Narrow, focused setting with extra depth and no switch-hitter energy, for a solid kick center.",
+      "SNARE CRACK": "SNARE CRACK — Brighter, focused setting with lighter depth, aimed at snare attack.",
+      "TOM WEIGHT": "TOM WEIGHT — Adds drive and depth with a narrower image and a fuller blend, for heavier toms.",
+      "DRUM BUS CONTROL": "DRUM BUS CONTROL — Moderate drive with deeper, high-convergence settings for holding a drum bus together.",
+      "PARALLEL IMPACT": "PARALLEL IMPACT — Harder drive and energy at a lower mix, for blending impact underneath the dry drums.",
+      "ROOM EXCITER": "ROOM EXCITER — Light drive with wider, brighter settings for lifting room sound.",
+      "MIX BUS RESTRAINT": "MIX BUS RESTRAINT — The gentlest drive, focus and mix, for light control across a full mix."
     }
   },
   {
