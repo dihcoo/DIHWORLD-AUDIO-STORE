@@ -580,7 +580,7 @@
     "id": "AEGIS_NOVA",
     "name": "AEGIS_NOVA",
     "family": "VOCAL_MIC_SOURCE",
-    "version": "2.1.0",
+    "version": "2.0.0",
     "technicalPdf": "docs/plugins/AEGIS_NOVA_TECHNICAL_MANUAL.pdf",
     "manualPdf": "docs/plugins/AEGIS_NOVA_USER_MANUAL.pdf",
     "formats": [
