@@ -3102,7 +3102,7 @@
     ],
     "placement": "Insert Safe",
     "placementNote": "amp/color source tone",
-    "description": "Body and color processor built around color, body, petal dispersion, air, protected I/O, and channel-mode support.",
+    "description": "Body and color processor built around color, body, petal dispersion, air, protected I/O, and channel-mode support. Body and Flower make the colour; Air adds a two-tap stereo comb shimmer to the top band.",
     "parameters": [
       {
         "id": "INPUT",
@@ -3160,10 +3160,10 @@
     "presetDescriptions": {
       "CANON RESET": "CANON RESET — Balanced color start. Sets the APIS body/air/flower balance for a deliberate harmonic field.",
       "BODY THRONE": "BODY THRONE — Strong source body. Centers Body and Color for a strong, stable source throne.",
-      "AIR CROWN": "AIR CROWN — Open airy top. Raises Air and Flower Petal toward an open upper crown.",
+      "AIR CROWN": "AIR CROWN — Open airy top. Raises Air and Flower Petal toward an open upper crown, with a wide top-band shimmer.",
       "BLOOM FIELD": "BLOOM FIELD — Large harmonic bloom. Spreads the flower/field relationship for a larger harmonic image.",
       "COLOR OFF": "COLOR OFF — Color fully down. Uses a restrained cut to clear space while leaving the source body readable.",
-      "DUAL COMB": "DUAL COMB — Airy shimmering texture. Sets the APIS body/air/flower balance for a deliberate harmonic field.",
+      "DUAL COMB": "DUAL COMB — Airy shimmering texture. Lighter colour with a wide, two-tap comb shimmer on the top band from the Air field.",
       "MAXIMUM COLOR": "MAXIMUM COLOR — Everything at maximum. Spreads the flower/field relationship for a larger harmonic image."
     }
   },
