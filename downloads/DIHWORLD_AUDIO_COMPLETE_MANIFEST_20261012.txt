@@ -1,5 +1,5 @@
 DIHWORLD AUDIO COMPLETE — 20261012_123308
-Current system-wide AU and VST3 builds. DMI TRACK and Sirius products are excluded.
+Current system-wide AU and VST3 builds.
 ANKH\t1.0.1\tcom.dihworld.ankh
 ANUBIS\t1.0.1\tcom.dihworld.anubis
 APIS\t1.0.1\tcom.dihworld.apis
