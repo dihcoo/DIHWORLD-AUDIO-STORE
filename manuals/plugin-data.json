@@ -11,7 +11,7 @@
       "VST3"
     ],
     "placement": "Insert Safe",
-    "placementNote": "Creative mic-color stage after a level-matched reference comparison; use only when deliberate harmonic character is wanted.",
+    "placementNote": "Creative mic-color stage after a level-matched reference comparison; use only when deliberate harmonic character is wanted. Secondary silver mastering-support dot.",
     "description": "M50-referenced input response followed by deliberate harmonic color for body, presence, soul, weight, and dimensional lift. GOLD is a creative color stage, not an automatic correction or neutral reference.",
     "parameters": [
       {
@@ -106,7 +106,7 @@
       "VST3"
     ],
     "placement": "Insert Safe",
-    "placementNote": "Neutral reference stage: establish a level-matched baseline before deciding whether GOLD color is musically useful.",
+    "placementNote": "Neutral reference stage: establish a level-matched baseline before deciding whether GOLD color is musically useful. Secondary silver mastering-support dot.",
     "description": "M50-referenced neutral source voicing for truthful level and tone comparisons: air, articulation, transient precision, and spatial reveal. SILVER is a reference voicing, not an automatic correction or universal flat-response promise.",
     "parameters": [
       {
@@ -1429,7 +1429,7 @@
       "VST3"
     ],
     "placement": "Insert Safe",
-    "placementNote": "pressure-activated dynamics, aggressive drive, density, and controlled output",
+    "placementNote": "pressure-activated dynamics, aggressive drive, density, and controlled output; secondary silver mastering-support dot",
     "description": "Pressure-activated dynamics processor with intentional aggressive Drive excitation, pressure-dependent density, controlled Maximize gain, and ceiling containment. DEBO Output controls delivery after the drive/pressure stage, so deliberate distortion can remain while output is reduced. In the DEBO -> DEPTH_BOOST_PRO hybrid, DEBO creates and controls character first; Depth Boost Pro then places it through DIH Field State and can apply optional post-field Spatial Gain reduction.",
     "parameters": [
       {
@@ -3049,7 +3049,7 @@
       "VST3"
     ],
     "placement": "Bus Preferred",
-    "placementNote": "tone balance and dispersal field",
+    "placementNote": "tone balance and dispersal field; secondary gold vocal-first dot",
     "description": "Field-tone balancer with intensity, tilt, power, and optional Flower of Life dispersal.",
     "parameters": [
       {
