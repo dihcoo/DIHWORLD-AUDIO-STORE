@@ -69,11 +69,8 @@
       "Canon Open",
       "Source True",
       "Root Anchor",
-      "Earth Hold",
-      "Body Open",
-      "Spirit Lift",
-      "Sacred Push",
-      "Full Field"
+      "Vocal Authority",
+      "Spirit Lift"
     ],
     "meters": [],
     "channelMode": true,
@@ -87,11 +84,7 @@
       "Canon Open": "Canon Open — Neutral GOLD starting point: keep the mic/source array centered and compare the color lanes at equal loudness before adding presence.",
       "Source True": "Source True — Preserves the microphone’s identity while the GOLD color path stays restrained; use it as a source-first vocal or acoustic reference.",
       "Root Anchor": "Root Anchor — Centers the lower body and Fe Weight so the source has a stable foundation without a hyped top.",
-      "Earth Hold": "Earth Hold — Adds grounded body and authority for thin or wandering sources; check the low-mid against the arrangement before increasing level.",
-      "Body Open": "Body Open — Balances Cu Body with Ag Air so a dense source gains chest and breathing room together.",
-      "Spirit Lift": "Spirit Lift — Moves emphasis toward Au Presence/Pt Authority for articulation and lift after the source has a solid center.",
-      "Sacred Push": "Sacred Push — A forward, colored GOLD push for a lead that must sit above the bus; match output before deciding it is better.",
-      "Full Field": "Full Field — The broadest GOLD color field: body, presence, and air are all engaged for a deliberate finished source rather than a neutral capture."
+      "Spirit Lift": "Spirit Lift — Moves emphasis toward Au Presence/Pt Authority for articulation and lift after the source has a solid center."
     }
   },
   {
@@ -110,6 +103,46 @@
     "description": "M50-referenced neutral source voicing for truthful level and tone comparisons: air, articulation, transient precision, and spatial reveal. SILVER is a reference voicing, not an automatic correction or universal flat-response promise.",
     "parameters": [
       {
+        "id": "AG_TRUTH",
+        "name": "Truth Field",
+        "type": "Float"
+      },
+      {
+        "id": "NI_FOCUS",
+        "name": "Precision",
+        "type": "Float"
+      },
+      {
+        "id": "CU_GROUND",
+        "name": "Ground",
+        "type": "Float"
+      },
+      {
+        "id": "AIR",
+        "name": "Air",
+        "type": "Float"
+      },
+      {
+        "id": "TRANSIENT",
+        "name": "Transient",
+        "type": "Float"
+      },
+      {
+        "id": "OUTPUT",
+        "name": "Output",
+        "type": "Float"
+      },
+      {
+        "id": "INPUT_GAIN",
+        "name": "Input",
+        "type": "Float"
+      },
+      {
+        "id": "MIX_BLEND",
+        "name": "Mix",
+        "type": "Float"
+      },
+      {
         "id": "channelmode",
         "name": "Channel Mode",
         "type": "Choice"
@@ -125,89 +158,35 @@
         "type": "Bool"
       },
       {
-        "id": "AG_TRUTH",
-        "name": "Truth Field",
-        "type": "Factory"
+        "id": "ref",
+        "name": "Reference",
+        "type": "Bool"
       },
       {
-        "id": "NI_FOCUS",
-        "name": "Precision",
-        "type": "Factory"
-      },
-      {
-        "id": "CU_GROUND",
-        "name": "Ground",
-        "type": "Factory"
-      },
-      {
-        "id": "AIR",
-        "name": "Air",
-        "type": "Factory"
-      },
-      {
-        "id": "TRANSIENT",
-        "name": "Transient",
-        "type": "Factory"
-      },
-      {
-        "id": "OUTPUT",
-        "name": "Output",
-        "type": "Factory"
-      },
-      {
-        "id": "INPUT_GAIN",
-        "name": "Input",
-        "type": "Factory"
-      },
-      {
-        "id": "MIX_BLEND",
-        "name": "Mix",
-        "type": "Factory"
+        "id": "refmatch",
+        "name": "Ref Match",
+        "type": "Float"
       }
     ],
     "presets": [
-      "Silver Prep [Stereo]",
-      "Reference Truth [Stereo]",
-      "Air Open [Stereo]",
-      "Transient Detail [Stereo]",
-      "Vocal Reveal [Stereo]",
-      "String Clarity [Stereo]",
-      "Piano Glass [Stereo]",
-      "Room Truth [Stereo]",
-      "Source True [Stereo]",
-      "Phi Balance [Stereo]",
-      "Breath Silver [Stereo]",
-      "Precision Field [Stereo]",
-      "Expansion Air [Stereo]",
-      "Neutral Transfer [Stereo]",
-      "Silver Prep [Mono]",
-      "Reference Truth [Mono]",
-      "Air Open [Mono]",
-      "Transient Detail [Mono]",
-      "Vocal Reveal [Mono]",
-      "String Clarity [Mono]",
-      "Piano Glass [Mono]",
-      "Room Truth [Mono]",
-      "Source True [Mono]",
-      "Phi Balance [Mono]",
-      "Breath Silver [Mono]",
-      "Precision Field [Mono]",
-      "Expansion Air [Mono]",
-      "Neutral Transfer [Mono]",
-      "Silver Prep [Dual Mono]",
-      "Reference Truth [Dual Mono]",
-      "Air Open [Dual Mono]",
-      "Transient Detail [Dual Mono]",
-      "Vocal Reveal [Dual Mono]",
-      "String Clarity [Dual Mono]",
-      "Piano Glass [Dual Mono]",
-      "Room Truth [Dual Mono]",
-      "Source True [Dual Mono]",
-      "Phi Balance [Dual Mono]",
-      "Breath Silver [Dual Mono]",
-      "Precision Field [Dual Mono]",
-      "Expansion Air [Dual Mono]",
-      "Neutral Transfer [Dual Mono]"
+      "M50 Reference [Stereo]",
+      "Vocal Reference [Stereo]",
+      "Transient Focus [Stereo]",
+      "Air Translation [Stereo]",
+      "Mastering Clarity [Stereo]",
+      "Instrument Detail [Stereo]",
+      "M50 Reference [Mono]",
+      "Vocal Reference [Mono]",
+      "Transient Focus [Mono]",
+      "Air Translation [Mono]",
+      "Mastering Clarity [Mono]",
+      "Instrument Detail [Mono]",
+      "M50 Reference [Dual Mono]",
+      "Vocal Reference [Dual Mono]",
+      "Transient Focus [Dual Mono]",
+      "Air Translation [Dual Mono]",
+      "Mastering Clarity [Dual Mono]",
+      "Instrument Detail [Dual Mono]"
     ],
     "meters": [],
     "channelMode": true,
@@ -217,50 +196,7 @@
     "imageRefs": [
       "assets/silver_bg.png"
     ],
-    "presetDescriptions": {
-      "Silver Prep [Stereo]": "Silver Prep — Silver Prep establishes the M50-referenced source center with Truth Field and Precision balanced for an honest first listen. Stereo variant: keep the linked center intact and audition width in the full mix.",
-      "Reference Truth [Stereo]": "Reference Truth — Reference Truth minimizes deliberate color so mic identity, level, and room contribution can be judged before processing. Stereo variant: keep the linked center intact and audition width in the full mix.",
-      "Air Open [Stereo]": "Air Open — Air Open lifts the upper reference field for openness while Ground and Truth keep the source anchored. Stereo variant: keep the linked center intact and audition width in the full mix.",
-      "Transient Detail [Stereo]": "Transient Detail — Transient Detail favors the Precision/Transient lanes so consonants, pick, and attack can be edited without a loudness lift. Stereo variant: keep the linked center intact and audition width in the full mix.",
-      "Vocal Reveal [Stereo]": "Vocal Reveal — Vocal Reveal brings diction and breath forward while preserving a stable vocal center. Stereo variant: keep the linked center intact and audition width in the full mix.",
-      "String Clarity [Stereo]": "String Clarity — String Clarity exposes bow, pick, and finger detail while keeping the instrument’s body from becoming brittle. Stereo variant: keep the linked center intact and audition width in the full mix.",
-      "Piano Glass [Stereo]": "Piano Glass — Piano Glass opens the upper piano harmonics and attack for a clean, articulated keyboard image. Stereo variant: keep the linked center intact and audition width in the full mix.",
-      "Room Truth [Stereo]": "Room Truth — Room Truth lets the real room and stereo edges speak so ambience can be evaluated before color. Stereo variant: keep the linked center intact and audition width in the full mix.",
-      "Source True [Stereo]": "Source True — Source True is the restrained mic-identity pass for comparing a take against the dry source. Stereo variant: keep the linked center intact and audition width in the full mix.",
-      "Phi Balance [Stereo]": "Phi Balance — Phi Balance places Truth, Ground, Air, and Transient in a centered reference relationship for mix decisions. Stereo variant: keep the linked center intact and audition width in the full mix.",
-      "Breath Silver [Stereo]": "Breath Silver — Breath Silver reveals low-level breath and release detail without turning the entire source into a bright effect. Stereo variant: keep the linked center intact and audition width in the full mix.",
-      "Precision Field [Stereo]": "Precision Field — Precision Field prioritizes attack and center placement for surgical edit and translation checks. Stereo variant: keep the linked center intact and audition width in the full mix.",
-      "Expansion Air [Stereo]": "Expansion Air — Expansion Air gives the reference field more upper openness and side information while retaining a stable center. Stereo variant: keep the linked center intact and audition width in the full mix.",
-      "Neutral Transfer [Stereo]": "Neutral Transfer — Neutral Transfer is the final comparison pass: keep the source honest while checking how the take travels between systems. Stereo variant: keep the linked center intact and audition width in the full mix.",
-      "Silver Prep [Mono]": "Silver Prep — Silver Prep establishes the M50-referenced source center with Truth Field and Precision balanced for an honest first listen. Mono variant: collapse the field and use it as a center-focused insert.",
-      "Reference Truth [Mono]": "Reference Truth — Reference Truth minimizes deliberate color so mic identity, level, and room contribution can be judged before processing. Mono variant: collapse the field and use it as a center-focused insert.",
-      "Air Open [Mono]": "Air Open — Air Open lifts the upper reference field for openness while Ground and Truth keep the source anchored. Mono variant: collapse the field and use it as a center-focused insert.",
-      "Transient Detail [Mono]": "Transient Detail — Transient Detail favors the Precision/Transient lanes so consonants, pick, and attack can be edited without a loudness lift. Mono variant: collapse the field and use it as a center-focused insert.",
-      "Vocal Reveal [Mono]": "Vocal Reveal — Vocal Reveal brings diction and breath forward while preserving a stable vocal center. Mono variant: collapse the field and use it as a center-focused insert.",
-      "String Clarity [Mono]": "String Clarity — String Clarity exposes bow, pick, and finger detail while keeping the instrument’s body from becoming brittle. Mono variant: collapse the field and use it as a center-focused insert.",
-      "Piano Glass [Mono]": "Piano Glass — Piano Glass opens the upper piano harmonics and attack for a clean, articulated keyboard image. Mono variant: collapse the field and use it as a center-focused insert.",
-      "Room Truth [Mono]": "Room Truth — Room Truth lets the real room and stereo edges speak so ambience can be evaluated before color. Mono variant: collapse the field and use it as a center-focused insert.",
-      "Source True [Mono]": "Source True — Source True is the restrained mic-identity pass for comparing a take against the dry source. Mono variant: collapse the field and use it as a center-focused insert.",
-      "Phi Balance [Mono]": "Phi Balance — Phi Balance places Truth, Ground, Air, and Transient in a centered reference relationship for mix decisions. Mono variant: collapse the field and use it as a center-focused insert.",
-      "Breath Silver [Mono]": "Breath Silver — Breath Silver reveals low-level breath and release detail without turning the entire source into a bright effect. Mono variant: collapse the field and use it as a center-focused insert.",
-      "Precision Field [Mono]": "Precision Field — Precision Field prioritizes attack and center placement for surgical edit and translation checks. Mono variant: collapse the field and use it as a center-focused insert.",
-      "Expansion Air [Mono]": "Expansion Air — Expansion Air gives the reference field more upper openness and side information while retaining a stable center. Mono variant: collapse the field and use it as a center-focused insert.",
-      "Neutral Transfer [Mono]": "Neutral Transfer — Neutral Transfer is the final comparison pass: keep the source honest while checking how the take travels between systems. Mono variant: collapse the field and use it as a center-focused insert.",
-      "Silver Prep [Dual Mono]": "Silver Prep — Silver Prep establishes the M50-referenced source center with Truth Field and Precision balanced for an honest first listen. Dual-mono variant: preserve independent left/right decisions for asymmetric sources.",
-      "Reference Truth [Dual Mono]": "Reference Truth — Reference Truth minimizes deliberate color so mic identity, level, and room contribution can be judged before processing. Dual-mono variant: preserve independent left/right decisions for asymmetric sources.",
-      "Air Open [Dual Mono]": "Air Open — Air Open lifts the upper reference field for openness while Ground and Truth keep the source anchored. Dual-mono variant: preserve independent left/right decisions for asymmetric sources.",
-      "Transient Detail [Dual Mono]": "Transient Detail — Transient Detail favors the Precision/Transient lanes so consonants, pick, and attack can be edited without a loudness lift. Dual-mono variant: preserve independent left/right decisions for asymmetric sources.",
-      "Vocal Reveal [Dual Mono]": "Vocal Reveal — Vocal Reveal brings diction and breath forward while preserving a stable vocal center. Dual-mono variant: preserve independent left/right decisions for asymmetric sources.",
-      "String Clarity [Dual Mono]": "String Clarity — String Clarity exposes bow, pick, and finger detail while keeping the instrument’s body from becoming brittle. Dual-mono variant: preserve independent left/right decisions for asymmetric sources.",
-      "Piano Glass [Dual Mono]": "Piano Glass — Piano Glass opens the upper piano harmonics and attack for a clean, articulated keyboard image. Dual-mono variant: preserve independent left/right decisions for asymmetric sources.",
-      "Room Truth [Dual Mono]": "Room Truth — Room Truth lets the real room and stereo edges speak so ambience can be evaluated before color. Dual-mono variant: preserve independent left/right decisions for asymmetric sources.",
-      "Source True [Dual Mono]": "Source True — Source True is the restrained mic-identity pass for comparing a take against the dry source. Dual-mono variant: preserve independent left/right decisions for asymmetric sources.",
-      "Phi Balance [Dual Mono]": "Phi Balance — Phi Balance places Truth, Ground, Air, and Transient in a centered reference relationship for mix decisions. Dual-mono variant: preserve independent left/right decisions for asymmetric sources.",
-      "Breath Silver [Dual Mono]": "Breath Silver — Breath Silver reveals low-level breath and release detail without turning the entire source into a bright effect. Dual-mono variant: preserve independent left/right decisions for asymmetric sources.",
-      "Precision Field [Dual Mono]": "Precision Field — Precision Field prioritizes attack and center placement for surgical edit and translation checks. Dual-mono variant: preserve independent left/right decisions for asymmetric sources.",
-      "Expansion Air [Dual Mono]": "Expansion Air — Expansion Air gives the reference field more upper openness and side information while retaining a stable center. Dual-mono variant: preserve independent left/right decisions for asymmetric sources.",
-      "Neutral Transfer [Dual Mono]": "Neutral Transfer — Neutral Transfer is the final comparison pass: keep the source honest while checking how the take travels between systems. Dual-mono variant: preserve independent left/right decisions for asymmetric sources."
-    }
+    "presetDescriptions": {}
   },
   {
     "id": "WPR",
@@ -443,10 +379,10 @@
       "BROADCAST WARMTH [Stereo]",
       "DARK SHADOW [Stereo]",
       "IRON DRIVE CORE [Stereo]",
-      "SILVER FOIL JENSEN [Stereo]",
+      "SILVER FOIL SHEEN [Stereo]",
       "MAGNETIC CRUNCH [Stereo]",
-      "LUNDAHL DEEP OPEN [Stereo]",
-      "CINEMAG FAT BOTTOM [Stereo]",
+      "DEEP AND OPEN [Stereo]",
+      "FAT BOTTOM [Stereo]",
       "MU-METAL SILK [Stereo]",
       "HYSTERESIS HEAT [Stereo]",
       "BIFILAR FOCUS [Stereo]",
@@ -470,10 +406,10 @@
       "BROADCAST WARMTH [Mono]",
       "DARK SHADOW [Mono]",
       "IRON DRIVE CORE [Mono]",
-      "SILVER FOIL JENSEN [Mono]",
+      "SILVER FOIL SHEEN [Mono]",
       "MAGNETIC CRUNCH [Mono]",
-      "LUNDAHL DEEP OPEN [Mono]",
-      "CINEMAG FAT BOTTOM [Mono]",
+      "DEEP AND OPEN [Mono]",
+      "FAT BOTTOM [Mono]",
       "MU-METAL SILK [Mono]",
       "HYSTERESIS HEAT [Mono]",
       "BIFILAR FOCUS [Mono]",
@@ -497,10 +433,10 @@
       "BROADCAST WARMTH [Dual Mono]",
       "DARK SHADOW [Dual Mono]",
       "IRON DRIVE CORE [Dual Mono]",
-      "SILVER FOIL JENSEN [Dual Mono]",
+      "SILVER FOIL SHEEN [Dual Mono]",
       "MAGNETIC CRUNCH [Dual Mono]",
-      "LUNDAHL DEEP OPEN [Dual Mono]",
-      "CINEMAG FAT BOTTOM [Dual Mono]",
+      "DEEP AND OPEN [Dual Mono]",
+      "FAT BOTTOM [Dual Mono]",
       "MU-METAL SILK [Dual Mono]",
       "HYSTERESIS HEAT [Dual Mono]",
       "BIFILAR FOCUS [Dual Mono]",
@@ -547,10 +483,7 @@
       "BROADCAST WARMTH [Stereo]": "BROADCAST WARMTH — Softens the ribbon/transformer contour for intimate, rounded sources. Stereo variant: keep the linked center intact and audition width in the full mix.",
       "DARK SHADOW [Stereo]": "DARK SHADOW — Uses a darker ribbon/transformer contour for harsh or over-bright sources. Stereo variant: keep the linked center intact and audition width in the full mix.",
       "IRON DRIVE CORE [Stereo]": "IRON DRIVE CORE — Moves the transformer and hysteresis lanes forward for deliberate iron color. Stereo variant: keep the linked center intact and audition width in the full mix.",
-      "SILVER FOIL JENSEN [Stereo]": "SILVER FOIL JENSEN — Chooses a named transformer/material contour while keeping the ribbon element as the source identity. Stereo variant: keep the linked center intact and audition width in the full mix.",
       "MAGNETIC CRUNCH [Stereo]": "MAGNETIC CRUNCH — Moves the transformer and hysteresis lanes forward for deliberate iron color. Stereo variant: keep the linked center intact and audition width in the full mix.",
-      "LUNDAHL DEEP OPEN [Stereo]": "LUNDAHL DEEP OPEN — Chooses a named transformer/material contour while keeping the ribbon element as the source identity. Stereo variant: keep the linked center intact and audition width in the full mix.",
-      "CINEMAG FAT BOTTOM [Stereo]": "CINEMAG FAT BOTTOM — Chooses a named transformer/material contour while keeping the ribbon element as the source identity. Stereo variant: keep the linked center intact and audition width in the full mix.",
       "MU-METAL SILK [Stereo]": "MU-METAL SILK — Chooses a named transformer/material contour while keeping the ribbon element as the source identity. Stereo variant: keep the linked center intact and audition width in the full mix.",
       "HYSTERESIS HEAT [Stereo]": "HYSTERESIS HEAT — Adds controlled hysteresis heat after the ribbon mechanics are stable. Stereo variant: keep the linked center intact and audition width in the full mix.",
       "BIFILAR FOCUS [Stereo]": "BIFILAR FOCUS — Sets a deliberate ribbon pressure, pattern, and transformer starting point; match the dry mic before judging color. Stereo variant: keep the linked center intact and audition width in the full mix.",
@@ -574,10 +507,7 @@
       "BROADCAST WARMTH [Mono]": "BROADCAST WARMTH — Softens the ribbon/transformer contour for intimate, rounded sources. Mono variant: collapse the field and use it as a center-focused insert.",
       "DARK SHADOW [Mono]": "DARK SHADOW — Uses a darker ribbon/transformer contour for harsh or over-bright sources. Mono variant: collapse the field and use it as a center-focused insert.",
       "IRON DRIVE CORE [Mono]": "IRON DRIVE CORE — Moves the transformer and hysteresis lanes forward for deliberate iron color. Mono variant: collapse the field and use it as a center-focused insert.",
-      "SILVER FOIL JENSEN [Mono]": "SILVER FOIL JENSEN — Chooses a named transformer/material contour while keeping the ribbon element as the source identity. Mono variant: collapse the field and use it as a center-focused insert.",
       "MAGNETIC CRUNCH [Mono]": "MAGNETIC CRUNCH — Moves the transformer and hysteresis lanes forward for deliberate iron color. Mono variant: collapse the field and use it as a center-focused insert.",
-      "LUNDAHL DEEP OPEN [Mono]": "LUNDAHL DEEP OPEN — Chooses a named transformer/material contour while keeping the ribbon element as the source identity. Mono variant: collapse the field and use it as a center-focused insert.",
-      "CINEMAG FAT BOTTOM [Mono]": "CINEMAG FAT BOTTOM — Chooses a named transformer/material contour while keeping the ribbon element as the source identity. Mono variant: collapse the field and use it as a center-focused insert.",
       "MU-METAL SILK [Mono]": "MU-METAL SILK — Chooses a named transformer/material contour while keeping the ribbon element as the source identity. Mono variant: collapse the field and use it as a center-focused insert.",
       "HYSTERESIS HEAT [Mono]": "HYSTERESIS HEAT — Adds controlled hysteresis heat after the ribbon mechanics are stable. Mono variant: collapse the field and use it as a center-focused insert.",
       "BIFILAR FOCUS [Mono]": "BIFILAR FOCUS — Sets a deliberate ribbon pressure, pattern, and transformer starting point; match the dry mic before judging color. Mono variant: collapse the field and use it as a center-focused insert.",
@@ -601,10 +531,7 @@
       "BROADCAST WARMTH [Dual Mono]": "BROADCAST WARMTH — Softens the ribbon/transformer contour for intimate, rounded sources. Dual-mono variant: preserve independent left/right decisions for asymmetric sources.",
       "DARK SHADOW [Dual Mono]": "DARK SHADOW — Uses a darker ribbon/transformer contour for harsh or over-bright sources. Dual-mono variant: preserve independent left/right decisions for asymmetric sources.",
       "IRON DRIVE CORE [Dual Mono]": "IRON DRIVE CORE — Moves the transformer and hysteresis lanes forward for deliberate iron color. Dual-mono variant: preserve independent left/right decisions for asymmetric sources.",
-      "SILVER FOIL JENSEN [Dual Mono]": "SILVER FOIL JENSEN — Chooses a named transformer/material contour while keeping the ribbon element as the source identity. Dual-mono variant: preserve independent left/right decisions for asymmetric sources.",
       "MAGNETIC CRUNCH [Dual Mono]": "MAGNETIC CRUNCH — Moves the transformer and hysteresis lanes forward for deliberate iron color. Dual-mono variant: preserve independent left/right decisions for asymmetric sources.",
-      "LUNDAHL DEEP OPEN [Dual Mono]": "LUNDAHL DEEP OPEN — Chooses a named transformer/material contour while keeping the ribbon element as the source identity. Dual-mono variant: preserve independent left/right decisions for asymmetric sources.",
-      "CINEMAG FAT BOTTOM [Dual Mono]": "CINEMAG FAT BOTTOM — Chooses a named transformer/material contour while keeping the ribbon element as the source identity. Dual-mono variant: preserve independent left/right decisions for asymmetric sources.",
       "MU-METAL SILK [Dual Mono]": "MU-METAL SILK — Chooses a named transformer/material contour while keeping the ribbon element as the source identity. Dual-mono variant: preserve independent left/right decisions for asymmetric sources.",
       "HYSTERESIS HEAT [Dual Mono]": "HYSTERESIS HEAT — Adds controlled hysteresis heat after the ribbon mechanics are stable. Dual-mono variant: preserve independent left/right decisions for asymmetric sources.",
       "BIFILAR FOCUS [Dual Mono]": "BIFILAR FOCUS — Sets a deliberate ribbon pressure, pattern, and transformer starting point; match the dry mic before judging color. Dual-mono variant: preserve independent left/right decisions for asymmetric sources.",
@@ -633,16 +560,16 @@
     ],
     "placement": "Insert Safe",
     "placementNote": "vocal/source protection and tone",
-    "description": "Vocal shield for plosive and sibilance control with a restrained drive stage and parallel mix.",
+    "description": "Vocal shield for plosive and sibilance control with parallel mix.",
     "parameters": [
-      {
-        "id": "gainmatch",
-        "name": "Gain Match",
-        "type": "Bool"
-      },
       {
         "id": "power",
         "name": "Power",
+        "type": "Bool"
+      },
+      {
+        "id": "gainmatch",
+        "name": "Gain Match",
         "type": "Bool"
       },
       {
@@ -653,11 +580,6 @@
       {
         "id": "sibilance",
         "name": "Sibilance",
-        "type": "Float"
-      },
-      {
-        "id": "drive",
-        "name": "Drive",
         "type": "Float"
       },
       {
@@ -800,94 +722,124 @@
     "description": "Three-voice vocal harmonizer with key, scale, chord, pitch correction, voice gain, pan, fine tune, and Phi field control. The current left/right voices use the repaired high-quality overlap-add pitch path for clean stereo harmonies.",
     "parameters": [
       {
-        "id": "DIATONIC",
-        "name": "DIATONIC",
-        "type": "Referenced"
-      },
-      {
-        "id": "CHORD",
-        "name": "CHORD",
-        "type": "Referenced"
-      },
-      {
-        "id": "KEY",
-        "name": "KEY",
-        "type": "Referenced"
-      },
-      {
-        "id": "SCALE",
-        "name": "SCALE",
-        "type": "Referenced"
-      },
-      {
         "id": "L_GAIN",
-        "name": "L_GAIN",
-        "type": "Referenced"
-      },
-      {
-        "id": "R_GAIN",
-        "name": "R_GAIN",
-        "type": "Referenced"
-      },
-      {
-        "id": "C_GAIN",
-        "name": "C_GAIN",
-        "type": "Referenced"
+        "name": "Voice L Gain",
+        "type": "Float"
       },
       {
         "id": "L_PAN",
-        "name": "L_PAN",
-        "type": "Referenced"
+        "name": "Voice L Pan",
+        "type": "Float"
       },
       {
-        "id": "R_PAN",
-        "name": "R_PAN",
-        "type": "Referenced"
-      },
-      {
-        "id": "BYPASS",
-        "name": "BYPASS",
-        "type": "Referenced"
-      },
-      {
-        "id": "PITCH_CORRECT",
-        "name": "PITCH_CORRECT",
-        "type": "Referenced"
-      },
-      {
-        "id": "PC_AMOUNT",
-        "name": "PC_AMOUNT",
-        "type": "Referenced"
-      },
-      {
-        "id": "FINE_TUNE",
-        "name": "FINE_TUNE",
-        "type": "Referenced"
-      },
-      {
-        "id": "PHI_FIELD",
-        "name": "PHI_FIELD",
-        "type": "Referenced"
+        "id": "L_IV",
+        "name": "Voice L Interval",
+        "type": "Choice"
       },
       {
         "id": "L_ON",
-        "name": "L_ON",
-        "type": "Referenced"
+        "name": "Voice L On",
+        "type": "Bool"
+      },
+      {
+        "id": "R_GAIN",
+        "name": "Voice R Gain",
+        "type": "Float"
+      },
+      {
+        "id": "R_PAN",
+        "name": "Voice R Pan",
+        "type": "Float"
+      },
+      {
+        "id": "R_IV",
+        "name": "Voice R Interval",
+        "type": "Choice"
       },
       {
         "id": "R_ON",
-        "name": "R_ON",
-        "type": "Referenced"
+        "name": "Voice R On",
+        "type": "Bool"
+      },
+      {
+        "id": "C_GAIN",
+        "name": "Center Gain",
+        "type": "Float"
+      },
+      {
+        "id": "C_ON",
+        "name": "Center On",
+        "type": "Bool"
+      },
+      {
+        "id": "DIATONIC",
+        "name": "Diatonic Mode",
+        "type": "Bool"
+      },
+      {
+        "id": "KEY",
+        "name": "Key",
+        "type": "Choice"
+      },
+      {
+        "id": "SCALE",
+        "name": "Scale",
+        "type": "Choice"
       },
       {
         "id": "OUT_GAIN",
-        "name": "OUT_GAIN",
-        "type": "Referenced"
+        "name": "Output Gain",
+        "type": "Float"
+      },
+      {
+        "id": "BYPASS",
+        "name": "Bypass",
+        "type": "Bool"
+      },
+      {
+        "id": "BUS_SAFE",
+        "name": "Bus Safe",
+        "type": "Bool"
+      },
+      {
+        "id": "PHI_FIELD",
+        "name": "Phi Field",
+        "type": "Bool"
+      },
+      {
+        "id": "CHORD",
+        "name": "Chord Type",
+        "type": "Choice"
+      },
+      {
+        "id": "PITCH_CORRECT",
+        "name": "Pre Tune Field",
+        "type": "Bool"
+      },
+      {
+        "id": "PC_AMOUNT",
+        "name": "Pre Tune Amount",
+        "type": "Float"
+      },
+      {
+        "id": "FINE_TUNE",
+        "name": "Field Tune Cents",
+        "type": "Float"
+      },
+      {
+        "id": "channelmode",
+        "name": "Channel Mode",
+        "type": "Choice"
+      },
+      {
+        "id": "dualmonolink",
+        "name": "Dual Mono Link",
+        "type": "Choice"
       },
       {
         "id": "GAINMATCH",
-        "name": "GAINMATCH",
-        "type": "Referenced"
+        "name": "Gain Match",
+        "type": "Bool"
       }
     ],
     "presets": [
@@ -1004,63 +956,68 @@
     "parameters": [
       {
         "id": "MODE",
-        "name": "MODE",
-        "type": "Referenced"
+        "name": "Mic Mode",
+        "type": "Choice"
       },
       {
         "id": "SPREAD",
-        "name": "SPREAD",
-        "type": "Referenced"
+        "name": "Spread (ms)",
+        "type": "Float"
       },
       {
         "id": "DRIFT",
-        "name": "DRIFT",
-        "type": "Referenced"
+        "name": "Drift (%)",
+        "type": "Float"
       },
       {
         "id": "MIX",
-        "name": "MIX",
-        "type": "Referenced"
+        "name": "Mix (%)",
+        "type": "Float"
       },
       {
         "id": "MIC1_GAIN",
-        "name": "MIC1_GAIN",
-        "type": "Referenced"
+        "name": "Mic 1 Gain",
+        "type": "Float"
       },
       {
         "id": "MIC2_GAIN",
-        "name": "MIC2_GAIN",
-        "type": "Referenced"
+        "name": "Mic 2 Gain",
+        "type": "Float"
       },
       {
         "id": "MIC3_GAIN",
-        "name": "MIC3_GAIN",
-        "type": "Referenced"
+        "name": "Mic 3 Gain",
+        "type": "Float"
       },
       {
         "id": "MIC2_PROX",
-        "name": "MIC2_PROX",
-        "type": "Referenced"
+        "name": "Chest Proximity",
+        "type": "Float"
       },
       {
         "id": "MIC3_PAN",
-        "name": "MIC3_PAN",
-        "type": "Referenced"
+        "name": "Head Pan",
+        "type": "Float"
       },
       {
         "id": "OUT_GAIN",
-        "name": "OUT_GAIN",
-        "type": "Referenced"
+        "name": "Output Gain",
+        "type": "Float"
+      },
+      {
+        "id": "gainmatch",
+        "name": "Gain Match",
+        "type": "Bool"
       },
       {
         "id": "channelmode",
-        "name": "channelmode",
-        "type": "Referenced"
+        "name": "Channel Mode",
+        "type": "Choice"
       },
       {
         "id": "dualmonolink",
-        "name": "dualmonolink",
-        "type": "Referenced"
+        "name": "Dual Mono Link",
+        "type": "Choice"
       }
     ],
     "presets": [
@@ -1078,6 +1035,7 @@
       "PHI ACTIVE [Stereo]",
       "PHI PUSH [Stereo]",
       "PHI EXPANSION [Stereo]",
+      "DJ TRANSITION SPACE [Stereo]",
       "ECHOLOCATE CANON [Mono]",
       "CLOSE CENTER [Mono]",
       "WIDE CALL [Mono]",
@@ -1092,6 +1050,7 @@
       "PHI ACTIVE [Mono]",
       "PHI PUSH [Mono]",
       "PHI EXPANSION [Mono]",
+      "DJ TRANSITION SPACE [Mono]",
       "ECHOLOCATE CANON [Dual Mono]",
       "CLOSE CENTER [Dual Mono]",
       "WIDE CALL [Dual Mono]",
@@ -1105,12 +1064,13 @@
       "PHI OPEN [Dual Mono]",
       "PHI ACTIVE [Dual Mono]",
       "PHI PUSH [Dual Mono]",
-      "PHI EXPANSION [Dual Mono]"
+      "PHI EXPANSION [Dual Mono]",
+      "DJ TRANSITION SPACE [Dual Mono]"
     ],
     "meters": [],
     "channelMode": true,
     "dualMono": true,
-    "gainMatch": false,
+    "gainMatch": true,
     "sidechain": false,
     "imageRefs": [
       "resources/echolocate.png"
@@ -1249,6 +1209,21 @@
         "id": "gainmatch",
         "name": "Gain Match",
         "type": "Bool"
+      },
+      {
+        "id": "key_hp",
+        "name": "Detector High-Pass",
+        "type": "Float"
+      },
+      {
+        "id": "key_lp",
+        "name": "Detector Low-Pass",
+        "type": "Float"
+      },
+      {
+        "id": "key_listen",
+        "name": "Detector Listen",
+        "type": "Bool"
       }
     ],
     "presets": [
@@ -1259,7 +1234,19 @@
       "KEY + DUCK LOCK [Stereo]",
       "DRUM TIGHT GUARD [Stereo]",
       "MONO WALL HOLD [Mono]",
-      "DUAL MONO LOCK [Dual Mono]"
+      "DUAL MONO LOCK [Dual Mono]",
+      "VOCAL ROOM TAIL [Stereo]",
+      "VOCAL HARD EDIT [Stereo]",
+      "RAP PAUSE CLEAN [Stereo]",
+      "KICK SUB KEY [Stereo]",
+      "SNARE SHELL TIGHT [Stereo]",
+      "HAT CHATTER CUT [Stereo]",
+      "BASS KICK POCKET [Stereo]",
+      "PAD BREATH KEY [Stereo]",
+      "MUSIC BUS DUCK [Stereo]",
+      "FX RETURN SHADOW [Stereo]",
+      "DUAL MONO PERC LOCK [Dual Mono]",
+      "DUAL MONO AMBIENCE [Dual Mono]"
     ],
     "meters": [
       {
@@ -1356,17 +1343,174 @@
         "id": "gainmatch",
         "name": "Gain Match",
         "type": "Bool"
+      },
+      {
+        "id": "animationactive",
+        "name": "Animation Active",
+        "type": "Bool"
+      },
+      {
+        "id": "channelmode",
+        "name": "Channel Mode",
+        "type": "Choice"
+      },
+      {
+        "id": "dualmonolink",
+        "name": "Dual Mono Link",
+        "type": "Choice"
+      },
+      {
+        "id": "mb_on",
+        "name": "Multiband",
+        "type": "Bool"
+      },
+      {
+        "id": "mb_x1",
+        "name": "Crossover Low-Mid",
+        "type": "Float"
+      },
+      {
+        "id": "mb_x2",
+        "name": "Crossover Mid-High",
+        "type": "Float"
+      },
+      {
+        "id": "mb1_micro",
+        "name": "Low Micro Peak",
+        "type": "Float"
+      },
+      {
+        "id": "mb1_meso",
+        "name": "Low Meso Density",
+        "type": "Float"
+      },
+      {
+        "id": "mb1_macro",
+        "name": "Low Macro Level",
+        "type": "Float"
+      },
+      {
+        "id": "mb1_makeup",
+        "name": "Low Makeup Gain",
+        "type": "Float"
+      },
+      {
+        "id": "mb1_solo",
+        "name": "Low Solo",
+        "type": "Bool"
+      },
+      {
+        "id": "mb2_micro",
+        "name": "Mid Micro Peak",
+        "type": "Float"
+      },
+      {
+        "id": "mb2_meso",
+        "name": "Mid Meso Density",
+        "type": "Float"
+      },
+      {
+        "id": "mb2_macro",
+        "name": "Mid Macro Level",
+        "type": "Float"
+      },
+      {
+        "id": "mb2_makeup",
+        "name": "Mid Makeup Gain",
+        "type": "Float"
+      },
+      {
+        "id": "mb2_solo",
+        "name": "Mid Solo",
+        "type": "Bool"
+      },
+      {
+        "id": "mb3_micro",
+        "name": "High Micro Peak",
+        "type": "Float"
+      },
+      {
+        "id": "mb3_meso",
+        "name": "High Meso Density",
+        "type": "Float"
+      },
+      {
+        "id": "mb3_macro",
+        "name": "High Macro Level",
+        "type": "Float"
+      },
+      {
+        "id": "mb3_makeup",
+        "name": "High Makeup Gain",
+        "type": "Float"
+      },
+      {
+        "id": "mb3_solo",
+        "name": "High Solo",
+        "type": "Bool"
+      },
+      {
+        "id": "atk_scale",
+        "name": "Attack",
+        "type": "Float"
+      },
+      {
+        "id": "rel_scale",
+        "name": "Release",
+        "type": "Float"
+      },
+      {
+        "id": "mb1_atk",
+        "name": "Low Attack",
+        "type": "Float"
+      },
+      {
+        "id": "mb1_rel",
+        "name": "Low Release",
+        "type": "Float"
+      },
+      {
+        "id": "mb2_atk",
+        "name": "Mid Attack",
+        "type": "Float"
+      },
+      {
+        "id": "mb2_rel",
+        "name": "Mid Release",
+        "type": "Float"
+      },
+      {
+        "id": "mb3_atk",
+        "name": "High Attack",
+        "type": "Float"
+      },
+      {
+        "id": "mb3_rel",
+        "name": "High Release",
+        "type": "Float"
       }
     ],
     "presets": [
       "TRANSPARENT PASS [Stereo]",
       "VOCAL LEVELER [Stereo]",
+      "HORN LEVELER [Stereo]",
       "DIALOG STEADY [Stereo]",
       "DRUM BUS CATCH [Stereo]",
       "MIX BUS GLUE [Stereo]",
-      "TRANSIENT GUARD [Stereo]",
+      "BASS HOLD [Stereo]",
+      "BRASS TAMER [Stereo]",
       "MONO LEVEL HOLD [Mono]",
-      "DUAL MONO CONTROL [Dual]"
+      "DUAL LEVELER [Dual]",
+      "AUTO LEVEL [Stereo]",
+      "HOT TRACK GUARD [Stereo]",
+      "MASTERING TRIM [Stereo]",
+      "BROADCAST READY [Mono]",
+      "DUAL MONO AUTO [Dual]",
+      "MB VOCAL TAMER [Stereo]",
+      "MB BASS CONTROL [Stereo]",
+      "MB MIX BUS GLUE [Stereo]",
+      "MB DRUM BUS [Stereo]",
+      "MB MASTER GENTLE [Stereo]"
     ],
     "meters": [
       {
@@ -1413,9 +1557,7 @@
       "DIALOG STEADY [Stereo]": "DIALOG STEADY — Lets Micro Peak catch consonant spikes while Meso Density and Macro Level keep the phrase even. Stereo variant: keep the linked center intact and audition width in the full mix.",
       "DRUM BUS CATCH [Stereo]": "DRUM BUS CATCH — Catches drum peaks without erasing the hit; use Meso Density only as the bus settles. Stereo variant: keep the linked center intact and audition width in the full mix.",
       "MIX BUS GLUE [Stereo]": "MIX BUS GLUE — Applies gentle multi-timescale glue to a bus; keep Gain Match independent of this preset. Stereo variant: keep the linked center intact and audition width in the full mix.",
-      "TRANSIENT GUARD [Stereo]": "TRANSIENT GUARD — Favors Micro Peak control and leaves the phrase-level Macro lane more open. Stereo variant: keep the linked center intact and audition width in the full mix.",
-      "MONO LEVEL HOLD [Mono]": "MONO LEVEL HOLD — Uses the OTIS leveler in the selected channel layout; compare both channels at matched output. Mono variant: collapse the field and use it as a center-focused insert.",
-      "DUAL MONO CONTROL [Dual]": "DUAL MONO CONTROL — Uses the OTIS leveler in the selected channel layout; compare both channels at matched output. Dual variant: keep channel decisions independent when the source is asymmetric."
+      "MONO LEVEL HOLD [Mono]": "MONO LEVEL HOLD — Uses the OTIS leveler in the selected channel layout; compare both channels at matched output. Mono variant: collapse the field and use it as a center-focused insert."
     }
   },
   {
@@ -1433,6 +1575,36 @@
     "description": "Pressure-activated dynamics processor with intentional aggressive Drive excitation, pressure-dependent density, controlled Maximize gain, and ceiling containment. DEBO Output controls delivery after the drive/pressure stage, so deliberate distortion can remain while output is reduced. In the DEBO -> DEPTH_BOOST_PRO hybrid, DEBO creates and controls character first; Depth Boost Pro then places it through DIH Field State and can apply optional post-field Spatial Gain reduction.",
     "parameters": [
       {
+        "id": "INPUT",
+        "name": "Input",
+        "type": "Float"
+      },
+      {
+        "id": "DRIVE",
+        "name": "Drive",
+        "type": "Float"
+      },
+      {
+        "id": "MAXIMIZE",
+        "name": "Maximize",
+        "type": "Float"
+      },
+      {
+        "id": "DEPTH",
+        "name": "Depth",
+        "type": "Float"
+      },
+      {
+        "id": "CLARITY",
+        "name": "Clarity",
+        "type": "Float"
+      },
+      {
+        "id": "OUTPUT",
+        "name": "Output",
+        "type": "Float"
+      },
+      {
         "id": "POWER",
         "name": "Power",
         "type": "Bool"
@@ -1448,34 +1620,149 @@
         "type": "Bool"
       },
       {
-        "id": "INPUT",
-        "name": "Input",
-        "type": "Factory"
+        "id": "MB_ON",
+        "name": "Multiband",
+        "type": "Bool"
       },
       {
-        "id": "DRIVE",
-        "name": "Drive",
-        "type": "Factory"
+        "id": "MB_X1",
+        "name": "Crossover Low/Mid",
+        "type": "Float"
       },
       {
-        "id": "MAXIMIZE",
-        "name": "Maximize",
-        "type": "Factory"
+        "id": "MB_X2",
+        "name": "Crossover Mid/High",
+        "type": "Float"
       },
       {
-        "id": "DEPTH",
-        "name": "Depth",
-        "type": "Factory"
+        "id": "MB1_DRIVE",
+        "name": "Low Drive",
+        "type": "Float"
       },
       {
-        "id": "CLARITY",
-        "name": "Clarity",
-        "type": "Factory"
+        "id": "MB1_MAXIMIZE",
+        "name": "Low Maximize",
+        "type": "Float"
       },
       {
-        "id": "OUTPUT",
-        "name": "Output",
-        "type": "Factory"
+        "id": "MB1_DEPTH",
+        "name": "Low Depth",
+        "type": "Float"
+      },
+      {
+        "id": "MB1_CLARITY",
+        "name": "Low Clarity",
+        "type": "Float"
+      },
+      {
+        "id": "MB1_TRIM",
+        "name": "Low Trim",
+        "type": "Float"
+      },
+      {
+        "id": "MB1_SOLO",
+        "name": "Low Solo",
+        "type": "Bool"
+      },
+      {
+        "id": "MB2_DRIVE",
+        "name": "Mid Drive",
+        "type": "Float"
+      },
+      {
+        "id": "MB2_MAXIMIZE",
+        "name": "Mid Maximize",
+        "type": "Float"
+      },
+      {
+        "id": "MB2_DEPTH",
+        "name": "Mid Depth",
+        "type": "Float"
+      },
+      {
+        "id": "MB2_CLARITY",
+        "name": "Mid Clarity",
+        "type": "Float"
+      },
+      {
+        "id": "MB2_TRIM",
+        "name": "Mid Trim",
+        "type": "Float"
+      },
+      {
+        "id": "MB2_SOLO",
+        "name": "Mid Solo",
+        "type": "Bool"
+      },
+      {
+        "id": "MB3_DRIVE",
+        "name": "High Drive",
+        "type": "Float"
+      },
+      {
+        "id": "MB3_MAXIMIZE",
+        "name": "High Maximize",
+        "type": "Float"
+      },
+      {
+        "id": "MB3_DEPTH",
+        "name": "High Depth",
+        "type": "Float"
+      },
+      {
+        "id": "MB3_CLARITY",
+        "name": "High Clarity",
+        "type": "Float"
+      },
+      {
+        "id": "MB3_TRIM",
+        "name": "High Trim",
+        "type": "Float"
+      },
+      {
+        "id": "MB3_SOLO",
+        "name": "High Solo",
+        "type": "Bool"
+      },
+      {
+        "id": "ATTACK",
+        "name": "Attack",
+        "type": "Float"
+      },
+      {
+        "id": "RELEASE",
+        "name": "Release",
+        "type": "Float"
+      },
+      {
+        "id": "MB1_ATTACK",
+        "name": "Low Attack",
+        "type": "Float"
+      },
+      {
+        "id": "MB1_RELEASE",
+        "name": "Low Release",
+        "type": "Float"
+      },
+      {
+        "id": "MB2_ATTACK",
+        "name": "Mid Attack",
+        "type": "Float"
+      },
+      {
+        "id": "MB2_RELEASE",
+        "name": "Mid Release",
+        "type": "Float"
+      },
+      {
+        "id": "MB3_ATTACK",
+        "name": "High Attack",
+        "type": "Float"
+      },
+      {
+        "id": "MB3_RELEASE",
+        "name": "High Release",
+        "type": "Float"
       }
     ],
     "presets": [
@@ -1492,7 +1779,17 @@
       "DRUM REINFORCE [Stereo]",
       "MIX BUS SETTLE [Stereo]",
       "PARALLEL BREACH [Stereo]",
-      "MASTER FIELD [Stereo]"
+      "MASTER FIELD [Stereo]",
+      "FLOWER CLOSED [Stereo]",
+      "RAW PRESSURE [Stereo]",
+      "AUTO LEVEL [Stereo]",
+      "HOT INPUT GUARD [Stereo]",
+      "MASTERING CEILING [Stereo]",
+      "MB VOCAL HOLD [Stereo]",
+      "MB LOW END WALL [Stereo]",
+      "MB MIX BUS SETTLE [Stereo]",
+      "MB DRUM REINFORCE [Stereo]",
+      "MB MASTER FIELD [Stereo]"
     ],
     "meters": [
       {
@@ -1572,22 +1869,37 @@
       {
         "id": "power",
         "name": "Power",
-        "type": "Factory"
+        "type": "Float"
       },
       {
         "id": "attack",
         "name": "Attack",
-        "type": "Factory"
+        "type": "Float"
       },
       {
         "id": "sustain",
         "name": "Sustain",
-        "type": "Factory"
+        "type": "Float"
       },
       {
         "id": "gainmatch",
         "name": "Gain Match",
-        "type": "Factory"
+        "type": "Float"
+      },
+      {
+        "id": "key",
+        "name": "Key (sidechain detect)",
+        "type": "Bool"
+      },
+      {
+        "id": "duck",
+        "name": "Duck (sidechain)",
+        "type": "Bool"
+      },
+      {
+        "id": "duckamount",
+        "name": "Duck Amount",
+        "type": "Float"
       }
     ],
     "presets": [
@@ -1637,8 +1949,8 @@
         "reading": "It reports balance; it does not move controls automatically."
       }
     ],
-    "channelMode": true,
-    "dualMono": true,
+    "channelMode": false,
+    "dualMono": false,
     "gainMatch": true,
     "sidechain": false,
     "imageRefs": [
@@ -1701,6 +2013,11 @@
         "type": "Choice"
       },
       {
+        "id": "character",
+        "name": "Bass Character",
+        "type": "Choice"
+      },
+      {
         "id": "input",
         "name": "Input",
         "type": "Float"
@@ -1714,6 +2031,21 @@
         "id": "gainmatch",
         "name": "Gain Match",
         "type": "Bool"
+      },
+      {
+        "id": "sidechain_enable",
+        "name": "Sidechain Key",
+        "type": "Bool"
+      },
+      {
+        "id": "sidechain_duck",
+        "name": "Sidechain Duck",
+        "type": "Float"
+      },
+      {
+        "id": "sidechain_recovery",
+        "name": "Sidechain Recovery",
+        "type": "Float"
       }
     ],
     "presets": [
@@ -1730,7 +2062,9 @@
       "KICK PRESSURE",
       "ABYSS BLOOM",
       "TIDAL TRACE",
-      "SHALLOW CURRENT"
+      "SHALLOW CURRENT",
+      "KICK DUCK FOUNDATION",
+      "GENTLE KEY BREATH"
     ],
     "meters": [],
     "channelMode": false,
@@ -1775,71 +2109,126 @@
     "description": "Low-end impact and body shaper with excavation, weight, resonance, reverse motion, drive, and balance. A named optional Sidechain supports kick-controlled Stone Duck and remains inactive until Sidechain Key is enabled.",
     "parameters": [
       {
-        "id": "gate",
-        "name": "gate",
-        "type": "Referenced"
-      },
-      {
         "id": "input",
-        "name": "input",
-        "type": "Referenced"
-      },
-      {
-        "id": "output",
-        "name": "output",
-        "type": "Referenced"
-      },
-      {
-        "id": "channelmode",
-        "name": "channelmode",
-        "type": "Referenced"
-      },
-      {
-        "id": "gainmatch",
-        "name": "gainmatch",
-        "type": "Referenced"
+        "name": "Input",
+        "type": "Float"
       },
       {
         "id": "excavation",
-        "name": "excavation",
-        "type": "Referenced"
-      },
-      {
-        "id": "impact",
-        "name": "impact",
-        "type": "Referenced"
-      },
-      {
-        "id": "weight",
-        "name": "weight",
-        "type": "Referenced"
-      },
-      {
-        "id": "resonance",
-        "name": "resonance",
-        "type": "Referenced"
-      },
-      {
-        "id": "reverse",
-        "name": "reverse",
-        "type": "Referenced"
+        "name": "Excavation Engine",
+        "type": "Float"
       },
       {
         "id": "drive",
-        "name": "drive",
-        "type": "Referenced"
+        "name": "Drive",
+        "type": "Float"
+      },
+      {
+        "id": "impact",
+        "name": "Impact",
+        "type": "Float"
+      },
+      {
+        "id": "weight",
+        "name": "Weight",
+        "type": "Float"
+      },
+      {
+        "id": "resonance",
+        "name": "Resonance",
+        "type": "Float"
+      },
+      {
+        "id": "reverse",
+        "name": "Reverse Recoil",
+        "type": "Float"
+      },
+      {
+        "id": "depth",
+        "name": "Depth",
+        "type": "Float"
+      },
+      {
+        "id": "clarity",
+        "name": "Clarity",
+        "type": "Float"
       },
       {
         "id": "balance",
-        "name": "balance",
-        "type": "Referenced"
+        "name": "Balance",
+        "type": "Float"
+      },
+      {
+        "id": "mix",
+        "name": "Mix",
+        "type": "Float"
+      },
+      {
+        "id": "output",
+        "name": "Output",
+        "type": "Float"
+      },
+      {
+        "id": "channelmode",
+        "name": "Channel Mode",
+        "type": "Choice"
+      },
+      {
+        "id": "dualmonolink",
+        "name": "Dual Mono Link",
+        "type": "Choice"
+      },
+      {
+        "id": "profile",
+        "name": "Profile",
+        "type": "Choice"
+      },
+      {
+        "id": "engine",
+        "name": "Engine",
+        "type": "Choice"
+      },
+      {
+        "id": "voice",
+        "name": "Voice",
+        "type": "Choice"
+      },
+      {
+        "id": "mode",
+        "name": "Mode",
+        "type": "Choice"
+      },
+      {
+        "id": "gate",
+        "name": "Gate",
+        "type": "Bool"
+      },
+      {
+        "id": "gainmatch",
+        "name": "Gain Match",
+        "type": "Bool"
+      },
+      {
+        "id": "sidechain_enable",
+        "name": "Sidechain Key",
+        "type": "Bool"
+      },
+      {
+        "id": "sidechain_duck",
+        "name": "Stone Duck",
+        "type": "Float"
+      },
+      {
+        "id": "sidechain_recovery",
+        "name": "Key Recovery",
+        "type": "Float"
       }
     ],
     "presets": [
       "MONOLITH PHI IMPACT [Stereo]",
       "MONOLITH PHI IMPACT [Mono]",
-      "MONOLITH TRANSIENT STONE [Stereo]",
-      "MONOLITH TRANSIENT STONE [Mono]",
+      "TRANSIENT STONE [Stereo]",
+      "TRANSIENT STONE [Mono]",
       "MONOLITH BODY WEIGHT [Stereo]",
       "MONOLITH BODY WEIGHT [Mono]",
       "MONOLITH SHAPE IMPACT [Stereo]",
@@ -1849,11 +2238,13 @@
       "MONOLITH GATEWAY [Stereo]",
       "MONOLITH GATEWAY [Mono]",
       "MONOLITH PHI IMPACT [Dual Mono]",
-      "MONOLITH TRANSIENT STONE [Dual Mono]",
+      "TRANSIENT STONE [Dual Mono]",
       "MONOLITH BODY WEIGHT [Dual Mono]",
       "MONOLITH SHAPE IMPACT [Dual Mono]",
       "MONOLITH BUS CARVE [Dual Mono]",
-      "MONOLITH GATEWAY [Dual Mono]"
+      "MONOLITH GATEWAY [Dual Mono]",
+      "KICK OPENS STONE [Stereo]",
+      "GENTLE STONE POCKET [Stereo]"
     ],
     "meters": [
       {
@@ -1897,8 +2288,8 @@
     "presetDescriptions": {
       "MONOLITH PHI IMPACT [Stereo]": "MONOLITH PHI IMPACT — Balanced impact and weight with a compact shape for adding physical hit without flattening the envelope. Factory recipe: Impact 38%, Weight 62%, Shape 38%. Stereo variant: keep the linked center intact and audition width in the full mix.",
       "MONOLITH PHI IMPACT [Mono]": "MONOLITH PHI IMPACT — Balanced impact and weight with a compact shape for adding physical hit without flattening the envelope. Factory recipe: Impact 38%, Weight 62%, Shape 38%. Mono variant: collapse the field and use it as a center-focused insert.",
-      "MONOLITH TRANSIENT STONE [Stereo]": "MONOLITH TRANSIENT STONE — Higher impact and weight with a tight shape turns the leading edge into a harder, more stable transient. Factory recipe: Impact 62%, Weight 62%, Shape 38%. Stereo variant: keep the linked center intact and audition width in the full mix.",
-      "MONOLITH TRANSIENT STONE [Mono]": "MONOLITH TRANSIENT STONE — Higher impact and weight with a tight shape turns the leading edge into a harder, more stable transient. Factory recipe: Impact 62%, Weight 62%, Shape 38%. Mono variant: collapse the field and use it as a center-focused insert.",
+      "TRANSIENT STONE [Stereo]": "MONOLITH TRANSIENT STONE — Higher impact and weight with a tight shape turns the leading edge into a harder, more stable transient. Factory recipe: Impact 62%, Weight 62%, Shape 38%.",
+      "TRANSIENT STONE [Mono]": "MONOLITH TRANSIENT STONE — Higher impact and weight with a tight shape turns the leading edge into a harder, more stable transient. Factory recipe: Impact 62%, Weight 62%, Shape 38%.",
       "MONOLITH BODY WEIGHT [Stereo]": "MONOLITH BODY WEIGHT — Maximum Weight with moderate Impact emphasizes sustained body for bass, kick, or a thin bus. Factory recipe: Impact 38%, Weight 100%, Shape 38%. Stereo variant: keep the linked center intact and audition width in the full mix.",
       "MONOLITH BODY WEIGHT [Mono]": "MONOLITH BODY WEIGHT — Maximum Weight with moderate Impact emphasizes sustained body for bass, kick, or a thin bus. Factory recipe: Impact 38%, Weight 100%, Shape 38%. Mono variant: collapse the field and use it as a center-focused insert.",
       "MONOLITH SHAPE IMPACT [Stereo]": "MONOLITH SHAPE IMPACT — Shape-forward impact changes the contour more than the mass; use it when the hit needs a different silhouette. Factory recipe: Impact 38%, Weight 62%, Shape 62%. Stereo variant: keep the linked center intact and audition width in the full mix.",
@@ -1908,7 +2299,7 @@
       "MONOLITH GATEWAY [Stereo]": "MONOLITH GATEWAY — Higher impact and shape open a more animated transient gateway; audition it against the dry bus before stacking color. Factory recipe: Impact 62%, Weight 38%, Shape 62%. Stereo variant: keep the linked center intact and audition width in the full mix.",
       "MONOLITH GATEWAY [Mono]": "MONOLITH GATEWAY — Higher impact and shape open a more animated transient gateway; audition it against the dry bus before stacking color. Factory recipe: Impact 62%, Weight 38%, Shape 62%. Mono variant: collapse the field and use it as a center-focused insert.",
       "MONOLITH PHI IMPACT [Dual Mono]": "MONOLITH PHI IMPACT — Balanced impact and weight with a compact shape for adding physical hit without flattening the envelope. Factory recipe: Impact 38%, Weight 62%, Shape 38%. Dual-mono variant: preserve independent left/right decisions for asymmetric sources.",
-      "MONOLITH TRANSIENT STONE [Dual Mono]": "MONOLITH TRANSIENT STONE — Higher impact and weight with a tight shape turns the leading edge into a harder, more stable transient. Factory recipe: Impact 62%, Weight 62%, Shape 38%. Dual-mono variant: preserve independent left/right decisions for asymmetric sources.",
+      "TRANSIENT STONE [Dual Mono]": "MONOLITH TRANSIENT STONE — Higher impact and weight with a tight shape turns the leading edge into a harder, more stable transient. Factory recipe: Impact 62%, Weight 62%, Shape 38%.",
       "MONOLITH BODY WEIGHT [Dual Mono]": "MONOLITH BODY WEIGHT — Maximum Weight with moderate Impact emphasizes sustained body for bass, kick, or a thin bus. Factory recipe: Impact 38%, Weight 100%, Shape 38%. Dual-mono variant: preserve independent left/right decisions for asymmetric sources.",
       "MONOLITH SHAPE IMPACT [Dual Mono]": "MONOLITH SHAPE IMPACT — Shape-forward impact changes the contour more than the mass; use it when the hit needs a different silhouette. Factory recipe: Impact 38%, Weight 62%, Shape 62%. Dual-mono variant: preserve independent left/right decisions for asymmetric sources.",
       "MONOLITH BUS CARVE [Dual Mono]": "MONOLITH BUS CARVE — A lighter impact recipe for carving a bus pocket while keeping weight centered and musical. Factory recipe: Impact 24%, Weight 62%, Shape 38%. Dual-mono variant: preserve independent left/right decisions for asymmetric sources.",
@@ -2072,7 +2463,7 @@
   {
     "id": "NTRPL",
     "name": "NTRPL",
-    "family": "BASS_LOW_END",
+    "family": "HARMONICS_PITCH",
     "version": "2.0.0",
     "technicalPdf": "docs/plugins/NTRPL_TECHNICAL_MANUAL.pdf",
     "manualPdf": "docs/plugins/NTRPL_USER_MANUAL.pdf",
@@ -2080,9 +2471,9 @@
       "AU",
       "VST3"
     ],
-    "placement": "Low End Source",
-    "placementNote": "reclassified bass family",
-    "description": "Low-end transformation engine for rewrite map, novelty, interval motion, contour, shape, space, and originality guard. A named optional Sidechain supports keyed Rewrite Duck and remains inactive until Sidechain Key is enabled.",
+    "placement": "Insert Safe",
+    "placementNote": "source-preserving harmonic rewrite and melodic interpolation; Signature Series is a collection tag, not mastering placement",
+    "description": "Harmonic rewrite engine for rewrite map, novelty, interval motion, contour, shape, space, and originality guard. A named optional Sidechain supports keyed Rewrite Duck and remains inactive until Sidechain Key is enabled.",
     "parameters": [
       {
         "id": "power",
@@ -2093,6 +2484,11 @@
         "id": "gainmatch",
         "name": "Gain Match",
         "type": "Bool"
+      },
+      {
+        "id": "interpolation_mode",
+        "name": "Interpolation Mode",
+        "type": "Choice"
       },
       {
         "id": "chordMap",
@@ -2158,33 +2554,52 @@
         "id": "dualmonolink",
         "name": "Dual Mono Link",
         "type": "Choice"
+      },
+      {
+        "id": "sidechain_enable",
+        "name": "Sidechain Key",
+        "type": "Bool"
+      },
+      {
+        "id": "sidechain_duck",
+        "name": "Rewrite Duck",
+        "type": "Float"
+      },
+      {
+        "id": "sidechain_recovery",
+        "name": "Key Recovery",
+        "type": "Float"
       }
     ],
     "presets": [
-      "01 SOURCE TRACE [Stereo]",
-      "02 PHI BODY REWRITE [Stereo]",
-      "03 LOW WEIGHT LATTICE [Stereo]",
-      "04 HARMONIC REWRITE [Stereo]",
-      "05 ALT PHI FIELD [Stereo]",
-      "06 WIDE RECONTOUR [Stereo]",
-      "07 DEEP BASS BLOOM [Stereo]",
-      "08 EDGE TRANSLATION [Stereo]",
-      "01 SOURCE TRACE [Mono]",
-      "02 PHI BODY REWRITE [Mono]",
-      "03 LOW WEIGHT LATTICE [Mono]",
-      "04 HARMONIC REWRITE [Mono]",
-      "05 ALT PHI FIELD [Mono]",
-      "06 WIDE RECONTOUR [Mono]",
-      "07 DEEP BASS BLOOM [Mono]",
-      "08 EDGE TRANSLATION [Mono]",
-      "01 SOURCE TRACE [Dual Mono]",
-      "02 PHI BODY REWRITE [Dual Mono]",
-      "03 LOW WEIGHT LATTICE [Dual Mono]",
-      "04 HARMONIC REWRITE [Dual Mono]",
-      "05 ALT PHI FIELD [Dual Mono]",
-      "06 WIDE RECONTOUR [Dual Mono]",
-      "07 DEEP BASS BLOOM [Dual Mono]",
-      "08 EDGE TRANSLATION [Dual Mono]"
+      "VOCAL HARMONY DOUBLE [Stereo]",
+      "CHORD PAD BLOOM [Stereo]",
+      "RHYTHMIC GLITCH [Stereo]",
+      "BASS REINFORCE LOCK [Stereo]",
+      "LEAD MELODY ENHANCER [Stereo]",
+      "AMBIENT TEXTURE WASH [Stereo]",
+      "PERC RETRIGGER SNAP [Stereo]",
+      "WIDE ENSEMBLE SPREAD [Stereo]",
+      "VOCAL HARMONY DOUBLE [Mono]",
+      "CHORD PAD BLOOM [Mono]",
+      "RHYTHMIC GLITCH [Mono]",
+      "BASS REINFORCE LOCK [Mono]",
+      "LEAD MELODY ENHANCER [Mono]",
+      "AMBIENT TEXTURE WASH [Mono]",
+      "PERC RETRIGGER SNAP [Mono]",
+      "WIDE ENSEMBLE SPREAD [Mono]",
+      "VOCAL HARMONY DOUBLE [Dual Mono]",
+      "CHORD PAD BLOOM [Dual Mono]",
+      "RHYTHMIC GLITCH [Dual Mono]",
+      "BASS REINFORCE LOCK [Dual Mono]",
+      "LEAD MELODY ENHANCER [Dual Mono]",
+      "AMBIENT TEXTURE WASH [Dual Mono]",
+      "PERC RETRIGGER SNAP [Dual Mono]",
+      "WIDE ENSEMBLE SPREAD [Dual Mono]",
+      "KICK CLEARS REWRITE [Stereo]",
+      "GENTLE REWRITE POCKET [Stereo]",
+      "VOCODER CHORD TALK [Stereo]",
+      "VOCODER SAW ROBOT [Stereo]"
     ],
     "meters": [
       {
@@ -2226,32 +2641,7 @@
       "assets/ntrpl.png",
       "assets/ntrpl_knob.png"
     ],
-    "presetDescriptions": {
-      "01 SOURCE TRACE [Stereo]": "01 SOURCE TRACE — Keeps the original contour and novelty low so the rewrite begins from an honest source trace. Stereo variant: keep the linked center intact and audition width in the full mix.",
-      "02 PHI BODY REWRITE [Stereo]": "02 PHI BODY REWRITE — Rewrites interval/body emphasis toward a denser low-mid lattice while Originality Guard protects recognition. Stereo variant: keep the linked center intact and audition width in the full mix.",
-      "03 LOW WEIGHT LATTICE [Stereo]": "03 LOW WEIGHT LATTICE — Rewrites interval/body emphasis toward a denser low-mid lattice while Originality Guard protects recognition. Stereo variant: keep the linked center intact and audition width in the full mix.",
-      "04 HARMONIC REWRITE [Stereo]": "04 HARMONIC REWRITE — Moves Chord Rewrite and Interval Distance into a deliberate harmonic re-voicing. Stereo variant: keep the linked center intact and audition width in the full mix.",
-      "05 ALT PHI FIELD [Stereo]": "05 ALT PHI FIELD — Applies controlled harmonic novelty and motion to the source while preserving a usable dry relationship. Stereo variant: keep the linked center intact and audition width in the full mix.",
-      "06 WIDE RECONTOUR [Stereo]": "06 WIDE RECONTOUR — Spreads the rewritten contour into a wider field; audition the dry center in mono. Stereo variant: keep the linked center intact and audition width in the full mix.",
-      "07 DEEP BASS BLOOM [Stereo]": "07 DEEP BASS BLOOM — Builds a deeper bass/body rewrite with Shape and Space carrying the field. Stereo variant: keep the linked center intact and audition width in the full mix.",
-      "08 EDGE TRANSLATION [Stereo]": "08 EDGE TRANSLATION — Translates the source edge into a new contour without discarding its timing identity. Stereo variant: keep the linked center intact and audition width in the full mix.",
-      "01 SOURCE TRACE [Mono]": "01 SOURCE TRACE — Keeps the original contour and novelty low so the rewrite begins from an honest source trace. Mono variant: collapse the field and use it as a center-focused insert.",
-      "02 PHI BODY REWRITE [Mono]": "02 PHI BODY REWRITE — Rewrites interval/body emphasis toward a denser low-mid lattice while Originality Guard protects recognition. Mono variant: collapse the field and use it as a center-focused insert.",
-      "03 LOW WEIGHT LATTICE [Mono]": "03 LOW WEIGHT LATTICE — Rewrites interval/body emphasis toward a denser low-mid lattice while Originality Guard protects recognition. Mono variant: collapse the field and use it as a center-focused insert.",
-      "04 HARMONIC REWRITE [Mono]": "04 HARMONIC REWRITE — Moves Chord Rewrite and Interval Distance into a deliberate harmonic re-voicing. Mono variant: collapse the field and use it as a center-focused insert.",
-      "05 ALT PHI FIELD [Mono]": "05 ALT PHI FIELD — Applies controlled harmonic novelty and motion to the source while preserving a usable dry relationship. Mono variant: collapse the field and use it as a center-focused insert.",
-      "06 WIDE RECONTOUR [Mono]": "06 WIDE RECONTOUR — Spreads the rewritten contour into a wider field; audition the dry center in mono. Mono variant: collapse the field and use it as a center-focused insert.",
-      "07 DEEP BASS BLOOM [Mono]": "07 DEEP BASS BLOOM — Builds a deeper bass/body rewrite with Shape and Space carrying the field. Mono variant: collapse the field and use it as a center-focused insert.",
-      "08 EDGE TRANSLATION [Mono]": "08 EDGE TRANSLATION — Translates the source edge into a new contour without discarding its timing identity. Mono variant: collapse the field and use it as a center-focused insert.",
-      "01 SOURCE TRACE [Dual Mono]": "01 SOURCE TRACE — Keeps the original contour and novelty low so the rewrite begins from an honest source trace. Dual-mono variant: preserve independent left/right decisions for asymmetric sources.",
-      "02 PHI BODY REWRITE [Dual Mono]": "02 PHI BODY REWRITE — Rewrites interval/body emphasis toward a denser low-mid lattice while Originality Guard protects recognition. Dual-mono variant: preserve independent left/right decisions for asymmetric sources.",
-      "03 LOW WEIGHT LATTICE [Dual Mono]": "03 LOW WEIGHT LATTICE — Rewrites interval/body emphasis toward a denser low-mid lattice while Originality Guard protects recognition. Dual-mono variant: preserve independent left/right decisions for asymmetric sources.",
-      "04 HARMONIC REWRITE [Dual Mono]": "04 HARMONIC REWRITE — Moves Chord Rewrite and Interval Distance into a deliberate harmonic re-voicing. Dual-mono variant: preserve independent left/right decisions for asymmetric sources.",
-      "05 ALT PHI FIELD [Dual Mono]": "05 ALT PHI FIELD — Applies controlled harmonic novelty and motion to the source while preserving a usable dry relationship. Dual-mono variant: preserve independent left/right decisions for asymmetric sources.",
-      "06 WIDE RECONTOUR [Dual Mono]": "06 WIDE RECONTOUR — Spreads the rewritten contour into a wider field; audition the dry center in mono. Dual-mono variant: preserve independent left/right decisions for asymmetric sources.",
-      "07 DEEP BASS BLOOM [Dual Mono]": "07 DEEP BASS BLOOM — Builds a deeper bass/body rewrite with Shape and Space carrying the field. Dual-mono variant: preserve independent left/right decisions for asymmetric sources.",
-      "08 EDGE TRANSLATION [Dual Mono]": "08 EDGE TRANSLATION — Translates the source edge into a new contour without discarding its timing identity. Dual-mono variant: preserve independent left/right decisions for asymmetric sources."
-    }
+    "presetDescriptions": {}
   },
   {
     "id": "DIH_DRUM_MORPHER",
@@ -2390,18 +2780,18 @@
       }
     ],
     "presets": [
-      "BALLPARK CANON (Mu Metal)",
-      "SINGLE TIGHT (Nickel Focus)",
-      "DOUBLE WIDTH (Copper Body)",
-      "TRIPLE ENERGY (Iron Weight)",
-      "HOME RUN LIFT (Gold Presence)",
+      "CANON (Mu Metal)",
+      "SINGLE (Nickel)",
+      "DOUBLE (Copper)",
+      "TRIPLE (Iron)",
+      "HOME RUN (Gold)",
       "DUGOUT WARM (Brass)",
-      "STADIUM AIR (Silver Air)",
-      "GLUE DEFENSE (Mu Metal Shield)",
+      "STADIUM (Silver)",
+      "DEFENSE (Mu Metal)",
       "BULLPEN LOCK (Steel)",
-      "NINTH INNING (Platinum Authority)",
+      "NINTH (Platinum)",
       "FIFTH TOOL (Alloy)",
-      "CROWDPULSE (Copper Ground)",
+      "CROWD PULSE (CPR)",
       "GRANDSTAND (Bronze)",
       "EXTRA BASES (Titanium)",
       "KICK FOUNDATION",
@@ -2448,18 +2838,18 @@
       "Assets/Images/Ballpark_Wide_Stadium.png"
     ],
     "presetDescriptions": {
-      "BALLPARK CANON (Mu Metal)": "BALLPARK CANON (Mu Metal) — Uses the Mu Metal/shielded material for tight containment and low stray color.",
-      "SINGLE TIGHT (Nickel Focus)": "SINGLE TIGHT (Nickel Focus) — Keeps the material focused and tight with a Nickel-weighted center.",
-      "DOUBLE WIDTH (Copper Body)": "DOUBLE WIDTH (Copper Body) — Adds conductive warmth and body with a Copper-centered field.",
-      "TRIPLE ENERGY (Iron Weight)": "TRIPLE ENERGY (Iron Weight) — Adds firmer iron/steel authority and a more assertive center.",
-      "HOME RUN LIFT (Gold Presence)": "HOME RUN LIFT (Gold Presence) — Raises presence/authority toward a polished, finished material response.",
+      "CANON (Mu Metal)": "BALLPARK CANON (Mu Metal) — Uses the Mu Metal/shielded material for tight containment and low stray color.",
+      "SINGLE (Nickel)": "SINGLE TIGHT (Nickel Focus) — Keeps the material focused and tight with a Nickel-weighted center.",
+      "DOUBLE (Copper)": "DOUBLE WIDTH (Copper Body) — Adds conductive warmth and body with a Copper-centered field.",
+      "TRIPLE (Iron)": "TRIPLE ENERGY (Iron Weight) — Adds firmer iron/steel authority and a more assertive center.",
+      "HOME RUN (Gold)": "HOME RUN LIFT (Gold Presence) — Raises presence/authority toward a polished, finished material response.",
       "DUGOUT WARM (Brass)": "DUGOUT WARM (Brass) — Rounds the source with brass-like warmth while preserving its core.",
-      "STADIUM AIR (Silver Air)": "STADIUM AIR (Silver Air) — Chooses a named material response for the source; compare it against the dry track before combining materials.",
-      "GLUE DEFENSE (Mu Metal Shield)": "GLUE DEFENSE (Mu Metal Shield) — Uses the Mu Metal/shielded material for tight containment and low stray color.",
+      "STADIUM (Silver)": "STADIUM AIR (Silver Air) — Chooses a named material response for the source; compare it against the dry track before combining materials.",
+      "DEFENSE (Mu Metal)": "GLUE DEFENSE (Mu Metal Shield) — Uses the Mu Metal/shielded material for tight containment and low stray color.",
       "BULLPEN LOCK (Steel)": "BULLPEN LOCK (Steel) — Adds firmer iron/steel authority and a more assertive center.",
-      "NINTH INNING (Platinum Authority)": "NINTH INNING (Platinum Authority) — Raises presence/authority toward a polished, finished material response.",
+      "NINTH (Platinum)": "NINTH INNING (Platinum Authority) — Raises presence/authority toward a polished, finished material response.",
       "FIFTH TOOL (Alloy)": "FIFTH TOOL (Alloy) — Chooses a named material response for the source; compare it against the dry track before combining materials.",
-      "CROWDPULSE (Copper Ground)": "CROWDPULSE (Copper Ground) — Adds conductive warmth and body with a Copper-centered field.",
+      "CROWD PULSE (CPR)": "CROWDPULSE (Copper Ground) — Adds conductive warmth and body with a Copper-centered field.",
       "GRANDSTAND (Bronze)": "GRANDSTAND (Bronze) — Chooses a named material response for the source; compare it against the dry track before combining materials.",
       "EXTRA BASES (Titanium)": "EXTRA BASES (Titanium) — Chooses a named material response for the source; compare it against the dry track before combining materials.",
       "KICK FOUNDATION": "KICK FOUNDATION — Narrow, focused setting with extra depth and no switch-hitter energy, for a solid kick center.",
@@ -2497,6 +2887,26 @@
         "type": "Bool"
       },
       {
+        "id": "krush",
+        "name": "Krush",
+        "type": "Float"
+      },
+      {
+        "id": "weight",
+        "name": "Weight",
+        "type": "Float"
+      },
+      {
+        "id": "glue",
+        "name": "Glue",
+        "type": "Float"
+      },
+      {
+        "id": "ceiling",
+        "name": "Ceiling",
+        "type": "Float"
+      },
+      {
         "id": "channelmode",
         "name": "Channel Mode",
         "type": "Choice"
@@ -2505,17 +2915,34 @@
         "id": "dualmonolink",
         "name": "Dual Mono Link",
         "type": "Choice"
+      },
+      {
+        "id": "sidechain_enable",
+        "name": "Sidechain Key",
+        "type": "Bool"
+      },
+      {
+        "id": "sidechain_duck",
+        "name": "Pocket Duck",
+        "type": "Float"
+      },
+      {
+        "id": "sidechain_recovery",
+        "name": "Key Recovery",
+        "type": "Float"
       }
     ],
     "presets": [
-      "DRUM KRUSH GLUE [Stereo]",
+      "GENTLE BUS FOUNDATION [Stereo]",
       "TIGHT BUS GLUE [Stereo]",
+      "GENTLE BUS POCKET [Stereo]",
       "BOOM BAP BODY [Stereo]",
-      "TRAP SNAP KRUSH [Stereo]",
-      "DRILL KICK ANCHOR [Mono]",
+      "KICK POCKET GLUE [Stereo]",
+      "DUAL MONO DRUM LOCK",
       "808 KRUSH WEIGHT [Stereo]",
-      "PARALLEL KRUSH RETURN [Stereo]",
-      "DUAL MONO DRUM LOCK"
+      "DRILL KICK ANCHOR [Mono]",
+      "TRAP SNAP KRUSH [Stereo]",
+      "PARALLEL KRUSH RETURN [Stereo]"
     ],
     "meters": [
       {
@@ -2549,14 +2976,13 @@
       "Assets/Images/DrumKrushGlue.prev_20260719_0719.png"
     ],
     "presetDescriptions": {
-      "DRUM KRUSH GLUE [Stereo]": "DRUM KRUSH GLUE — Sets a drum-bus glue/crush balance with the dry hit still authoritative. Stereo variant: keep the linked center intact and audition width in the full mix.",
       "TIGHT BUS GLUE [Stereo]": "TIGHT BUS GLUE — Sets a drum-bus glue/crush balance with the dry hit still authoritative. Stereo variant: keep the linked center intact and audition width in the full mix.",
       "BOOM BAP BODY [Stereo]": "BOOM BAP BODY — Sets a drum-bus glue/crush balance with the dry hit still authoritative. Stereo variant: keep the linked center intact and audition width in the full mix.",
-      "TRAP SNAP KRUSH [Stereo]": "TRAP SNAP KRUSH — Favors fast snap and transient edge for trap percussion. Stereo variant: keep the linked center intact and audition width in the full mix.",
-      "DRILL KICK ANCHOR [Mono]": "DRILL KICK ANCHOR — Anchors the drill kick while keeping the rest of the bus from collapsing inward. Mono variant: collapse the field and use it as a center-focused insert.",
+      "DUAL MONO DRUM LOCK": "DUAL MONO DRUM LOCK — Applies glue in the selected channel layout; check the center before widening the return.",
       "808 KRUSH WEIGHT [Stereo]": "808 KRUSH WEIGHT — Adds controlled low-end crush and weight for an 808/kick-centered drum bus. Stereo variant: keep the linked center intact and audition width in the full mix.",
-      "PARALLEL KRUSH RETURN [Stereo]": "PARALLEL KRUSH RETURN — Sets a parallel return so crush density can sit beside the dry transient. Stereo variant: keep the linked center intact and audition width in the full mix.",
-      "DUAL MONO DRUM LOCK": "DUAL MONO DRUM LOCK — Applies glue in the selected channel layout; check the center before widening the return."
+      "DRILL KICK ANCHOR [Mono]": "DRILL KICK ANCHOR — Anchors the drill kick while keeping the rest of the bus from collapsing inward. Mono variant: collapse the field and use it as a center-focused insert.",
+      "TRAP SNAP KRUSH [Stereo]": "TRAP SNAP KRUSH — Favors fast snap and transient edge for trap percussion. Stereo variant: keep the linked center intact and audition width in the full mix.",
+      "PARALLEL KRUSH RETURN [Stereo]": "PARALLEL KRUSH RETURN — Sets a parallel return so crush density can sit beside the dry transient. Stereo variant: keep the linked center intact and audition width in the full mix."
     }
   },
   {
@@ -2605,16 +3031,6 @@
         "type": "Float"
       },
       {
-        "id": "channelmode",
-        "name": "Channel Mode",
-        "type": "Float"
-      },
-      {
-        "id": "dualmonolink",
-        "name": "Dual Mono Link",
-        "type": "Float"
-      },
-      {
         "id": "gainmatch",
         "name": "Gain Match",
         "type": "Bool"
@@ -2630,8 +3046,8 @@
       "APIS FULL FIELD"
     ],
     "meters": [],
-    "channelMode": true,
-    "dualMono": true,
+    "channelMode": false,
+    "dualMono": false,
     "gainMatch": true,
     "sidechain": false,
     "imageRefs": [
@@ -2721,6 +3137,7 @@
     "presets": [
       "Canon Clear",
       "Warm Filament",
+      "NETER LOW GROWL",
       "Memphis Grit",
       "Vocal Copper Edge",
       "Bus Tube Glue",
@@ -2858,9 +3275,9 @@
       "KHEPRI DUAL REEL",
       "Chain: Pre-PtahTube",
       "Chain: Vocal Body",
-      "Chain: Drum Bus Pre-Glue",
-      "Chain: Music Bus Foundation",
-      "Chain: Clean Print Finish"
+      "Chain: Drum Pre-Glue",
+      "Chain: Music Bus",
+      "Chain: Clean Print"
     ],
     "meters": [
       {
@@ -2905,9 +3322,9 @@
       "KHEPRI DUAL REEL": "KHEPRI DUAL REEL — Introduces controlled speed/wow/bias movement for audible vintage drift.",
       "Chain: Pre-PtahTube": "Chain: Pre-PtahTube — Marks KHEPRI’s intended position in a DIH chain; load it as a routing stage, not a standalone color guess.",
       "Chain: Vocal Body": "Chain: Vocal Body — Uses tape speed, bias, and drive to smooth vocal edges without losing diction.",
-      "Chain: Drum Bus Pre-Glue": "Chain: Drum Bus Pre-Glue — Adds punch and tape cohesion to the drum bus while retaining the transient.",
-      "Chain: Music Bus Foundation": "Chain: Music Bus Foundation — Uses moderate machine Drive and Bias for glue on a group bus.",
-      "Chain: Clean Print Finish": "Chain: Clean Print Finish — Keeps the tape machine clean and centered for a print/reference pass."
+      "Chain: Drum Pre-Glue": "Chain: Drum Bus Pre-Glue — Adds punch and tape cohesion to the drum bus while retaining the transient.",
+      "Chain: Music Bus": "Chain: Music Bus Foundation — Uses moderate machine Drive and Bias for glue on a group bus.",
+      "Chain: Clean Print": "Chain: Clean Print Finish — Keeps the tape machine clean and centered for a print/reference pass."
     }
   },
   {
@@ -3198,7 +3615,11 @@
       "AUSAR BROADBAND REVEAL",
       "AUSAR TRANSIENT REPAIR",
       "AUSAR ARCHIVAL BALANCE",
-      "AUSAR FULL RANGE PROOF"
+      "AUSAR FULL RANGE PROOF",
+      "AUSAR VOCAL CLARITY",
+      "AUSAR DIALOGUE CLEAN",
+      "AUSAR MIX BUS TIDY",
+      "AUSAR TAPE RESCUE"
     ],
     "meters": [],
     "channelMode": false,
@@ -3235,8 +3656,118 @@
     "description": "Six-mode spatial field for clarity, depth, low bloom, front push, hybrid pressure, fold, freeze, and source-to-horizon movement.",
     "parameters": [
       {
+        "id": "spectralClarity",
+        "name": "Spectral Clarity",
+        "type": "Float"
+      },
+      {
+        "id": "spatialDepth",
+        "name": "Spatial Depth",
+        "type": "Float"
+      },
+      {
+        "id": "loContour",
+        "name": "Lo Contour",
+        "type": "Float"
+      },
+      {
+        "id": "subPressure",
+        "name": "Sub Pressure",
+        "type": "Float"
+      },
+      {
+        "id": "foundation",
+        "name": "Foundation",
+        "type": "Float"
+      },
+      {
+        "id": "ground",
+        "name": "Ground",
+        "type": "Float"
+      },
+      {
+        "id": "mass",
+        "name": "Mass",
+        "type": "Float"
+      },
+      {
+        "id": "presenceLift",
+        "name": "Presence Lift",
+        "type": "Float"
+      },
+      {
+        "id": "frontPush",
+        "name": "Front Push",
+        "type": "Float"
+      },
+      {
+        "id": "dimensionalGain",
+        "name": "Dimensional Gain",
+        "type": "Float"
+      },
+      {
+        "id": "extension",
+        "name": "Extension",
+        "type": "Float"
+      },
+      {
+        "id": "horizonDrive",
+        "name": "Horizon Drive",
+        "type": "Float"
+      },
+      {
+        "id": "horizonMaximizer",
+        "name": "Horizon Maximizer",
+        "type": "Float"
+      },
+      {
+        "id": "eventSmear",
+        "name": "Event Smear",
+        "type": "Float"
+      },
+      {
+        "id": "eventGravity",
+        "name": "Event Gravity",
+        "type": "Float"
+      },
+      {
+        "id": "hybridAmount",
+        "name": "Hybrid Amount",
+        "type": "Float"
+      },
+      {
+        "id": "immersionBlend",
+        "name": "Immersion Blend",
+        "type": "Float"
+      },
+      {
+        "id": "marianaBlend",
+        "name": "Mariana Blend",
+        "type": "Float"
+      },
+      {
+        "id": "boostBlend",
+        "name": "Boost Blend",
+        "type": "Float"
+      },
+      {
+        "id": "horizonBlend",
+        "name": "Horizon Blend",
+        "type": "Float"
+      },
+      {
+        "id": "eventBlend",
+        "name": "Event Blend",
+        "type": "Float"
+      },
+      {
+        "id": "pressureBlend",
+        "name": "Pressure Blend",
+        "type": "Float"
+      },
+      {
         "id": "output",
-        "name": "Output",
+        "name": "Gain",
         "type": "Float"
       },
       {
@@ -3265,6 +3796,11 @@
         "type": "Bool"
       },
       {
+        "id": "freezeOctave",
+        "name": "Freeze Octave",
+        "type": "Choice"
+      },
+      {
         "id": "echo",
         "name": "Echo",
         "type": "Bool"
@@ -3283,116 +3819,6 @@
         "id": "gainmatch",
         "name": "Gain Match",
         "type": "Bool"
-      },
-      {
-        "id": "spectralClarity",
-        "name": "spectralClarity",
-        "type": "Referenced"
-      },
-      {
-        "id": "spatialDepth",
-        "name": "spatialDepth",
-        "type": "Referenced"
-      },
-      {
-        "id": "loContour",
-        "name": "loContour",
-        "type": "Referenced"
-      },
-      {
-        "id": "subPressure",
-        "name": "subPressure",
-        "type": "Referenced"
-      },
-      {
-        "id": "foundation",
-        "name": "foundation",
-        "type": "Referenced"
-      },
-      {
-        "id": "ground",
-        "name": "ground",
-        "type": "Referenced"
-      },
-      {
-        "id": "mass",
-        "name": "mass",
-        "type": "Referenced"
-      },
-      {
-        "id": "presenceLift",
-        "name": "presenceLift",
-        "type": "Referenced"
-      },
-      {
-        "id": "frontPush",
-        "name": "frontPush",
-        "type": "Referenced"
-      },
-      {
-        "id": "dimensionalGain",
-        "name": "dimensionalGain",
-        "type": "Referenced"
-      },
-      {
-        "id": "extension",
-        "name": "extension",
-        "type": "Referenced"
-      },
-      {
-        "id": "horizonDrive",
-        "name": "horizonDrive",
-        "type": "Referenced"
-      },
-      {
-        "id": "horizonMaximizer",
-        "name": "horizonMaximizer",
-        "type": "Referenced"
-      },
-      {
-        "id": "eventSmear",
-        "name": "eventSmear",
-        "type": "Referenced"
-      },
-      {
-        "id": "eventGravity",
-        "name": "eventGravity",
-        "type": "Referenced"
-      },
-      {
-        "id": "hybridAmount",
-        "name": "hybridAmount",
-        "type": "Referenced"
-      },
-      {
-        "id": "immersionBlend",
-        "name": "immersionBlend",
-        "type": "Referenced"
-      },
-      {
-        "id": "marianaBlend",
-        "name": "marianaBlend",
-        "type": "Referenced"
-      },
-      {
-        "id": "boostBlend",
-        "name": "boostBlend",
-        "type": "Referenced"
-      },
-      {
-        "id": "horizonBlend",
-        "name": "horizonBlend",
-        "type": "Referenced"
-      },
-      {
-        "id": "eventBlend",
-        "name": "eventBlend",
-        "type": "Referenced"
-      },
-      {
-        "id": "pressureBlend",
-        "name": "pressureBlend",
-        "type": "Referenced"
       }
     ],
     "presets": [
@@ -3502,6 +3928,21 @@
         "type": "Float"
       },
       {
+        "id": "motion_amount",
+        "name": "Motion Amount",
+        "type": "Float"
+      },
+      {
+        "id": "motion_rate",
+        "name": "Motion Rate",
+        "type": "Float"
+      },
+      {
+        "id": "motion_path",
+        "name": "Motion Path",
+        "type": "Choice"
+      },
+      {
         "id": "field_link",
         "name": "Field Link",
         "type": "Bool"
@@ -3525,6 +3966,11 @@
         "id": "dualmonolink",
         "name": "Dual Mono Link",
         "type": "Choice"
+      },
+      {
+        "id": "echo",
+        "name": "Echo",
+        "type": "Bool"
       }
     ],
     "presets": [
@@ -3538,6 +3984,8 @@
       "Dimensional Gate [Stereo]",
       "Gravity Well [Stereo]",
       "Ascension [Stereo]",
+      "DJ RETURN / WIDE BREAK [Stereo]",
+      "DJ CLUB SAFE WIDTH [Stereo]",
       "Deep Space [Mono]",
       "Wormhole [Mono]",
       "Nebula Shift [Mono]",
@@ -3548,6 +3996,8 @@
       "Dimensional Gate [Mono]",
       "Gravity Well [Mono]",
       "Ascension [Mono]",
+      "DJ RETURN / WIDE BREAK [Mono]",
+      "DJ CLUB SAFE WIDTH [Mono]",
       "Deep Space [Dual Mono]",
       "Wormhole [Dual Mono]",
       "Nebula Shift [Dual Mono]",
@@ -3557,7 +4007,9 @@
       "Quantum Field [Dual Mono]",
       "Dimensional Gate [Dual Mono]",
       "Gravity Well [Dual Mono]",
-      "Ascension [Dual Mono]"
+      "Ascension [Dual Mono]",
+      "DJ RETURN / WIDE BREAK [Dual Mono]",
+      "DJ CLUB SAFE WIDTH [Dual Mono]"
     ],
     "meters": [
       {
@@ -3636,49 +4088,39 @@
     "description": "Phi-ratio spatial delay and movement field combining travel, microphase, air, anchor, spread, time delay, flange, and mix.",
     "parameters": [
       {
-        "id": "telescope",
-        "name": "Telescope",
-        "type": "Bool"
-      },
-      {
-        "id": "gainmatch",
-        "name": "Gain Match",
-        "type": "Bool"
-      },
-      {
         "id": "travel",
-        "name": "travel",
-        "type": "Referenced"
+        "name": "Travel",
+        "type": "Float"
       },
       {
         "id": "microphase",
-        "name": "microphase",
-        "type": "Referenced"
+        "name": "Microphase",
+        "type": "Float"
       },
       {
         "id": "air",
-        "name": "air",
-        "type": "Referenced"
+        "name": "Air",
+        "type": "Float"
       },
       {
         "id": "anchor",
-        "name": "anchor",
-        "type": "Referenced"
+        "name": "Anchor",
+        "type": "Float"
       },
       {
         "id": "spread",
-        "name": "spread",
-        "type": "Referenced"
+        "name": "Spread",
+        "type": "Float"
       },
       {
         "id": "field",
-        "name": "field",
-        "type": "Referenced"
+        "name": "Field",
+        "type": "Float"
       },
       {
         "id": "timeDelay",
-        "name": "timeDelay",
-        "type": "Referenced"
+        "name": "Time Delay",
+        "type": "Float"
       },
       {
         "id": "delayDivision",
@@ -3687,16 +4129,40 @@
       },
       {
         "id": "flange",
-        "name": "flange",
-        "type": "Referenced"
+        "name": "Flange",
+        "type": "Float"
       },
       {
         "id": "mix",
-        "name": "mix",
-        "type": "Referenced"
+        "name": "Mix",
+        "type": "Float"
+      },
+      {
+        "id": "inputTrim",
+        "name": "Input Trim",
+        "type": "Float"
+      },
+      {
+        "id": "outputTrim",
+        "name": "Output Trim",
+        "type": "Float"
+      },
+      {
+        "id": "telescope",
+        "name": "Telescope",
+        "type": "Bool"
+      },
+      {
+        "id": "gainmatch",
+        "name": "Gain Match",
+        "type": "Bool"
       }
     ],
     "presets": [
+      "1/16 Tight Field",
+      "1/8 Pocket Field",
+      "Tempo 1/4 - Open Field",
+      "Tempo 1/2 - Wide Tail",
       "Ankh Source Field",
       "Ra Side Light",
       "Ausar Depth Gate",
@@ -3706,17 +4172,18 @@
       "Thoth Phase Door",
       "Sekhem Phi Orbit",
       "Neteru Full Field",
-      "Chain: Depth Parallax Finish",
-      "Chain: Vocal Halo Motion",
+      "Chain: Depth Finish",
+      "Chain: Vocal Halo",
       "Chain: Music Bus Tuck",
-      "Chain: Drum Return Motion",
+      "Chain: Drum Return",
       "Chain: Parallel Bloom",
-      "Studio Vocal - Focus 40/55 ms",
-      "Studio Vocal - Double 75/105 ms",
-      "Studio Vocal - Throw 165/230 ms",
-      "Studio Instrument - Pocket 60/85 ms",
-      "Studio Guitar - Spread 100/140 ms",
-      "Studio Keys - Bloom 210/295 ms"
+      "Vox Focus 40/55",
+      "Vox Double 75/105",
+      "Vox Throw 165/230",
+      "Inst Pocket 60/85",
+      "Gtr Spread 100/140",
+      "Keys Bloom 210/295",
+      "DJ DEEP RETURN"
     ],
     "meters": [
       {
@@ -3780,17 +4247,17 @@
       "Thoth Phase Door": "Thoth Phase Door — Uses microphase/flange movement for an orbiting, animated field.",
       "Sekhem Phi Orbit": "Sekhem Phi Orbit — Uses microphase/flange movement for an orbiting, animated field.",
       "Neteru Full Field": "Neteru Full Field — Uses Telescope/Field/Anchor to establish the source field before adding timed travel.",
-      "Chain: Depth Parallax Finish": "Chain: Depth Parallax Finish — Defines NSR’s position in a DIH routing chain—depth finish, vocal halo, bus tuck, or stereo motion.",
-      "Chain: Vocal Halo Motion": "Chain: Vocal Halo Motion — Defines NSR’s position in a DIH routing chain—depth finish, vocal halo, bus tuck, or stereo motion.",
+      "Chain: Depth Finish": "Chain: Depth Parallax Finish — Defines NSR’s position in a DIH routing chain—depth finish, vocal halo, bus tuck, or stereo motion.",
+      "Chain: Vocal Halo": "Chain: Vocal Halo Motion — Defines NSR’s position in a DIH routing chain—depth finish, vocal halo, bus tuck, or stereo motion.",
       "Chain: Music Bus Tuck": "Chain: Music Bus Tuck — Defines NSR’s position in a DIH routing chain—depth finish, vocal halo, bus tuck, or stereo motion.",
-      "Chain: Drum Return Motion": "Chain: Drum Return Motion — Defines NSR’s position in a DIH routing chain—depth finish, vocal halo, bus tuck, or stereo motion.",
+      "Chain: Drum Return": "Chain: Drum Return Motion — Defines NSR’s position in a DIH routing chain—depth finish, vocal halo, bus tuck, or stereo motion.",
       "Chain: Parallel Bloom": "Chain: Parallel Bloom — Defines NSR’s position in a DIH routing chain—depth finish, vocal halo, bus tuck, or stereo motion.",
-      "Studio Vocal - Focus 40/55 ms": "Studio Vocal - Focus 40/55 ms — Sets NSR’s telescope, delay, phase, and field movement for the named space.",
-      "Studio Vocal - Double 75/105 ms": "Studio Vocal - Double 75/105 ms — Sets NSR’s telescope, delay, phase, and field movement for the named space.",
-      "Studio Vocal - Throw 165/230 ms": "Studio Vocal - Throw 165/230 ms — Sets NSR’s telescope, delay, phase, and field movement for the named space.",
-      "Studio Instrument - Pocket 60/85 ms": "Studio Instrument - Pocket 60/85 ms — Sets NSR’s telescope, delay, phase, and field movement for the named space.",
-      "Studio Guitar - Spread 100/140 ms": "Studio Guitar - Spread 100/140 ms — Sets NSR’s telescope, delay, phase, and field movement for the named space.",
-      "Studio Keys - Bloom 210/295 ms": "Studio Keys - Bloom 210/295 ms — Sets NSR’s telescope, delay, phase, and field movement for the named space."
+      "Vox Focus 40/55": "Studio Vocal - Focus 40/55 ms — Sets NSR’s telescope, delay, phase, and field movement for the named space.",
+      "Vox Double 75/105": "Studio Vocal - Double 75/105 ms — Sets NSR’s telescope, delay, phase, and field movement for the named space.",
+      "Vox Throw 165/230": "Studio Vocal - Throw 165/230 ms — Sets NSR’s telescope, delay, phase, and field movement for the named space.",
+      "Inst Pocket 60/85": "Studio Instrument - Pocket 60/85 ms — Sets NSR’s telescope, delay, phase, and field movement for the named space.",
+      "Gtr Spread 100/140": "Studio Guitar - Spread 100/140 ms — Sets NSR’s telescope, delay, phase, and field movement for the named space.",
+      "Keys Bloom 210/295": "Studio Keys - Bloom 210/295 ms — Sets NSR’s telescope, delay, phase, and field movement for the named space."
     }
   },
   {
@@ -3935,6 +4402,10 @@
       }
     ],
     "presets": [
+      "1/16 Tight Wormhole",
+      "1/8 Pocket Wormhole",
+      "1/4 Open Nebula",
+      "Tempo 1/2 - Wide Tail",
       "NTRSTLLR Canon Reset",
       "Interstellar Phi 2",
       "Sacred Wormhole",
@@ -3957,18 +4428,19 @@
       "Track Safe Tight Space",
       "Track Safe Vocal Lift",
       "Track Safe Wide Return",
-      "Chain: Halo 2 Pre-Cathedral",
-      "Chain: Halo 2 Wide Tail",
-      "Chain: Vocal Insert Safe",
-      "Chain: Instrument Bus Air",
+      "Vox Tight 85 ms",
+      "Vox Pocket 120 ms",
+      "Vox Open 170 ms",
+      "Inst Slap 110 ms",
+      "Gtr Repeat 160 ms",
+      "Keys Air 210 ms",
+      "Chain: Pre-Cathedral",
+      "Chain: Wide Tail",
+      "Chain: Vocal Insert",
+      "Chain: Inst Bus Air",
       "Chain: Drum FX Return",
       "Chain: Music Bus Tuck",
-      "Studio Vocal - Tight 85 ms",
-      "Studio Vocal - Pocket 120 ms",
-      "Studio Vocal - Open 170 ms",
-      "Studio Instrument - Slap 110 ms",
-      "Studio Guitar - Repeat 160 ms",
-      "Studio Keys - Air 210 ms"
+      "DJ DRY/WET CUT"
     ],
     "meters": [
       {
@@ -4052,18 +4524,18 @@
       "Track Safe Tight Space": "Track Safe Tight Space — Sets NTRSTLLR’s travel, warp, orbit, portal, and delay relationships for the named field.",
       "Track Safe Vocal Lift": "Track Safe Vocal Lift — Sets NTRSTLLR’s travel, warp, orbit, portal, and delay relationships for the named field.",
       "Track Safe Wide Return": "Track Safe Wide Return — Sets NTRSTLLR’s travel, warp, orbit, portal, and delay relationships for the named field.",
-      "Chain: Halo 2 Pre-Cathedral": "Chain: Halo 2 Pre-Cathedral — Sets NTRSTLLR’s travel, warp, orbit, portal, and delay relationships for the named field.",
-      "Chain: Halo 2 Wide Tail": "Chain: Halo 2 Wide Tail — Sets NTRSTLLR’s travel, warp, orbit, portal, and delay relationships for the named field.",
-      "Chain: Vocal Insert Safe": "Chain: Vocal Insert Safe — Sets NTRSTLLR’s travel, warp, orbit, portal, and delay relationships for the named field.",
-      "Chain: Instrument Bus Air": "Chain: Instrument Bus Air — Adds an upper-space return while keeping the dry center intact.",
+      "Vox Tight 85 ms": "Studio Vocal - Tight 85 ms — Sets NTRSTLLR’s travel, warp, orbit, portal, and delay relationships for the named field.",
+      "Vox Pocket 120 ms": "Studio Vocal - Pocket 120 ms — Sets NTRSTLLR’s travel, warp, orbit, portal, and delay relationships for the named field.",
+      "Vox Open 170 ms": "Studio Vocal - Open 170 ms — Sets NTRSTLLR’s travel, warp, orbit, portal, and delay relationships for the named field.",
+      "Inst Slap 110 ms": "Studio Instrument - Slap 110 ms — Sets NTRSTLLR’s travel, warp, orbit, portal, and delay relationships for the named field.",
+      "Gtr Repeat 160 ms": "Studio Guitar - Repeat 160 ms — Sets NTRSTLLR’s travel, warp, orbit, portal, and delay relationships for the named field.",
+      "Keys Air 210 ms": "Studio Keys - Air 210 ms — Adds an upper-space return while keeping the dry center intact.",
+      "Chain: Pre-Cathedral": "Chain: Halo 2 Pre-Cathedral — Sets NTRSTLLR’s travel, warp, orbit, portal, and delay relationships for the named field.",
+      "Chain: Wide Tail": "Chain: Halo 2 Wide Tail — Sets NTRSTLLR’s travel, warp, orbit, portal, and delay relationships for the named field.",
+      "Chain: Vocal Insert": "Chain: Vocal Insert Safe — Sets NTRSTLLR’s travel, warp, orbit, portal, and delay relationships for the named field.",
+      "Chain: Inst Bus Air": "Chain: Instrument Bus Air — Adds an upper-space return while keeping the dry center intact.",
       "Chain: Drum FX Return": "Chain: Drum FX Return — Sets NTRSTLLR’s travel, warp, orbit, portal, and delay relationships for the named field.",
-      "Chain: Music Bus Tuck": "Chain: Music Bus Tuck — Sets NTRSTLLR’s travel, warp, orbit, portal, and delay relationships for the named field.",
-      "Studio Vocal - Tight 85 ms": "Studio Vocal - Tight 85 ms — Sets NTRSTLLR’s travel, warp, orbit, portal, and delay relationships for the named field.",
-      "Studio Vocal - Pocket 120 ms": "Studio Vocal - Pocket 120 ms — Sets NTRSTLLR’s travel, warp, orbit, portal, and delay relationships for the named field.",
-      "Studio Vocal - Open 170 ms": "Studio Vocal - Open 170 ms — Sets NTRSTLLR’s travel, warp, orbit, portal, and delay relationships for the named field.",
-      "Studio Instrument - Slap 110 ms": "Studio Instrument - Slap 110 ms — Sets NTRSTLLR’s travel, warp, orbit, portal, and delay relationships for the named field.",
-      "Studio Guitar - Repeat 160 ms": "Studio Guitar - Repeat 160 ms — Sets NTRSTLLR’s travel, warp, orbit, portal, and delay relationships for the named field.",
-      "Studio Keys - Air 210 ms": "Studio Keys - Air 210 ms — Adds an upper-space return while keeping the dry center intact."
+      "Chain: Music Bus Tuck": "Chain: Music Bus Tuck — Sets NTRSTLLR’s travel, warp, orbit, portal, and delay relationships for the named field."
     }
   },
   {
@@ -4129,6 +4601,11 @@
       {
         "id": "gainmatch",
         "name": "Gain Match",
+        "type": "Bool"
+      },
+      {
+        "id": "echo",
+        "name": "Echo",
         "type": "Bool"
       }
     ],
@@ -4381,14 +4858,79 @@
         "type": "Choice"
       },
       {
-        "id": "TRIG_",
-        "name": "TRIG_",
-        "type": "Referenced"
+        "id": "EN_396",
+        "name": "Enable 396",
+        "type": "Bool"
       },
       {
-        "id": "EN_",
-        "name": "EN_",
-        "type": "Referenced"
+        "id": "TRIG_396",
+        "name": "Trigger 396",
+        "type": "Bool"
+      },
+      {
+        "id": "EN_417",
+        "name": "Enable 417",
+        "type": "Bool"
+      },
+      {
+        "id": "TRIG_417",
+        "name": "Trigger 417",
+        "type": "Bool"
+      },
+      {
+        "id": "EN_528",
+        "name": "Enable 528",
+        "type": "Bool"
+      },
+      {
+        "id": "TRIG_528",
+        "name": "Trigger 528",
+        "type": "Bool"
+      },
+      {
+        "id": "EN_639",
+        "name": "Enable 639",
+        "type": "Bool"
+      },
+      {
+        "id": "TRIG_639",
+        "name": "Trigger 639",
+        "type": "Bool"
+      },
+      {
+        "id": "EN_741",
+        "name": "Enable 741",
+        "type": "Bool"
+      },
+      {
+        "id": "TRIG_741",
+        "name": "Trigger 741",
+        "type": "Bool"
+      },
+      {
+        "id": "EN_852",
+        "name": "Enable 852",
+        "type": "Bool"
+      },
+      {
+        "id": "TRIG_852",
+        "name": "Trigger 852",
+        "type": "Bool"
+      },
+      {
+        "id": "EN_963",
+        "name": "Enable 963",
+        "type": "Bool"
+      },
+      {
+        "id": "TRIG_963",
+        "name": "Trigger 963",
+        "type": "Bool"
+      },
+      {
+        "id": "echo",
+        "name": "Echo",
+        "type": "Bool"
       }
     ],
     "presets": [
@@ -4553,7 +5095,13 @@
       "852 Vision [Dual Mono]",
       "963 Ascent [Stereo]",
       "963 Ascent [Mono]",
-      "963 Ascent [Dual Mono]"
+      "963 Ascent [Dual Mono]",
+      "DJ Vocal Throw [Stereo]",
+      "DJ Vocal Throw [Mono]",
+      "DJ Vocal Throw [Dual Mono]",
+      "DJ Club FX [Stereo]",
+      "DJ Club FX [Mono]",
+      "DJ Club FX [Dual Mono]"
     ],
     "meters": [
       {
@@ -4781,6 +5329,146 @@
         "type": "Float"
       },
       {
+        "id": "b1_freq",
+        "name": "GROUND Freq",
+        "type": "Float"
+      },
+      {
+        "id": "b1_gain",
+        "name": "GROUND Gain",
+        "type": "Float"
+      },
+      {
+        "id": "b1_q",
+        "name": "GROUND Q",
+        "type": "Float"
+      },
+      {
+        "id": "b1_on",
+        "name": "GROUND On",
+        "type": "Bool"
+      },
+      {
+        "id": "b2_freq",
+        "name": "WEIGHT Freq",
+        "type": "Float"
+      },
+      {
+        "id": "b2_gain",
+        "name": "WEIGHT Gain",
+        "type": "Float"
+      },
+      {
+        "id": "b2_q",
+        "name": "WEIGHT Q",
+        "type": "Float"
+      },
+      {
+        "id": "b2_on",
+        "name": "WEIGHT On",
+        "type": "Bool"
+      },
+      {
+        "id": "b3_freq",
+        "name": "BODY Freq",
+        "type": "Float"
+      },
+      {
+        "id": "b3_gain",
+        "name": "BODY Gain",
+        "type": "Float"
+      },
+      {
+        "id": "b3_q",
+        "name": "BODY Q",
+        "type": "Float"
+      },
+      {
+        "id": "b3_on",
+        "name": "BODY On",
+        "type": "Bool"
+      },
+      {
+        "id": "b4_freq",
+        "name": "SCRIBE Freq",
+        "type": "Float"
+      },
+      {
+        "id": "b4_gain",
+        "name": "SCRIBE Gain",
+        "type": "Float"
+      },
+      {
+        "id": "b4_q",
+        "name": "SCRIBE Q",
+        "type": "Float"
+      },
+      {
+        "id": "b4_on",
+        "name": "SCRIBE On",
+        "type": "Bool"
+      },
+      {
+        "id": "b5_freq",
+        "name": "FOCUS Freq",
+        "type": "Float"
+      },
+      {
+        "id": "b5_gain",
+        "name": "FOCUS Gain",
+        "type": "Float"
+      },
+      {
+        "id": "b5_q",
+        "name": "FOCUS Q",
+        "type": "Float"
+      },
+      {
+        "id": "b5_on",
+        "name": "FOCUS On",
+        "type": "Bool"
+      },
+      {
+        "id": "b6_freq",
+        "name": "AIR Freq",
+        "type": "Float"
+      },
+      {
+        "id": "b6_gain",
+        "name": "AIR Gain",
+        "type": "Float"
+      },
+      {
+        "id": "b6_q",
+        "name": "AIR Q",
+        "type": "Float"
+      },
+      {
+        "id": "b6_on",
+        "name": "AIR On",
+        "type": "Bool"
+      },
+      {
+        "id": "b7_freq",
+        "name": "FLOWER Freq",
+        "type": "Float"
+      },
+      {
+        "id": "b7_gain",
+        "name": "FLOWER Gain",
+        "type": "Float"
+      },
+      {
+        "id": "b7_q",
+        "name": "FLOWER Q",
+        "type": "Float"
+      },
+      {
+        "id": "b7_on",
+        "name": "FLOWER On",
+        "type": "Bool"
+      },
+      {
         "id": "ls_gain",
         "name": "Low Shelf",
         "type": "Float"
@@ -4814,6 +5502,291 @@
         "id": "gainmatch",
         "name": "Gain Match",
         "type": "Bool"
+      },
+      {
+        "id": "b1_type",
+        "name": "GROUND Type",
+        "type": "Choice"
+      },
+      {
+        "id": "b1_chan",
+        "name": "GROUND Channel",
+        "type": "Choice"
+      },
+      {
+        "id": "b1_dyn",
+        "name": "GROUND Dynamics",
+        "type": "Choice"
+      },
+      {
+        "id": "b1_thr",
+        "name": "GROUND Threshold",
+        "type": "Float"
+      },
+      {
+        "id": "b1_ratio",
+        "name": "GROUND Ratio",
+        "type": "Float"
+      },
+      {
+        "id": "b1_atk",
+        "name": "GROUND Attack",
+        "type": "Float"
+      },
+      {
+        "id": "b1_rel",
+        "name": "GROUND Release",
+        "type": "Float"
+      },
+      {
+        "id": "b1_solo",
+        "name": "GROUND Solo",
+        "type": "Bool"
+      },
+      {
+        "id": "b2_type",
+        "name": "WEIGHT Type",
+        "type": "Choice"
+      },
+      {
+        "id": "b2_chan",
+        "name": "WEIGHT Channel",
+        "type": "Choice"
+      },
+      {
+        "id": "b2_dyn",
+        "name": "WEIGHT Dynamics",
+        "type": "Choice"
+      },
+      {
+        "id": "b2_thr",
+        "name": "WEIGHT Threshold",
+        "type": "Float"
+      },
+      {
+        "id": "b2_ratio",
+        "name": "WEIGHT Ratio",
+        "type": "Float"
+      },
+      {
+        "id": "b2_atk",
+        "name": "WEIGHT Attack",
+        "type": "Float"
+      },
+      {
+        "id": "b2_rel",
+        "name": "WEIGHT Release",
+        "type": "Float"
+      },
+      {
+        "id": "b2_solo",
+        "name": "WEIGHT Solo",
+        "type": "Bool"
+      },
+      {
+        "id": "b3_type",
+        "name": "BODY Type",
+        "type": "Choice"
+      },
+      {
+        "id": "b3_chan",
+        "name": "BODY Channel",
+        "type": "Choice"
+      },
+      {
+        "id": "b3_dyn",
+        "name": "BODY Dynamics",
+        "type": "Choice"
+      },
+      {
+        "id": "b3_thr",
+        "name": "BODY Threshold",
+        "type": "Float"
+      },
+      {
+        "id": "b3_ratio",
+        "name": "BODY Ratio",
+        "type": "Float"
+      },
+      {
+        "id": "b3_atk",
+        "name": "BODY Attack",
+        "type": "Float"
+      },
+      {
+        "id": "b3_rel",
+        "name": "BODY Release",
+        "type": "Float"
+      },
+      {
+        "id": "b3_solo",
+        "name": "BODY Solo",
+        "type": "Bool"
+      },
+      {
+        "id": "b4_type",
+        "name": "SCRIBE Type",
+        "type": "Choice"
+      },
+      {
+        "id": "b4_chan",
+        "name": "SCRIBE Channel",
+        "type": "Choice"
+      },
+      {
+        "id": "b4_dyn",
+        "name": "SCRIBE Dynamics",
+        "type": "Choice"
+      },
+      {
+        "id": "b4_thr",
+        "name": "SCRIBE Threshold",
+        "type": "Float"
+      },
+      {
+        "id": "b4_ratio",
+        "name": "SCRIBE Ratio",
+        "type": "Float"
+      },
+      {
+        "id": "b4_atk",
+        "name": "SCRIBE Attack",
+        "type": "Float"
+      },
+      {
+        "id": "b4_rel",
+        "name": "SCRIBE Release",
+        "type": "Float"
+      },
+      {
+        "id": "b4_solo",
+        "name": "SCRIBE Solo",
+        "type": "Bool"
+      },
+      {
+        "id": "b5_type",
+        "name": "FOCUS Type",
+        "type": "Choice"
+      },
+      {
+        "id": "b5_chan",
+        "name": "FOCUS Channel",
+        "type": "Choice"
+      },
+      {
+        "id": "b5_dyn",
+        "name": "FOCUS Dynamics",
+        "type": "Choice"
+      },
+      {
+        "id": "b5_thr",
+        "name": "FOCUS Threshold",
+        "type": "Float"
+      },
+      {
+        "id": "b5_ratio",
+        "name": "FOCUS Ratio",
+        "type": "Float"
+      },
+      {
+        "id": "b5_atk",
+        "name": "FOCUS Attack",
+        "type": "Float"
+      },
+      {
+        "id": "b5_rel",
+        "name": "FOCUS Release",
+        "type": "Float"
+      },
+      {
+        "id": "b5_solo",
+        "name": "FOCUS Solo",
+        "type": "Bool"
+      },
+      {
+        "id": "b6_type",
+        "name": "AIR Type",
+        "type": "Choice"
+      },
+      {
+        "id": "b6_chan",
+        "name": "AIR Channel",
+        "type": "Choice"
+      },
+      {
+        "id": "b6_dyn",
+        "name": "AIR Dynamics",
+        "type": "Choice"
+      },
+      {
+        "id": "b6_thr",
+        "name": "AIR Threshold",
+        "type": "Float"
+      },
+      {
+        "id": "b6_ratio",
+        "name": "AIR Ratio",
+        "type": "Float"
+      },
+      {
+        "id": "b6_atk",
+        "name": "AIR Attack",
+        "type": "Float"
+      },
+      {
+        "id": "b6_rel",
+        "name": "AIR Release",
+        "type": "Float"
+      },
+      {
+        "id": "b6_solo",
+        "name": "AIR Solo",
+        "type": "Bool"
+      },
+      {
+        "id": "b7_type",
+        "name": "FLOWER Type",
+        "type": "Choice"
+      },
+      {
+        "id": "b7_chan",
+        "name": "FLOWER Channel",
+        "type": "Choice"
+      },
+      {
+        "id": "b7_dyn",
+        "name": "FLOWER Dynamics",
+        "type": "Choice"
+      },
+      {
+        "id": "b7_thr",
+        "name": "FLOWER Threshold",
+        "type": "Float"
+      },
+      {
+        "id": "b7_ratio",
+        "name": "FLOWER Ratio",
+        "type": "Float"
+      },
+      {
+        "id": "b7_atk",
+        "name": "FLOWER Attack",
+        "type": "Float"
+      },
+      {
+        "id": "b7_rel",
+        "name": "FLOWER Release",
+        "type": "Float"
+      },
+      {
+        "id": "b7_solo",
+        "name": "FLOWER Solo",
+        "type": "Bool"
+      },
+      {
+        "id": "analyzer",
+        "name": "Analyzer",
+        "type": "Choice"
       }
     ],
     "presets": [
@@ -4821,7 +5794,7 @@
       "THOTH MIX POLISH",
       "THOTH VOCAL CLARITY",
       "THOTH VOCAL WARMTH",
-      "THOTH DRUM HARMONIC LIFT",
+      "DRUM HARMONIC LIFT",
       "THOTH BASS TRANSLATE",
       "THOTH LOW MID CLEANUP",
       "THOTH PRESENCE SEAT",
@@ -4833,9 +5806,27 @@
       "SOLFEGGIO 741 FOCUS",
       "SOLFEGGIO 852 AIR",
       "SOLFEGGIO 963 FLOWER",
-      "THOTH DYNAMIC NOTCH SHOWCASE",
-      "THOTH DYNAMIC SMILE SHOWCASE",
-      "THOTH DYNAMIC AIR SHOWCASE"
+      "DYNAMIC NOTCH SHOWCASE",
+      "DYNAMIC SMILE SHOWCASE",
+      "DYNAMIC AIR SHOWCASE",
+      "VOCAL FORWARD FRAME",
+      "THOTH VOCAL SMOKE SILK",
+      "THOTH KICK BODY EDGE",
+      "SNARE CRACK WEIGHT",
+      "BASS HARMONIC VOICE",
+      "THOTH PIANO OPEN ROOM",
+      "THOTH GUITAR SPEAK",
+      "THOTH PAD DEPTH VEIL",
+      "MIX BUS OPEN WINDOW",
+      "THOTH MASTER TILT GOLD",
+      "THOTH CINEMATIC WIDTH",
+      "THOTH SPECTRAL CONTOUR",
+      "SOLFEGGIO FULL FIELD",
+      "DYN VOCAL DE-HARSH",
+      "THOTH DYN LOW CONTROL",
+      "DYN AIR WHEN QUIET",
+      "MASTER M/S",
+      "THOTH MASTER TILT"
     ],
     "meters": [
       {
@@ -4867,7 +5858,7 @@
       "THOTH MIX POLISH": "THOTH MIX POLISH — Sets THOTH’s low/high harmonic lanes and Flower field for the named spectral job.",
       "THOTH VOCAL CLARITY": "THOTH VOCAL CLARITY — Frames vocal clarity/warmth/forwardness according to the named recipe while preserving the source center.",
       "THOTH VOCAL WARMTH": "THOTH VOCAL WARMTH — Frames vocal clarity/warmth/forwardness according to the named recipe while preserving the source center.",
-      "THOTH DRUM HARMONIC LIFT": "THOTH DRUM HARMONIC LIFT — Uses the harmonic lanes to add drum lift, kick edge, or snare weight without a broad level boost.",
+      "DRUM HARMONIC LIFT": "THOTH DRUM HARMONIC LIFT — Uses the harmonic lanes to add drum lift, kick edge, or snare weight without a broad level boost.",
       "THOTH BASS TRANSLATE": "THOTH BASS TRANSLATE — Adds a harmonic voice to bass so it translates above the fundamental.",
       "THOTH LOW MID CLEANUP": "THOTH LOW MID CLEANUP — Cleans the low-mid lane before adding presence or air.",
       "THOTH PRESENCE SEAT": "THOTH PRESENCE SEAT — Seats upper articulation and air with a deliberate high-lane move.",
@@ -4879,9 +5870,9 @@
       "SOLFEGGIO 741 FOCUS": "SOLFEGGIO 741 FOCUS — Uses the 741 Hz node as a focus/clarity harmonic starting point.",
       "SOLFEGGIO 852 AIR": "SOLFEGGIO 852 AIR — Seats upper articulation and air with a deliberate high-lane move.",
       "SOLFEGGIO 963 FLOWER": "SOLFEGGIO 963 FLOWER — Uses the upper Solfeggio node as an air/open-field harmonic starting point.",
-      "THOTH DYNAMIC NOTCH SHOWCASE": "THOTH DYNAMIC NOTCH SHOWCASE — Demonstrates a dynamic spectral contour so the harmonic movement can be heard in context.",
-      "THOTH DYNAMIC SMILE SHOWCASE": "THOTH DYNAMIC SMILE SHOWCASE — Demonstrates a dynamic spectral contour so the harmonic movement can be heard in context.",
-      "THOTH DYNAMIC AIR SHOWCASE": "THOTH DYNAMIC AIR SHOWCASE — Seats upper articulation and air with a deliberate high-lane move."
+      "DYNAMIC NOTCH SHOWCASE": "THOTH DYNAMIC NOTCH SHOWCASE — Demonstrates a dynamic spectral contour so the harmonic movement can be heard in context.",
+      "DYNAMIC SMILE SHOWCASE": "THOTH DYNAMIC SMILE SHOWCASE — Demonstrates a dynamic spectral contour so the harmonic movement can be heard in context.",
+      "DYNAMIC AIR SHOWCASE": "THOTH DYNAMIC AIR SHOWCASE — Seats upper articulation and air with a deliberate high-lane move."
     }
   },
   {
@@ -4957,17 +5948,35 @@
     ],
     "presets": [
       "TEHUTI OPEN REFERENCE",
-      "TEHUTI LOW SPEED HIGH DEPTH",
-      "TEHUTI LOW DEPTH HIGH SPEED",
+      "LOW SPEED HIGH DEPTH",
+      "LOW DEPTH HIGH SPEED",
       "TEHUTI LOW BAND LOCK",
       "TEHUTI MID SWIM FAST",
-      "TEHUTI HIGH SHIMMER DUCK",
+      "HIGH SHIMMER DUCK",
       "TEHUTI FULL BAND PUMP",
       "TEHUTI REVERSE POCKET",
-      "TEHUTI VOCAL CARVE DEEP",
+      "VOCAL CARVE DEEP",
       "TEHUTI PERCUSSIVE SNAP",
-      "TEHUTI SLOW WIDE BREATH",
-      "TEHUTI PARALLEL EDGE"
+      "SLOW WIDE BREATH",
+      "TEHUTI PARALLEL EDGE",
+      "LOW FOUNDATION POCKET",
+      "LOW RELEASE LIFT",
+      "TEHUTI MID VOCAL FRAME",
+      "MID CHORD WINDOW",
+      "HIGH AIR SHELTER",
+      "TEHUTI HIGH HAT WINDOW",
+      "THREE WAY MOVEMENT",
+      "FULL SPECTRUM GATE",
+      "RHYTHM SIDECHAIN",
+      "SLOW SPECTRAL TIDE",
+      "TEHUTI FAST GLOSS CUT",
+      "TEHUTI ORGANIC POCKET",
+      "WIDE FIELD CARVE",
+      "DUAL MONO SCULPT",
+      "TEHUTI MIX BUS AIRWAY",
+      "TEHUTI NIGHT VOX CAVE",
+      "DJ KEYED CARVE",
+      "DJ SPECTRAL LIFT"
     ],
     "meters": [
       {
@@ -5016,16 +6025,16 @@
     ],
     "presetDescriptions": {
       "TEHUTI OPEN REFERENCE": "TEHUTI OPEN REFERENCE — Returns all duck lanes to an open reference so sidechain behavior can be judged from scratch.",
-      "TEHUTI LOW SPEED HIGH DEPTH": "TEHUTI LOW SPEED HIGH DEPTH — Deep, slow low-band movement for sustained bass/ducking; use it on a return or bus, not a transient source.",
-      "TEHUTI LOW DEPTH HIGH SPEED": "TEHUTI LOW DEPTH HIGH SPEED — Faster, shallower low-band motion for rhythmic pocket without a long swell.",
+      "LOW SPEED HIGH DEPTH": "TEHUTI LOW SPEED HIGH DEPTH — Deep, slow low-band movement for sustained bass/ducking; use it on a return or bus, not a transient source.",
+      "LOW DEPTH HIGH SPEED": "TEHUTI LOW DEPTH HIGH SPEED — Faster, shallower low-band motion for rhythmic pocket without a long swell.",
       "TEHUTI LOW BAND LOCK": "TEHUTI LOW BAND LOCK — Locks the low band while leaving mid/high space mostly untouched.",
       "TEHUTI MID SWIM FAST": "TEHUTI MID SWIM FAST — Frames the mid band for vocal/chord separation; choose fast or slow according to the phrase rhythm.",
-      "TEHUTI HIGH SHIMMER DUCK": "TEHUTI HIGH SHIMMER DUCK — Uses the high-band duck lane to protect air, hats, or shimmer without carving the whole mix.",
+      "HIGH SHIMMER DUCK": "TEHUTI HIGH SHIMMER DUCK — Uses the high-band duck lane to protect air, hats, or shimmer without carving the whole mix.",
       "TEHUTI FULL BAND PUMP": "TEHUTI FULL BAND PUMP — Engages coordinated low/mid/high ducking for an audible full-spectrum pump.",
       "TEHUTI REVERSE POCKET": "TEHUTI REVERSE POCKET — Reverses the expected pocket so the movement blooms into the next hit.",
-      "TEHUTI VOCAL CARVE DEEP": "TEHUTI VOCAL CARVE DEEP — Makes space for a vocal in the named depth while keeping the musical bands intact.",
+      "VOCAL CARVE DEEP": "TEHUTI VOCAL CARVE DEEP — Makes space for a vocal in the named depth while keeping the musical bands intact.",
       "TEHUTI PERCUSSIVE SNAP": "TEHUTI PERCUSSIVE SNAP — Uses faster envelope movement to clear percussion and preserve its attack.",
-      "TEHUTI SLOW WIDE BREATH": "TEHUTI SLOW WIDE BREATH — Uses slower Depth/Speed for a breathing, organic return instead of hard pumping.",
+      "SLOW WIDE BREATH": "TEHUTI SLOW WIDE BREATH — Uses slower Depth/Speed for a breathing, organic return instead of hard pumping.",
       "TEHUTI PARALLEL EDGE": "TEHUTI PARALLEL EDGE — Places the movement on a parallel path so the dry signal retains its edge."
     }
   },
@@ -5044,9 +6053,129 @@
     "description": "DIHWorld instrument and synth with eight verified embedded factory sounds, optional user-source drag-and-drop, root detection, modulation, space, glide, sustain, and master control. Afro Horn Lift uses the embedded Warm Brass source for playable brass leads, lifts, and response lines. No Santuri source is claimed or exposed.",
     "parameters": [
       {
+        "id": "PTAH",
+        "name": "PTAH",
+        "type": "Float"
+      },
+      {
+        "id": "RA",
+        "name": "RA",
+        "type": "Float"
+      },
+      {
+        "id": "SET",
+        "name": "SET",
+        "type": "Float"
+      },
+      {
+        "id": "ASAR",
+        "name": "ASAR",
+        "type": "Float"
+      },
+      {
+        "id": "MAAT",
+        "name": "MAAT",
+        "type": "Float"
+      },
+      {
+        "id": "SEKHMET",
+        "name": "SEKHMET",
+        "type": "Float"
+      },
+      {
+        "id": "KHNUM",
+        "name": "KHNUM",
+        "type": "Float"
+      },
+      {
+        "id": "HERU",
+        "name": "HERU",
+        "type": "Float"
+      },
+      {
+        "id": "DRIVE",
+        "name": "DRIVE",
+        "type": "Float"
+      },
+      {
+        "id": "AMOUNT",
+        "name": "AMOUNT",
+        "type": "Float"
+      },
+      {
+        "id": "DEPTH",
+        "name": "DEPTH",
+        "type": "Float"
+      },
+      {
+        "id": "SV_MIX",
+        "name": "SV_MIX",
+        "type": "Float"
+      },
+      {
+        "id": "HARP",
+        "name": "HARP",
+        "type": "Bool"
+      },
+      {
+        "id": "ORGAN",
+        "name": "ORGAN",
+        "type": "Bool"
+      },
+      {
+        "id": "CHOIR",
+        "name": "CHOIR",
+        "type": "Bool"
+      },
+      {
+        "id": "MOD_MACRO",
+        "name": "MOD_MACRO",
+        "type": "Float"
+      },
+      {
+        "id": "PHI",
+        "name": "PHI",
+        "type": "Float"
+      },
+      {
+        "id": "MOD",
+        "name": "MOD",
+        "type": "Float"
+      },
+      {
+        "id": "BREATH",
+        "name": "BREATH",
+        "type": "Float"
+      },
+      {
+        "id": "VIBRATO",
+        "name": "VIBRATO",
+        "type": "Float"
+      },
+      {
+        "id": "AZIMUTH",
+        "name": "AZIMUTH",
+        "type": "Float"
+      },
+      {
+        "id": "MASTER",
+        "name": "MASTER",
+        "type": "Float"
+      },
+      {
+        "id": "GLIDE",
+        "name": "GLIDE",
+        "type": "Float"
+      },
+      {
         "id": "SOUND",
         "name": "Factory Sound",
         "type": "Choice"
+      },
+      {
+        "id": "SUSTAIN",
+        "name": "SUSTAIN",
+        "type": "Bool"
       },
       {
         "id": "channelmode",
@@ -5059,160 +6188,247 @@
         "type": "Choice"
       },
       {
-        "id": "PTAH",
-        "name": "PTAH",
-        "type": "Referenced"
-      },
-      {
-        "id": "RA",
-        "name": "RA",
-        "type": "Referenced"
-      },
-      {
-        "id": "SET",
-        "name": "SET",
-        "type": "Referenced"
-      },
-      {
-        "id": "ASAR",
-        "name": "ASAR",
-        "type": "Referenced"
-      },
-      {
-        "id": "MAAT",
-        "name": "MAAT",
-        "type": "Referenced"
-      },
-      {
-        "id": "SEKHMET",
-        "name": "SEKHMET",
-        "type": "Referenced"
-      },
-      {
-        "id": "KHNUM",
-        "name": "KHNUM",
-        "type": "Referenced"
-      },
-      {
-        "id": "HERU",
-        "name": "HERU",
-        "type": "Referenced"
-      },
-      {
-        "id": "DRIVE",
-        "name": "DRIVE",
-        "type": "Referenced"
-      },
-      {
-        "id": "AMOUNT",
-        "name": "AMOUNT",
-        "type": "Referenced"
-      },
-      {
-        "id": "DEPTH",
-        "name": "DEPTH",
-        "type": "Referenced"
-      },
-      {
-        "id": "SV_MIX",
-        "name": "SV_MIX",
-        "type": "Referenced"
-      },
-      {
-        "id": "HARP",
-        "name": "HARP",
-        "type": "Referenced"
-      },
-      {
-        "id": "ORGAN",
-        "name": "ORGAN",
-        "type": "Referenced"
-      },
-      {
-        "id": "CHOIR",
-        "name": "CHOIR",
-        "type": "Referenced"
-      },
-      {
-        "id": "MOD",
-        "name": "MOD",
-        "type": "Referenced"
-      },
-      {
-        "id": "BREATH",
-        "name": "BREATH",
-        "type": "Referenced"
-      },
-      {
-        "id": "VIBRATO",
-        "name": "VIBRATO",
-        "type": "Referenced"
-      },
-      {
-        "id": "PHI",
-        "name": "PHI",
-        "type": "Referenced"
-      },
-      {
-        "id": "AZIMUTH",
-        "name": "AZIMUTH",
-        "type": "Referenced"
-      },
-      {
         "id": "FLOWER",
         "name": "FLOWER",
-        "type": "Referenced"
+        "type": "Float"
       },
       {
         "id": "HATHOR",
         "name": "HATHOR",
-        "type": "Referenced"
+        "type": "Float"
       },
       {
         "id": "RAW",
         "name": "RAW",
-        "type": "Referenced"
-      },
-      {
-        "id": "MOD_MACRO",
-        "name": "MOD_MACRO",
-        "type": "Referenced"
-      },
-      {
-        "id": "MASTER",
-        "name": "MASTER",
-        "type": "Referenced"
-      },
-      {
-        "id": "GLIDE",
-        "name": "GLIDE",
-        "type": "Referenced"
+        "type": "Float"
       },
       {
         "id": "PURE",
         "name": "PURE",
-        "type": "Referenced"
-      },
-      {
-        "id": "SUSTAIN",
-        "name": "SUSTAIN",
-        "type": "Referenced"
+        "type": "Bool"
       },
       {
         "id": "GAINMATCH",
         "name": "GAINMATCH",
-        "type": "Referenced"
+        "type": "Bool"
+      },
+      {
+        "id": "MIDI_OUT",
+        "name": "MIDI_OUT",
+        "type": "Bool"
+      },
+      {
+        "id": "MIDI_HARMONY",
+        "name": "MIDI_HARMONY",
+        "type": "Bool"
+      },
+      {
+        "id": "snd_family",
+        "name": "Wave Family",
+        "type": "Choice"
+      },
+      {
+        "id": "snd_pos",
+        "name": "Wave Position",
+        "type": "Float"
+      },
+      {
+        "id": "snd_warpmode",
+        "name": "Warp Mode",
+        "type": "Choice"
+      },
+      {
+        "id": "snd_warp",
+        "name": "Warp Amount",
+        "type": "Float"
+      },
+      {
+        "id": "snd_unison",
+        "name": "Unison Voices",
+        "type": "Int"
+      },
+      {
+        "id": "snd_detune",
+        "name": "Unison Detune",
+        "type": "Float"
+      },
+      {
+        "id": "snd_spread",
+        "name": "Unison Spread",
+        "type": "Float"
+      },
+      {
+        "id": "snd_sub",
+        "name": "Sub Oscillator",
+        "type": "Float"
+      },
+      {
+        "id": "snd_coremix",
+        "name": "Core Blend",
+        "type": "Float"
+      },
+      {
+        "id": "snd_drive",
+        "name": "Drive",
+        "type": "Float"
+      },
+      {
+        "id": "snd_ftype",
+        "name": "Filter Type",
+        "type": "Choice"
+      },
+      {
+        "id": "snd_cutoff",
+        "name": "Cutoff",
+        "type": "Float"
+      },
+      {
+        "id": "snd_res",
+        "name": "Resonance",
+        "type": "Float"
+      },
+      {
+        "id": "snd_keytrack",
+        "name": "Key Track",
+        "type": "Float"
+      },
+      {
+        "id": "snd_fenv",
+        "name": "Filter Env Amount",
+        "type": "Float"
+      },
+      {
+        "id": "snd_velcut",
+        "name": "Velocity to Cutoff",
+        "type": "Float"
+      },
+      {
+        "id": "snd_fa",
+        "name": "Filter Attack",
+        "type": "Float"
+      },
+      {
+        "id": "snd_fd",
+        "name": "Filter Decay",
+        "type": "Float"
+      },
+      {
+        "id": "snd_fs",
+        "name": "Filter Sustain",
+        "type": "Float"
+      },
+      {
+        "id": "snd_fr",
+        "name": "Filter Release",
+        "type": "Float"
+      },
+      {
+        "id": "snd_ampmode",
+        "name": "Amp Envelope",
+        "type": "Choice"
+      },
+      {
+        "id": "snd_aa",
+        "name": "Amp Attack",
+        "type": "Float"
+      },
+      {
+        "id": "snd_ad",
+        "name": "Amp Decay",
+        "type": "Float"
+      },
+      {
+        "id": "snd_as",
+        "name": "Amp Sustain",
+        "type": "Float"
+      },
+      {
+        "id": "snd_ar",
+        "name": "Amp Release",
+        "type": "Float"
+      },
+      {
+        "id": "snd_l1shape",
+        "name": "LFO 1 Shape",
+        "type": "Choice"
+      },
+      {
+        "id": "snd_l1rate",
+        "name": "LFO 1 Rate",
+        "type": "Float"
+      },
+      {
+        "id": "snd_l1depth",
+        "name": "LFO 1 Depth",
+        "type": "Float"
+      },
+      {
+        "id": "snd_l1dest",
+        "name": "LFO 1 Target",
+        "type": "Choice"
+      },
+      {
+        "id": "snd_l2shape",
+        "name": "LFO 2 Shape",
+        "type": "Choice"
+      },
+      {
+        "id": "snd_l2rate",
+        "name": "LFO 2 Rate",
+        "type": "Float"
+      },
+      {
+        "id": "snd_l2depth",
+        "name": "LFO 2 Depth",
+        "type": "Float"
+      },
+      {
+        "id": "snd_l2dest",
+        "name": "LFO 2 Target",
+        "type": "Choice"
+      },
+      {
+        "id": "snd_chmix",
+        "name": "Chorus Mix",
+        "type": "Float"
+      },
+      {
+        "id": "snd_chrate",
+        "name": "Chorus Rate",
+        "type": "Float"
+      },
+      {
+        "id": "snd_chdepth",
+        "name": "Chorus Depth",
+        "type": "Float"
+      },
+      {
+        "id": "snd_dlmix",
+        "name": "Delay Mix",
+        "type": "Float"
+      },
+      {
+        "id": "snd_dltime",
+        "name": "Delay Time",
+        "type": "Float"
+      },
+      {
+        "id": "snd_dlfb",
+        "name": "Delay Feedback",
+        "type": "Float"
       }
     ],
     "presets": [
       "AU Core",
-      "Canon Glass",
-      "Temple Keys",
-      "Organ Foundation",
-      "Motion Pluck",
-      "Horizon Pad",
-      "Root Foundation",
-      "Afro Horn Lift"
+      "Velvet Tines",
+      "Temple Organ",
+      "Desert Wind",
+      "Pocket Pluck",
+      "Orchestral Strings",
+      "Cali Bass",
+      "Royal Brass",
+      "Crystal Mallet",
+      "Gospel Organ"
     ],
     "meters": [],
     "channelMode": true,
@@ -5224,14 +6440,7 @@
       "Assets/AU_Knob.png"
     ],
     "presetDescriptions": {
-      "AU Core": "AU Core — Returns the compact AU voice bank to its canonical starting sound.",
-      "Canon Glass": "Canon Glass — Selects a clear, bright harmonic voice for articulate keys or plucks.",
-      "Temple Keys": "Temple Keys — Selects a keyboard/organ foundation with the harmonic lanes kept stable.",
-      "Organ Foundation": "Organ Foundation — Selects a keyboard/organ foundation with the harmonic lanes kept stable.",
-      "Motion Pluck": "Motion Pluck — Selects a short, focused pluck voice with Drive available for edge.",
-      "Horizon Pad": "Horizon Pad — Selects an open sustained pad voice for a wider harmonic field.",
-      "Root Foundation": "Root Foundation — Selects a centered root voice for building a low or tonal foundation.",
-      "Afro Horn Lift": "Afro Horn Lift — Selects a forward horn-like harmonic voice for rhythmic or Afro-inspired lifts."
+      "AU Core": "AU Core — Returns the compact AU voice bank to its canonical starting sound."
     },
     "manualPdf": "docs/plugins/AU_USER_MANUAL.pdf"
   },
@@ -5302,7 +6511,7 @@
       }
     ],
     "presets": [
-      "SLOTMACHINE CANON RESET [Stereo]",
+      "CANON RESET [Stereo]",
       "RELIC SPIN [Stereo]",
       "IMPACT REROUTE [Stereo]",
       "GOLDEN COLLISION [Stereo]",
@@ -5310,7 +6519,7 @@
       "WORMHOLE PRIZE [Stereo]",
       "PARALLAX JACKPOT [Stereo]",
       "FOCUSED CHAMBER [Stereo]",
-      "SLOTMACHINE CANON RESET [Mono]",
+      "CANON RESET [Mono]",
       "RELIC SPIN [Mono]",
       "IMPACT REROUTE [Mono]",
       "GOLDEN COLLISION [Mono]",
@@ -5318,14 +6527,68 @@
       "WORMHOLE PRIZE [Mono]",
       "PARALLAX JACKPOT [Mono]",
       "FOCUSED CHAMBER [Mono]",
-      "SLOTMACHINE CANON RESET [Dual Mono]",
+      "CANON RESET [Dual Mono]",
       "RELIC SPIN [Dual Mono]",
       "IMPACT REROUTE [Dual Mono]",
       "GOLDEN COLLISION [Dual Mono]",
       "SOVEREIGN FLIP [Dual Mono]",
       "WORMHOLE PRIZE [Dual Mono]",
       "PARALLAX JACKPOT [Dual Mono]",
-      "FOCUSED CHAMBER [Dual Mono]"
+      "FOCUSED CHAMBER [Dual Mono]",
+      "CREAM WARM BLOOM [Stereo]",
+      "KHNUM CLAY FORM [Stereo]",
+      "NOMMO SPOKEN FIELD [Stereo]",
+      "SEKHMET FIRE GUARD [Stereo]",
+      "URA SIGNAL RISE [Stereo]",
+      "DJED SPINE [Stereo]",
+      "FORMULA LOW END [Stereo]",
+      "FORMULA DRUM ENGINE [Stereo]",
+      "GOLDEN PHI CHORD [Stereo]",
+      "HCE BIORHYTHM PULSE [Stereo]",
+      "TRAPDOOR DROP [Stereo]",
+      "SLOTMACHINE SELF PLAY [Stereo]",
+      "BALANCE RESTORE CENTER [Stereo]",
+      "FORMULA MASTER FINISH [Stereo]",
+      "SHU TRACK SHAPER [Stereo]",
+      "SHU BUS GLUE [Stereo]",
+      "SPATIAL BALANCE WIDTH [Stereo]",
+      "METATRONIC BLOOM [Stereo]",
+      "CREAM WARM BLOOM [Mono]",
+      "KHNUM CLAY FORM [Mono]",
+      "NOMMO SPOKEN FIELD [Mono]",
+      "SEKHMET FIRE GUARD [Mono]",
+      "URA SIGNAL RISE [Mono]",
+      "DJED SPINE [Mono]",
+      "FORMULA LOW END [Mono]",
+      "FORMULA DRUM ENGINE [Mono]",
+      "GOLDEN PHI CHORD [Mono]",
+      "HCE BIORHYTHM PULSE [Mono]",
+      "TRAPDOOR DROP [Mono]",
+      "SLOTMACHINE SELF PLAY [Mono]",
+      "BALANCE RESTORE CENTER [Mono]",
+      "FORMULA MASTER FINISH [Mono]",
+      "SHU TRACK SHAPER [Mono]",
+      "SHU BUS GLUE [Mono]",
+      "SPATIAL BALANCE WIDTH [Mono]",
+      "METATRONIC BLOOM [Mono]",
+      "CREAM WARM BLOOM [Dual Mono]",
+      "KHNUM CLAY FORM [Dual Mono]",
+      "NOMMO SPOKEN FIELD [Dual Mono]",
+      "SEKHMET FIRE GUARD [Dual Mono]",
+      "URA SIGNAL RISE [Dual Mono]",
+      "DJED SPINE [Dual Mono]",
+      "FORMULA LOW END [Dual Mono]",
+      "FORMULA DRUM ENGINE [Dual Mono]",
+      "GOLDEN PHI CHORD [Dual Mono]",
+      "HCE BIORHYTHM PULSE [Dual Mono]",
+      "TRAPDOOR DROP [Dual Mono]",
+      "SLOTMACHINE SELF PLAY [Dual Mono]",
+      "BALANCE RESTORE CENTER [Dual Mono]",
+      "FORMULA MASTER FINISH [Dual Mono]",
+      "SHU TRACK SHAPER [Dual Mono]",
+      "SHU BUS GLUE [Dual Mono]",
+      "SPATIAL BALANCE WIDTH [Dual Mono]",
+      "METATRONIC BLOOM [Dual Mono]"
     ],
     "meters": [
       {
@@ -5357,7 +6620,7 @@
       "assets/Images/SlotMachine_BG.png"
     ],
     "presetDescriptions": {
-      "SLOTMACHINE CANON RESET [Stereo]": "SLOTMACHINE CANON RESET — Returns the three chambers and containment to the canonical transformation start point. Stereo variant: keep the linked center intact and audition width in the full mix.",
+      "CANON RESET [Stereo]": "SLOTMACHINE CANON RESET — Returns the three chambers and containment to the canonical transformation start point.",
       "RELIC SPIN [Stereo]": "RELIC SPIN — Re-routes a relic-like source through the three-chamber path with the original voice still audible. Stereo variant: keep the linked center intact and audition width in the full mix.",
       "IMPACT REROUTE [Stereo]": "IMPACT REROUTE — Favors the impact/resolve chamber for a pronounced transformation event. Stereo variant: keep the linked center intact and audition width in the full mix.",
       "GOLDEN COLLISION [Stereo]": "GOLDEN COLLISION — Uses the color/resolution chamber to turn the reroute into a polished authority move. Stereo variant: keep the linked center intact and audition width in the full mix.",
@@ -5365,7 +6628,7 @@
       "WORMHOLE PRIZE [Stereo]": "WORMHOLE PRIZE — Uses Morph and Architecture for an animated spatial reroute. Stereo variant: keep the linked center intact and audition width in the full mix.",
       "PARALLAX JACKPOT [Stereo]": "PARALLAX JACKPOT — Uses Morph and Architecture for an animated spatial reroute. Stereo variant: keep the linked center intact and audition width in the full mix.",
       "FOCUSED CHAMBER [Stereo]": "FOCUSED CHAMBER — Keeps the transformation inside a focused chamber so the source remains intelligible. Stereo variant: keep the linked center intact and audition width in the full mix.",
-      "SLOTMACHINE CANON RESET [Mono]": "SLOTMACHINE CANON RESET — Returns the three chambers and containment to the canonical transformation start point. Mono variant: collapse the field and use it as a center-focused insert.",
+      "CANON RESET [Mono]": "SLOTMACHINE CANON RESET — Returns the three chambers and containment to the canonical transformation start point.",
       "RELIC SPIN [Mono]": "RELIC SPIN — Re-routes a relic-like source through the three-chamber path with the original voice still audible. Mono variant: collapse the field and use it as a center-focused insert.",
       "IMPACT REROUTE [Mono]": "IMPACT REROUTE — Favors the impact/resolve chamber for a pronounced transformation event. Mono variant: collapse the field and use it as a center-focused insert.",
       "GOLDEN COLLISION [Mono]": "GOLDEN COLLISION — Uses the color/resolution chamber to turn the reroute into a polished authority move. Mono variant: collapse the field and use it as a center-focused insert.",
@@ -5373,7 +6636,7 @@
       "WORMHOLE PRIZE [Mono]": "WORMHOLE PRIZE — Uses Morph and Architecture for an animated spatial reroute. Mono variant: collapse the field and use it as a center-focused insert.",
       "PARALLAX JACKPOT [Mono]": "PARALLAX JACKPOT — Uses Morph and Architecture for an animated spatial reroute. Mono variant: collapse the field and use it as a center-focused insert.",
       "FOCUSED CHAMBER [Mono]": "FOCUSED CHAMBER — Keeps the transformation inside a focused chamber so the source remains intelligible. Mono variant: collapse the field and use it as a center-focused insert.",
-      "SLOTMACHINE CANON RESET [Dual Mono]": "SLOTMACHINE CANON RESET — Returns the three chambers and containment to the canonical transformation start point. Dual-mono variant: preserve independent left/right decisions for asymmetric sources.",
+      "CANON RESET [Dual Mono]": "SLOTMACHINE CANON RESET — Returns the three chambers and containment to the canonical transformation start point.",
       "RELIC SPIN [Dual Mono]": "RELIC SPIN — Re-routes a relic-like source through the three-chamber path with the original voice still audible. Dual-mono variant: preserve independent left/right decisions for asymmetric sources.",
       "IMPACT REROUTE [Dual Mono]": "IMPACT REROUTE — Favors the impact/resolve chamber for a pronounced transformation event. Dual-mono variant: preserve independent left/right decisions for asymmetric sources.",
       "GOLDEN COLLISION [Dual Mono]": "GOLDEN COLLISION — Uses the color/resolution chamber to turn the reroute into a polished authority move. Dual-mono variant: preserve independent left/right decisions for asymmetric sources.",
@@ -5623,7 +6886,37 @@
       "SERQET VEIL MOTION [Dual Mono]",
       "SERQET PRISM LENS [Dual Mono]",
       "SERQET WIDE FIELD [Dual Mono]",
-      "SERQET BUS VEIL [Dual Mono]"
+      "SERQET BUS VEIL [Dual Mono]",
+      "SERQET CLOSE FOCUS [Stereo]",
+      "SERQET CLOSE FOCUS [Mono]",
+      "SERQET CLOSE FOCUS [Dual Mono]",
+      "SERQET MONO ANCHOR [Stereo]",
+      "SERQET MONO ANCHOR [Mono]",
+      "SERQET MONO ANCHOR [Dual Mono]",
+      "SERQET SOFT HALO [Stereo]",
+      "SERQET SOFT HALO [Mono]",
+      "SERQET SOFT HALO [Dual Mono]",
+      "SERQET VENOM SWIRL [Stereo]",
+      "SERQET VENOM SWIRL [Mono]",
+      "SERQET VENOM SWIRL [Dual Mono]",
+      "SERQET DEEP PRISM [Stereo]",
+      "SERQET DEEP PRISM [Mono]",
+      "SERQET DEEP PRISM [Dual Mono]",
+      "SERQET STING WIDE [Stereo]",
+      "SERQET STING WIDE [Mono]",
+      "SERQET STING WIDE [Dual Mono]",
+      "SERQET WIDE VENOM [Stereo]",
+      "SERQET WIDE VENOM [Mono]",
+      "SERQET WIDE VENOM [Dual Mono]",
+      "SERQET FULL SPECTRUM [Stereo]",
+      "SERQET FULL SPECTRUM [Mono]",
+      "SERQET FULL SPECTRUM [Dual Mono]",
+      "SERQET GHOST FIELD [Stereo]",
+      "SERQET GHOST FIELD [Mono]",
+      "SERQET GHOST FIELD [Dual Mono]",
+      "SERQET VENOM STORM [Stereo]",
+      "SERQET VENOM STORM [Mono]",
+      "SERQET VENOM STORM [Dual Mono]"
     ],
     "meters": [
       {
@@ -5773,24 +7066,24 @@
       }
     ],
     "presets": [
-      "[Stereo] ESSENTIAL / Default",
-      "[Stereo] COLOR / Soft Optical",
-      "[Stereo] BUS / Life Compress",
-      "[Stereo] MASTER / Canon Ceiling",
-      "[Stereo] REPAIR / Transient Watch",
-      "[Stereo] UTILITY / Unity Reference",
-      "[Mono] ESSENTIAL / Default",
-      "[Mono] COLOR / Soft Optical",
-      "[Mono] BUS / Life Compress",
-      "[Mono] MASTER / Canon Ceiling",
-      "[Mono] REPAIR / Transient Watch",
-      "[Mono] UTILITY / Unity Reference",
-      "[Dual Mono] ESSENTIAL / Default",
-      "[Dual Mono] COLOR / Soft Optical",
-      "[Dual Mono] BUS / Life Compress",
-      "[Dual Mono] MASTER / Canon Ceiling",
-      "[Dual Mono] REPAIR / Transient Watch",
-      "[Dual Mono] UTILITY / Unity Reference"
+      "[Stereo] Default",
+      "[Stereo] Soft Optical",
+      "[Stereo] Bus Life",
+      "[Stereo] Master Ceiling",
+      "[Stereo] Transient Watch",
+      "[Stereo] Unity Reference",
+      "[Mono] Default",
+      "[Mono] Soft Optical",
+      "[Mono] Bus Life",
+      "[Mono] Master Ceiling",
+      "[Mono] Transient Watch",
+      "[Mono] Unity Reference",
+      "[Dual Mono] Default",
+      "[Dual Mono] Soft Optical",
+      "[Dual Mono] Bus Life",
+      "[Dual Mono] Master Ceiling",
+      "[Dual Mono] Transient Watch",
+      "[Dual Mono] Unity Reference"
     ],
     "meters": [
       {
@@ -5817,24 +7110,24 @@
       "assets/ankh_bg.png"
     ],
     "presetDescriptions": {
-      "[Stereo] ESSENTIAL / Default": "ESSENTIAL / Default — Returns the dynamics stage to a neutral essential setting for level-matched setup. Stereo variant: keep the linked center intact and audition width in the full mix.",
-      "[Stereo] COLOR / Soft Optical": "COLOR / Soft Optical — Uses slower, softer compression behavior for optical color without a hard ceiling. Stereo variant: keep the linked center intact and audition width in the full mix.",
-      "[Stereo] BUS / Life Compress": "BUS / Life Compress — Glues a bus with the life/attack/release relationship kept musical. Stereo variant: keep the linked center intact and audition width in the full mix.",
-      "[Stereo] MASTER / Canon Ceiling": "MASTER / Canon Ceiling — Sets the master lane and ceiling behavior for a final-stage check, not a loudness contest. Stereo variant: keep the linked center intact and audition width in the full mix.",
-      "[Stereo] REPAIR / Transient Watch": "REPAIR / Transient Watch — Watches transient events and recovery so the source remains intact. Stereo variant: keep the linked center intact and audition width in the full mix.",
-      "[Stereo] UTILITY / Unity Reference": "UTILITY / Unity Reference — Provides a unity reference for checking the chain without a special effect. Stereo variant: keep the linked center intact and audition width in the full mix.",
-      "[Mono] ESSENTIAL / Default": "ESSENTIAL / Default — Returns the dynamics stage to a neutral essential setting for level-matched setup. Mono variant: collapse the field and use it as a center-focused insert.",
-      "[Mono] COLOR / Soft Optical": "COLOR / Soft Optical — Uses slower, softer compression behavior for optical color without a hard ceiling. Mono variant: collapse the field and use it as a center-focused insert.",
-      "[Mono] BUS / Life Compress": "BUS / Life Compress — Glues a bus with the life/attack/release relationship kept musical. Mono variant: collapse the field and use it as a center-focused insert.",
-      "[Mono] MASTER / Canon Ceiling": "MASTER / Canon Ceiling — Sets the master lane and ceiling behavior for a final-stage check, not a loudness contest. Mono variant: collapse the field and use it as a center-focused insert.",
-      "[Mono] REPAIR / Transient Watch": "REPAIR / Transient Watch — Watches transient events and recovery so the source remains intact. Mono variant: collapse the field and use it as a center-focused insert.",
-      "[Mono] UTILITY / Unity Reference": "UTILITY / Unity Reference — Provides a unity reference for checking the chain without a special effect. Mono variant: collapse the field and use it as a center-focused insert.",
-      "[Dual Mono] ESSENTIAL / Default": "ESSENTIAL / Default — Returns the dynamics stage to a neutral essential setting for level-matched setup. Dual-mono variant: preserve independent left/right decisions for asymmetric sources.",
-      "[Dual Mono] COLOR / Soft Optical": "COLOR / Soft Optical — Uses slower, softer compression behavior for optical color without a hard ceiling. Dual-mono variant: preserve independent left/right decisions for asymmetric sources.",
-      "[Dual Mono] BUS / Life Compress": "BUS / Life Compress — Glues a bus with the life/attack/release relationship kept musical. Dual-mono variant: preserve independent left/right decisions for asymmetric sources.",
-      "[Dual Mono] MASTER / Canon Ceiling": "MASTER / Canon Ceiling — Sets the master lane and ceiling behavior for a final-stage check, not a loudness contest. Dual-mono variant: preserve independent left/right decisions for asymmetric sources.",
-      "[Dual Mono] REPAIR / Transient Watch": "REPAIR / Transient Watch — Watches transient events and recovery so the source remains intact. Dual-mono variant: preserve independent left/right decisions for asymmetric sources.",
-      "[Dual Mono] UTILITY / Unity Reference": "UTILITY / Unity Reference — Provides a unity reference for checking the chain without a special effect. Dual-mono variant: preserve independent left/right decisions for asymmetric sources."
+      "[Stereo] Default": "ESSENTIAL / Default — Returns the dynamics stage to a neutral essential setting for level-matched setup.",
+      "[Stereo] Soft Optical": "COLOR / Soft Optical — Uses slower, softer compression behavior for optical color without a hard ceiling.",
+      "[Stereo] Bus Life": "BUS / Life Compress — Glues a bus with the life/attack/release relationship kept musical.",
+      "[Stereo] Master Ceiling": "MASTER / Canon Ceiling — Sets the master lane and ceiling behavior for a final-stage check, not a loudness contest.",
+      "[Stereo] Transient Watch": "REPAIR / Transient Watch — Watches transient events and recovery so the source remains intact.",
+      "[Stereo] Unity Reference": "UTILITY / Unity Reference — Provides a unity reference for checking the chain without a special effect.",
+      "[Mono] Default": "ESSENTIAL / Default — Returns the dynamics stage to a neutral essential setting for level-matched setup.",
+      "[Mono] Soft Optical": "COLOR / Soft Optical — Uses slower, softer compression behavior for optical color without a hard ceiling.",
+      "[Mono] Bus Life": "BUS / Life Compress — Glues a bus with the life/attack/release relationship kept musical.",
+      "[Mono] Master Ceiling": "MASTER / Canon Ceiling — Sets the master lane and ceiling behavior for a final-stage check, not a loudness contest.",
+      "[Mono] Transient Watch": "REPAIR / Transient Watch — Watches transient events and recovery so the source remains intact.",
+      "[Mono] Unity Reference": "UTILITY / Unity Reference — Provides a unity reference for checking the chain without a special effect.",
+      "[Dual Mono] Default": "ESSENTIAL / Default — Returns the dynamics stage to a neutral essential setting for level-matched setup.",
+      "[Dual Mono] Soft Optical": "COLOR / Soft Optical — Uses slower, softer compression behavior for optical color without a hard ceiling.",
+      "[Dual Mono] Bus Life": "BUS / Life Compress — Glues a bus with the life/attack/release relationship kept musical.",
+      "[Dual Mono] Master Ceiling": "MASTER / Canon Ceiling — Sets the master lane and ceiling behavior for a final-stage check, not a loudness contest.",
+      "[Dual Mono] Transient Watch": "REPAIR / Transient Watch — Watches transient events and recovery so the source remains intact.",
+      "[Dual Mono] Unity Reference": "UTILITY / Unity Reference — Provides a unity reference for checking the chain without a special effect."
     }
   },
   {
@@ -5905,21 +7198,21 @@
     ],
     "presets": [
       "SPHYNX CANON ALIGN [Stereo]",
-      "SPHYNX GENTLE CALIBRATE [Stereo]",
+      "GENTLE CALIBRATE [Stereo]",
       "SPHYNX TRANSLATION [Stereo]",
-      "SPHYNX DYNAMIC PRESERVE [Stereo]",
+      "DYNAMIC PRESERVE [Stereo]",
       "SPHYNX MASTER ANCHOR [Stereo]",
       "SPHYNX LEVEL MATCH [Stereo]",
       "SPHYNX CANON ALIGN [Mono]",
-      "SPHYNX GENTLE CALIBRATE [Mono]",
+      "GENTLE CALIBRATE [Mono]",
       "SPHYNX TRANSLATION [Mono]",
-      "SPHYNX DYNAMIC PRESERVE [Mono]",
+      "DYNAMIC PRESERVE [Mono]",
       "SPHYNX MASTER ANCHOR [Mono]",
       "SPHYNX LEVEL MATCH [Mono]",
       "SPHYNX CANON ALIGN [Dual Mono]",
-      "SPHYNX GENTLE CALIBRATE [Dual Mono]",
+      "GENTLE CALIBRATE [Dual Mono]",
       "SPHYNX TRANSLATION [Dual Mono]",
-      "SPHYNX DYNAMIC PRESERVE [Dual Mono]",
+      "DYNAMIC PRESERVE [Dual Mono]",
       "SPHYNX MASTER ANCHOR [Dual Mono]",
       "SPHYNX LEVEL MATCH [Dual Mono]"
     ],
@@ -5960,21 +7253,21 @@
     ],
     "presetDescriptions": {
       "SPHYNX CANON ALIGN [Stereo]": "SPHYNX CANON ALIGN — Returns the translation engine to the canonical alignment point. Stereo variant: keep the linked center intact and audition width in the full mix.",
-      "SPHYNX GENTLE CALIBRATE [Stereo]": "SPHYNX GENTLE CALIBRATE — Applies a light calibration pass that preserves normal dynamics. Stereo variant: keep the linked center intact and audition width in the full mix.",
+      "GENTLE CALIBRATE [Stereo]": "SPHYNX GENTLE CALIBRATE — Applies a light calibration pass that preserves normal dynamics.",
       "SPHYNX TRANSLATION [Stereo]": "SPHYNX TRANSLATION — Prioritizes cross-system translation and center stability over coloration. Stereo variant: keep the linked center intact and audition width in the full mix.",
-      "SPHYNX DYNAMIC PRESERVE [Stereo]": "SPHYNX DYNAMIC PRESERVE — Preserves movement while the target/normalize engine checks the field. Stereo variant: keep the linked center intact and audition width in the full mix.",
+      "DYNAMIC PRESERVE [Stereo]": "SPHYNX DYNAMIC PRESERVE — Preserves movement while the target/normalize engine checks the field.",
       "SPHYNX MASTER ANCHOR [Stereo]": "SPHYNX MASTER ANCHOR — Anchors a finished master to the selected target without substituting for a level match. Stereo variant: keep the linked center intact and audition width in the full mix.",
       "SPHYNX LEVEL MATCH [Stereo]": "SPHYNX LEVEL MATCH — Sets a fair level comparison so decisions are not driven by output gain. Stereo variant: keep the linked center intact and audition width in the full mix.",
       "SPHYNX CANON ALIGN [Mono]": "SPHYNX CANON ALIGN — Returns the translation engine to the canonical alignment point. Mono variant: collapse the field and use it as a center-focused insert.",
-      "SPHYNX GENTLE CALIBRATE [Mono]": "SPHYNX GENTLE CALIBRATE — Applies a light calibration pass that preserves normal dynamics. Mono variant: collapse the field and use it as a center-focused insert.",
+      "GENTLE CALIBRATE [Mono]": "SPHYNX GENTLE CALIBRATE — Applies a light calibration pass that preserves normal dynamics.",
       "SPHYNX TRANSLATION [Mono]": "SPHYNX TRANSLATION — Prioritizes cross-system translation and center stability over coloration. Mono variant: collapse the field and use it as a center-focused insert.",
-      "SPHYNX DYNAMIC PRESERVE [Mono]": "SPHYNX DYNAMIC PRESERVE — Preserves movement while the target/normalize engine checks the field. Mono variant: collapse the field and use it as a center-focused insert.",
+      "DYNAMIC PRESERVE [Mono]": "SPHYNX DYNAMIC PRESERVE — Preserves movement while the target/normalize engine checks the field.",
       "SPHYNX MASTER ANCHOR [Mono]": "SPHYNX MASTER ANCHOR — Anchors a finished master to the selected target without substituting for a level match. Mono variant: collapse the field and use it as a center-focused insert.",
       "SPHYNX LEVEL MATCH [Mono]": "SPHYNX LEVEL MATCH — Sets a fair level comparison so decisions are not driven by output gain. Mono variant: collapse the field and use it as a center-focused insert.",
       "SPHYNX CANON ALIGN [Dual Mono]": "SPHYNX CANON ALIGN — Returns the translation engine to the canonical alignment point. Dual-mono variant: preserve independent left/right decisions for asymmetric sources.",
-      "SPHYNX GENTLE CALIBRATE [Dual Mono]": "SPHYNX GENTLE CALIBRATE — Applies a light calibration pass that preserves normal dynamics. Dual-mono variant: preserve independent left/right decisions for asymmetric sources.",
+      "GENTLE CALIBRATE [Dual Mono]": "SPHYNX GENTLE CALIBRATE — Applies a light calibration pass that preserves normal dynamics.",
       "SPHYNX TRANSLATION [Dual Mono]": "SPHYNX TRANSLATION — Prioritizes cross-system translation and center stability over coloration. Dual-mono variant: preserve independent left/right decisions for asymmetric sources.",
-      "SPHYNX DYNAMIC PRESERVE [Dual Mono]": "SPHYNX DYNAMIC PRESERVE — Preserves movement while the target/normalize engine checks the field. Dual-mono variant: preserve independent left/right decisions for asymmetric sources.",
+      "DYNAMIC PRESERVE [Dual Mono]": "SPHYNX DYNAMIC PRESERVE — Preserves movement while the target/normalize engine checks the field.",
       "SPHYNX MASTER ANCHOR [Dual Mono]": "SPHYNX MASTER ANCHOR — Anchors a finished master to the selected target without substituting for a level match. Dual-mono variant: preserve independent left/right decisions for asymmetric sources.",
       "SPHYNX LEVEL MATCH [Dual Mono]": "SPHYNX LEVEL MATCH — Sets a fair level comparison so decisions are not driven by output gain. Dual-mono variant: preserve independent left/right decisions for asymmetric sources."
     }
@@ -5994,16 +7287,6 @@
     "placementNote": "mastering balance/justice stage with secondary observation/advisor dot",
     "description": "Mastering balance processor for foundation and air, bandwidth, truth, architecture, phase, stereo link, saturation mode, and output.",
     "parameters": [
-      {
-        "id": "channelmode",
-        "name": "Channel Mode",
-        "type": "Choice"
-      },
-      {
-        "id": "dualmonolink",
-        "name": "Dual Mono Link",
-        "type": "Choice"
-      },
       {
         "id": "FOUNDATION_BOOST",
         "name": "Foundation Boost",
@@ -6088,6 +7371,31 @@
         "id": "SATURATION",
         "name": "Saturation Tube Tape",
         "type": "Float"
+      },
+      {
+        "id": "channelmode",
+        "name": "Channel Mode",
+        "type": "Choice"
+      },
+      {
+        "id": "dualmonolink",
+        "name": "Dual Mono Link",
+        "type": "Choice"
+      },
+      {
+        "id": "METER_MODE",
+        "name": "Meter Mode",
+        "type": "Choice"
+      },
+      {
+        "id": "PHASE_MODE",
+        "name": "EQ Phase",
+        "type": "Choice"
+      },
+      {
+        "id": "LP_QUALITY",
+        "name": "Linear Phase Quality",
+        "type": "Choice"
       }
     ],
     "presets": [
@@ -6389,6 +7697,41 @@
     "description": "Mastering authority processor using silver air, gold drive, copper body, iron glue, nickel focus, platinum authority, and final output.",
     "parameters": [
       {
+        "id": "AG_AIR",
+        "name": "AG Air",
+        "type": "Float"
+      },
+      {
+        "id": "AU_DRIVE",
+        "name": "AU Drive",
+        "type": "Float"
+      },
+      {
+        "id": "CU_BODY",
+        "name": "CU Body",
+        "type": "Float"
+      },
+      {
+        "id": "FE_GLUE",
+        "name": "FE Glue",
+        "type": "Float"
+      },
+      {
+        "id": "NI_FOCUS",
+        "name": "NI Focus",
+        "type": "Float"
+      },
+      {
+        "id": "PT_AUTHORITY",
+        "name": "PT Authority",
+        "type": "Float"
+      },
+      {
+        "id": "OUTPUT",
+        "name": "Output",
+        "type": "Float"
+      },
+      {
         "id": "channelmode",
         "name": "Channel Mode",
         "type": "Choice"
@@ -6404,39 +7747,19 @@
         "type": "Bool"
       },
       {
-        "id": "AG_AIR",
-        "name": "AG Air",
-        "type": "Factory"
+        "id": "det_hp",
+        "name": "Detector High-Pass",
+        "type": "Float"
       },
       {
-        "id": "AU_DRIVE",
-        "name": "AU Drive",
-        "type": "Factory"
+        "id": "det_tilt",
+        "name": "Detector Tilt",
+        "type": "Float"
       },
       {
-        "id": "CU_BODY",
-        "name": "CU Body",
-        "type": "Factory"
-      },
-      {
-        "id": "FE_GLUE",
-        "name": "FE Glue",
-        "type": "Factory"
-      },
-      {
-        "id": "NI_FOCUS",
-        "name": "NI Focus",
-        "type": "Factory"
-      },
-      {
-        "id": "PT_AUTHORITY",
-        "name": "PT Authority",
-        "type": "Factory"
-      },
-      {
-        "id": "OUTPUT",
-        "name": "Output",
-        "type": "Factory"
+        "id": "det_listen",
+        "name": "Detector Listen",
+        "type": "Bool"
       }
     ],
     "presets": [
@@ -6604,6 +7927,21 @@
         "type": "Bool"
       },
       {
+        "id": "analog_meters",
+        "name": "Analog Meters",
+        "type": "Bool"
+      },
+      {
+        "id": "meter_post",
+        "name": "Meter Tap Post Master",
+        "type": "Bool"
+      },
+      {
+        "id": "meter_vu",
+        "name": "Analog Meter VU Mode",
+        "type": "Bool"
+      },
+      {
         "id": "channelmode",
         "name": "Channel Mode",
         "type": "Choice"
@@ -6615,18 +7953,18 @@
       }
     ],
     "presets": [
-      "SESHAT FULL OBSERVATION",
-      "SESHAT PEAK / TRUE PEAK",
-      "SESHAT TRANSIENT IMPACT",
+      "FULL OBSERVATION",
+      "PEAK / TRUE PEAK",
+      "TRANSIENT IMPACT",
       "SESHAT FIELD PRESSURE",
       "SESHAT MOMENTUM DRIFT",
       "SESHAT PHI ALIGNMENT",
       "SESHAT INTEGRITY GRID",
-      "SESHAT CROWN / MOONSHOT",
+      "CROWN / MOONSHOT",
       "SESHAT LUFS BODY",
       "SESHAT CORRELATION",
-      "SESHAT SOLFEGGIO ENERGY",
-      "SESHAT TRANSIENT HISTORY",
+      "SOLFEGGIO ENERGY",
+      "TRANSIENT HISTORY",
       "SESHAT SIDE PRESSURE",
       "SESHAT PRINT SCAN"
     ],
@@ -6745,18 +8083,18 @@
       "source/Seshat.png"
     ],
     "presetDescriptions": {
-      "SESHAT FULL OBSERVATION": "SESHAT FULL OBSERVATION — Opens the full observation surface for a complete measurement pass.",
-      "SESHAT PEAK / TRUE PEAK": "SESHAT PEAK / TRUE PEAK — Holds and reports true peaks so ceiling events can be located before changing the master.",
-      "SESHAT TRANSIENT IMPACT": "SESHAT TRANSIENT IMPACT — Records transient impact/history so short events are not mistaken for average loudness.",
+      "FULL OBSERVATION": "SESHAT FULL OBSERVATION — Opens the full observation surface for a complete measurement pass.",
+      "PEAK / TRUE PEAK": "SESHAT PEAK / TRUE PEAK — Holds and reports true peaks so ceiling events can be located before changing the master.",
+      "TRANSIENT IMPACT": "SESHAT TRANSIENT IMPACT — Records transient impact/history so short events are not mistaken for average loudness.",
       "SESHAT FIELD PRESSURE": "SESHAT FIELD PRESSURE — Observes pressure or LUFS body over time for a level/contour decision.",
       "SESHAT MOMENTUM DRIFT": "SESHAT MOMENTUM DRIFT — Tracks movement/drift across the passage so automation and dynamics can be judged in context.",
       "SESHAT PHI ALIGNMENT": "SESHAT PHI ALIGNMENT — Checks alignment, stereo integrity, or correlation before committing a balance move.",
       "SESHAT INTEGRITY GRID": "SESHAT INTEGRITY GRID — Checks alignment, stereo integrity, or correlation before committing a balance move.",
-      "SESHAT CROWN / MOONSHOT": "SESHAT CROWN / MOONSHOT — Observes the high/finished field and its ceiling behavior.",
+      "CROWN / MOONSHOT": "SESHAT CROWN / MOONSHOT — Observes the high/finished field and its ceiling behavior.",
       "SESHAT LUFS BODY": "SESHAT LUFS BODY — Observes pressure or LUFS body over time for a level/contour decision.",
       "SESHAT CORRELATION": "SESHAT CORRELATION — Checks alignment, stereo integrity, or correlation before committing a balance move.",
-      "SESHAT SOLFEGGIO ENERGY": "SESHAT SOLFEGGIO ENERGY — Shows the harmonic-energy observation lane; read it alongside actual host meters.",
-      "SESHAT TRANSIENT HISTORY": "SESHAT TRANSIENT HISTORY — Records transient impact/history so short events are not mistaken for average loudness.",
+      "SOLFEGGIO ENERGY": "SESHAT SOLFEGGIO ENERGY — Shows the harmonic-energy observation lane; read it alongside actual host meters.",
+      "TRANSIENT HISTORY": "SESHAT TRANSIENT HISTORY — Records transient impact/history so short events are not mistaken for average loudness.",
       "SESHAT SIDE PRESSURE": "SESHAT SIDE PRESSURE — Observes pressure or LUFS body over time for a level/contour decision.",
       "SESHAT PRINT SCAN": "SESHAT PRINT SCAN — Sets SESHAT’s observation hold and gain-match view for the named measurement question."
     }
