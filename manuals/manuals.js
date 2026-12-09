@@ -30,6 +30,7 @@ const sidechainIllustrations = {
 };
 
 const specialFlows = {
+  DIH_ROUTING_STUDIO: ["AUDIO IN", "PASS-THROUGH (UNCHANGED)", "AUDIO OUT", "TEN-MODULE ROUTING PLANNER (SEPARATE PAGE)", "YOUR SIDECHAIN MODULES"],
   DIH_DRUM_MORPHER: ["MIDI / PAD TRIGGER", "SAMPLE · HYBRID · SYNTH ENGINE", "PAD ENVELOPE & MORPH", "SEQUENCER / PERFORMANCE", "DIH FIELD & GOVERNOR", "STEREO OUTPUT"],
   WPR: ["USER MIC INPUT", "PROXIMITY / POLAR FIELD", "RIBBON ELEMENT", "MECHANICAL PRESSURE / EXCURSION", "TRANSFORMER / IRON CORE", "PROTECTED OUTPUT"],
   TEHUTI: ["MAIN INPUT", "SIDECHAIN DETECTOR", "3-BAND SPLITTER", "ENVELOPE FOLLOWERS", "GAIN REDUCTION", "FLOWER ENGINE", "MIX", "OUTPUT"],
@@ -37,6 +38,13 @@ const specialFlows = {
 };
 
 const specialWorkflows = {
+  DIH_ROUTING_STUDIO: [
+    "Open the workflow page (see the Documents chapter) in any browser, or insert DIH Routing Studio on any track in Logic Pro to see the same page in the plug-in window.",
+    "Pick the modules you plan to use from the ten: ANUBIS, TEHUTI, DrumKrushGlue, MARIANA, MONOLITH, Drum Morpher, SacredVerb, LookOut, SILVER and NTRPL.",
+    "Choose the routing mode: A for detector only, B for a conventional wet return, C for the alternate unity collector to a separate return.",
+    "Follow the numbered steps the page gives for that combination and build the sends and returns in your host.",
+    "The page is a guide. It does not change your session and it does not create routing for you.",
+  ],
   WPR: [
     "Begin with Gain Match on and set the host preamp so the mic has healthy headroom; WPR does not identify a mic by price or apply a hidden flat-response correction.",
     "Use Ribbon Damping to set recovery and Ribbon Excursion to set how strongly the element follows pressure movement; make small, level-matched changes.",
@@ -68,6 +76,11 @@ const specialWorkflows = {
 };
 
 const specialTroubleshooting = {
+  DIH_ROUTING_STUDIO: [
+    "No sound change after inserting it: that is expected. DIH Routing Studio passes audio through unchanged.",
+    "The page does not load inside the plug-in window: open the same page in a browser from the link in Documents.",
+    "Routing does not behave as described: check the mode (A, B or C) and the send position the page asks for, then check the host and bounce conditions it names.",
+  ],
   WPR: [
     "No audible change: confirm Ribbon Blend is above zero, then move Damping or Excursion in small steps while comparing at matched loudness.",
     "Plosive or burst feels uncontrolled: raise Ribbon Guard one step before reaching for Output or a static low-cut.",
@@ -196,7 +209,7 @@ function renderChapter() {
   if (activeChapter === "overview") {
     chapterContent.innerHTML = chapterFrame("01", "INTRODUCTION", `What ${name} does`, `
       <p>${escapeHtml(selected.description)}</p>
-      <figure class="plugin-hero"><img src="${visualPath(selected)}" alt="${name} plugin interface"><figcaption><strong>${name}</strong><span>${escapeHtml(familyLabel(selected.family))} · interface reference</span></figcaption></figure>
+      ${selected.demoUrl ? `<p><a class="primary" href="${selected.demoUrl}" target="_blank" rel="noopener"><strong>Open the routing workflow page ↗</strong></a></p>` : `<figure class="plugin-hero"><img src="${visualPath(selected)}" alt="${name} plugin interface"><figcaption><strong>${name}</strong><span>${escapeHtml(familyLabel(selected.family))} · interface reference</span></figcaption></figure>`}
       <div class="fact-grid">
         <div><span>Preferred placement</span><strong>${escapeHtml(selected.placement)}</strong></div>
         <div><span>Parameters</span><strong>${selected.parameters.length}</strong></div>
@@ -211,7 +224,7 @@ function renderChapter() {
     const illustration = sidechainIllustrations[selected.id] ? `<figure class="routing"><img src="${sidechainIllustrations[selected.id]}" alt="${name} sidechain routing diagram"><figcaption>Cyan marks the host detector/key path. It controls the target processor and is not mixed into the audible output.</figcaption></figure>` : "";
     chapterContent.innerHTML = chapterFrame("02", "SIGNAL FLOW", "From source to output", `<div class="flow">${flow.map((stage, index) => `<div><span>${String(index + 1).padStart(2, "0")}</span><strong>${escapeHtml(stage)}</strong></div>`).join("")}</div>${illustration}<p class="fineprint">${selected.sidechain ? "The external sidechain is a detector/control path and is not mixed into the audible output." : "The host provides the main program signal; internal stages remain bounded by the plugin’s protected output behavior."}</p>`);
   } else if (activeChapter === "controls") {
-    chapterContent.innerHTML = chapterFrame("03", "INTERFACE TOUR", "Every exposed control", `<figure class="reference-shot"><img src="${visualPath(selected)}" alt="${name} plugin interface"><figcaption>${name} · current visual reference</figcaption></figure>${altViewFigure(selected, name)}<div class="control-grid">${selected.parameters.map((parameter, index) => `<div class="control-card"><span>${String(index + 1).padStart(2, "0")}</span><div><h4>${escapeHtml(parameter.name)}</h4><code>${escapeHtml(parameter.id)}</code><p>${escapeHtml(controlGuidance(parameter))}</p></div><b>${escapeHtml(parameter.type)}</b></div>`).join("")}</div>`);
+    chapterContent.innerHTML = chapterFrame("03", "INTERFACE TOUR", "Every exposed control", `${selected.controlNote ? `<div class="canon-note"><p>${escapeHtml(selected.controlNote)}</p></div>` : `<figure class="reference-shot"><img src="${visualPath(selected)}" alt="${name} plugin interface"><figcaption>${name} · current visual reference</figcaption></figure>${altViewFigure(selected, name)}`}<div class="control-grid">${selected.parameters.map((parameter, index) => `<div class="control-card"><span>${String(index + 1).padStart(2, "0")}</span><div><h4>${escapeHtml(parameter.name)}</h4><code>${escapeHtml(parameter.id)}</code><p>${escapeHtml(controlGuidance(parameter))}</p></div><b>${escapeHtml(parameter.type)}</b></div>`).join("")}</div>`);
   } else if (activeChapter === "meters") {
     const body = selected.meters.length ? `<div class="meter-table">${selected.meters.map((meter) => `<div><strong>${escapeHtml(meter.display)}</strong><span>${escapeHtml(meter.measures)}</span><p>${escapeHtml(meter.reading)}</p></div>`).join("")}</div>` : `<div class="canon-note">No nonstandard reactive display requires a separate interpretation guide. Standard host and input/output meters retain their conventional meaning.</div>`;
     chapterContent.innerHTML = chapterFrame("04", "ANALYZER & METERING", "Read the interface correctly", `${body}<p class="fineprint">Meters observe; they do not improve audio by themselves. Bypass-match, check mono where relevant, and investigate sustained warnings before changing controls.</p>`);
@@ -224,7 +237,10 @@ function renderChapter() {
     chapterContent.innerHTML = chapterFrame("06", "PROFESSIONAL WORKFLOWS", "Put it to work", `<div class="workflow-list">${items.map((item, index) => `<div><span>${index + 1}</span><p>${escapeHtml(item)}</p></div>`).join("")}</div>`);
   } else if (activeChapter === "daw") {
     const daws = [["Logic Pro", "Insert Audio Units → DIHWorld Audio. Select the key source from the plug-in header Side Chain menu when required."], ["Pro Tools", "Insert using the supported host format, then assign the key input from the plug-in key menu."], ["Cubase", "Insert the VST3, activate Side-Chain, then add a send from the key track."], ["Studio One", "Insert the VST3 and choose the source from the Sidechain selector."], ["Ableton Live", "Insert the VST3, unfold routing, enable Sidechain, and choose the source."], ["Reaper", "Insert the VST3, route key audio to channels 3/4, and expose the auxiliary input pins."], ["FL Studio", "Load the VST3, assign a mixer sidechain route, and select the input in the wrapper Processing tab."]];
+    if (selected.demoUrl) { daws.length = 0; daws.push(["Logic Pro", "Insert DIH Routing Studio as an Audio Unit on any track (Mix → Search and Add Plug-in). The routing page opens in the plug-in window."], ["Any browser", "Open the workflow page directly. No plug-in is needed to read it."]); }
     chapterContent.innerHTML = chapterFrame("07", "DAW SETUP", "Routing in major hosts", `<div class="daw-grid">${daws.map(([daw, instruction]) => `<div><strong>${daw}</strong><p>${instruction}</p></div>`).join("")}</div>`);
+  } else if (activeChapter === "documents" && selected.demoUrl) {
+    chapterContent.innerHTML = chapterFrame("08", "WORKFLOW PAGE", `${name} workflow`, `<p>The workflow page is the only document for ${name}. It opens in any browser and works offline once loaded.</p><div class="document-cards"><a class="primary" href="${selected.demoUrl}" target="_blank" rel="noopener"><span>HTML · ROUTING WORKFLOW</span><strong>Ten-Module Routing Studio</strong><p>Pick modules, choose Mode A, B or C, and follow the routing steps.</p><b>Open workflow page in new tab ↗</b></a></div>`);
   } else if (activeChapter === "documents") {
     const label = escapeHtml(familyLabel(selected.family));
     chapterContent.innerHTML = chapterFrame("08", "FAMILY DOCUMENTS", `${name} downloads`, `<p>The customer manual is the primary companion for ${name}. The technical manual preserves advanced implementation and support detail.</p><div class="document-cards"><a class="primary" href="${manualPath(selected, "USER")}" target="_blank" rel="noopener"><span>PDF · CUSTOMER MANUAL</span><strong>${name} User Manual</strong><p>Use cases, controls, signal flow, presets, and practical operation.</p><b>Open user manual in new tab ↗</b></a><a href="${manualPath(selected, "TECHNICAL")}" target="_blank" rel="noopener"><span>PDF · ADVANCED / SUPPORT</span><strong>${name} Technical Manual</strong><p>Engineering-facing behavior, implementation notes, and deeper reference.</p><b>Open technical manual in new tab ↗</b></a></div><div class="related-docs"><a href="docs/templates/42_PLUGIN_PLACEMENT_SCHEMATIC.pdf" target="_blank" rel="noopener">PDF · 42-plugin placement schematic ↗</a><a href="docs/guides/PLUGIN_CATEGORY_CHEAT_SHEET.pdf" target="_blank" rel="noopener">PDF · Plugin category cheat sheet ↗</a><a href="docs/guides/BETTER_BUS_MAP.pdf" target="_blank" rel="noopener">PDF · Better Bus map ↗</a></div>`);
@@ -249,7 +265,7 @@ document.querySelector("#chapter-nav").addEventListener("click", (event) => {
 search.addEventListener("input", renderList);
 familyFilter.addEventListener("change", renderList);
 
-fetch("plugin-data.json?v=20261209-drummorpher")
+fetch("plugin-data.json?v=20261209-routing")
   .then((response) => {
     if (!response.ok) throw new Error(`HTTP ${response.status}`);
     return response.json();
