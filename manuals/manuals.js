@@ -269,9 +269,14 @@ document.querySelector("#chapter-nav").addEventListener("click", (event) => {
   document.querySelector(".chapter").scrollIntoView({ behavior: "smooth", block: "start" });
 });
 search.addEventListener("input", renderList);
-familyFilter.addEventListener("change", renderList);
+familyFilter.addEventListener("change", () => {
+  renderList();
+  // Bring the family's plugin list into view right under the Family menu.
+  document.querySelector(".catalog").scrollIntoView({ behavior: "smooth", block: "start" });
+  list.scrollTop = 0;
+});
 
-fetch("plugin-data.json?v=20261209-audit3")
+fetch("plugin-data.json?v=20261209-family")
   .then((response) => {
     if (!response.ok) throw new Error(`HTTP ${response.status}`);
     return response.json();
