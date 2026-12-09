@@ -12,7 +12,7 @@
     ],
     "placement": "Insert Safe",
     "placementNote": "Creative mic-color stage after a level-matched reference comparison; use only when deliberate harmonic character is wanted. Secondary silver mastering-support dot.",
-    "description": "M50-referenced input response followed by deliberate harmonic color for body, presence, soul, weight, and dimensional lift. GOLD is a creative color stage, not an automatic correction or neutral reference.",
+    "description": "M50-referenced input response followed by deliberate harmonic color. A creative color stage, not a neutral reference.",
     "parameters": [
       {
         "id": "channelmode",
@@ -101,7 +101,7 @@
     ],
     "placement": "Insert Safe",
     "placementNote": "Neutral reference stage: establish a level-matched baseline before deciding whether GOLD color is musically useful. Secondary silver mastering-support dot.",
-    "description": "M50-referenced neutral source voicing for truthful level and tone comparisons: air, articulation, transient precision, and spatial reveal. SILVER is a reference voicing, not an automatic correction or universal flat-response promise.",
+    "description": "M50-referenced neutral source voicing for truthful level and tone comparisons. A reference voicing, not an automatic correction.",
     "parameters": [
       {
         "id": "AG_TRUTH",
@@ -230,7 +230,7 @@
     ],
     "placement": "Insert Safe",
     "placementNote": "adaptive ribbon source shaping; use after level-matching the user mic",
-    "description": "Pressure-responsive Phi ribbon channel for any user microphone: a mechanical pressure/excursion stage responds to the incoming signal before the transformer/core model. Ribbon Damping, Ribbon Excursion, and Ribbon Guard shape recovery and transient protection without assuming a microphone price, brand, or hidden flat-response correction.",
+    "description": "Pressure-responsive Phi ribbon channel for any user microphone, with ribbon damping, excursion and guard controls.",
     "parameters": [
       {
         "id": "DRIVE",
@@ -748,7 +748,7 @@
     ],
     "placement": "Insert Safe",
     "placementNote": "vocal/mic array enhancement",
-    "description": "Three-voice vocal harmonizer with automatic pitch correction (Auto Tune: finds the key by itself, retunes a voice or an instrument to the nearest note), key, scale, chord, voice gain, pan, tuning reference and Phi field control. The left/right voices use the repaired high-quality overlap-add pitch path for clean stereo harmonies.",
+    "description": "Three-voice vocal harmonizer with key, scale and chord control and automatic pitch correction (Auto Tune).",
     "parameters": [
       {
         "id": "L_GAIN",
@@ -1175,7 +1175,7 @@
     ],
     "placement": "Insert Safe",
     "placementNote": "guard/dynamics",
-    "description": "Dynamics gate and guard with threshold, ratio, attack, hold, release, range, a named stereo host Sidechain bus, independent Sidechain Key and Sidechain Duck operation, protected I/O, and parallel mix.",
+    "description": "Dynamics gate and guard with a named stereo host Sidechain bus, protected I/O and parallel mix.",
     "parameters": [
       {
         "id": "input",
@@ -1640,7 +1640,7 @@
     ],
     "placement": "Insert Safe",
     "placementNote": "pressure-activated dynamics, aggressive drive, density, and controlled output; secondary silver mastering-support dot",
-    "description": "Pressure-activated dynamics processor with intentional aggressive Drive excitation, pressure-dependent density, controlled Maximize gain, and ceiling containment. DEBO Output controls delivery after the drive/pressure stage, so deliberate distortion can remain while output is reduced. In the DEBO -> DEPTH_BOOST_PRO hybrid, DEBO creates and controls character first; Depth Boost Pro then places it through DIH Field State and can apply optional post-field Spatial Gain reduction.",
+    "description": "Pressure-activated dynamics processor with aggressive Drive excitation, Maximize gain and ceiling containment.",
     "parameters": [
       {
         "id": "INPUT",
@@ -1942,7 +1942,7 @@
     ],
     "placement": "Insert Safe",
     "placementNote": "dual-envelope transient/sustain shaper; Attack/Sustain directly move transient and sustain gain up to +/-18dB; Eye of Heru advisory guidance is secondary, not the primary function; cyan primary dot with green observation and silver mastering-support dots",
-    "description": "Dual-envelope transient/sustain shaper. Attack and Sustain directly move the level of the transient and sustain portions of the signal, up to +/-18 dB each, ahead of the DIH tone-color stage. Its Eye of Heru state also gives live advisory guidance on transient/sustain balance while it shapes.",
+    "description": "Dual-envelope transient/sustain shaper with Attack and Sustain controls and live Eye of Heru guidance.",
     "parameters": [
       {
         "id": "power",
@@ -2058,7 +2058,7 @@
     ],
     "placement": "Low End Source",
     "placementNote": "low-end/sub field",
-    "description": "Sub and foundation processor with depth, sub pressure, kick definition, target mode, and parallel mix. A named optional Sidechain drives kick-aware reduction only when Sidechain Key is enabled, leaving the audible main path neutral otherwise.",
+    "description": "Sub and foundation processor with depth, sub pressure, kick definition and parallel mix.",
     "parameters": [
       {
         "id": "power",
@@ -2186,7 +2186,7 @@
     ],
     "placement": "Low End Source",
     "placementNote": "low-end mass",
-    "description": "Low-end impact and body shaper with excavation, weight, resonance, reverse motion, drive, and balance. A named optional Sidechain supports kick-controlled Stone Duck and remains inactive until Sidechain Key is enabled.",
+    "description": "Low-end impact and body shaper with excavation, weight, resonance and reverse motion.",
     "parameters": [
       {
         "id": "input",
@@ -2401,7 +2401,7 @@
     ],
     "placement": "Low End Source",
     "placementNote": "multifaceted DIH Field State bass processor; post-field Spatial Gain (0 dB to -12 dB); blue secondary dot",
-    "description": "Multifaceted DIH Field State bass processor built on delay-based mid/side field placement. Spatial Depth drives field width, focus, convergence, energy, and mix while preserving a mono-safe route for mono input. DEPTH_BOOST_PRO provides low-end placement, delayed field depth, controlled width, Input Trim, Gain Match, and post-field Spatial Gain. In the DEBO -> DEPTH_BOOST_PRO hybrid: drive DEBO for character, use DEBO Output for controlled delivery, then use Spatial Gain only to fairly level the chosen field.",
+    "description": "DIH Field State bass processor with delay-based mid/side field placement for low-end depth and width.",
     "parameters": [
       {
         "id": "input",
@@ -2555,7 +2555,7 @@
     ],
     "placement": "Insert Safe",
     "placementNote": "source-preserving harmonic rewrite and melodic interpolation; Signature Series is a collection tag, not mastering placement",
-    "description": "Harmonic rewrite engine for rewrite map, novelty, interval motion, contour, shape, space, and originality guard. A named optional Sidechain supports keyed Rewrite Duck and remains inactive until Sidechain Key is enabled.",
+    "description": "Harmonic rewrite engine with rewrite map, novelty, interval motion and an originality guard.",
     "parameters": [
       {
         "id": "power",
@@ -2766,8 +2766,394 @@
     ],
     "placement": "Creative Transform",
     "placementNote": "instrument/plugin generator",
-    "description": "Sixteen-pad DIH drum sampler and host-timeline sequencer with 105 factory programs, sample loading, pad shaping, note repeat and live sidechain/MPC morph. The full description is in the user manual.",
-    "parameters": [],
+    "description": "Sixteen-pad DIH drum sampler and host-timeline sequencer with 105 factory programs.",
+    "parameters": [
+      {
+        "id": "pad_03_auto_pan_depth",
+        "name": "Pad 03 Auto-Pan Depth",
+        "type": "Float"
+      },
+      {
+        "id": "swing",
+        "name": "Swing",
+        "type": "Float"
+      },
+      {
+        "id": "pad_07_auto_pan_rate",
+        "name": "Pad 07 Auto-Pan Rate",
+        "type": "Float"
+      },
+      {
+        "id": "governor",
+        "name": "Governor",
+        "type": "Float"
+      },
+      {
+        "id": "pad_14_auto_pan_depth",
+        "name": "Pad 14 Auto-Pan Depth",
+        "type": "Float"
+      },
+      {
+        "id": "morph_wave_return",
+        "name": "Morph Wave Return",
+        "type": "Float"
+      },
+      {
+        "id": "pad_12_auto_pan_rate",
+        "name": "Pad 12 Auto-Pan Rate",
+        "type": "Float"
+      },
+      {
+        "id": "pad_01_auto_pan_rate",
+        "name": "Pad 01 Auto-Pan Rate",
+        "type": "Float"
+      },
+      {
+        "id": "pad_10_morph",
+        "name": "Pad 10 Morph",
+        "type": "Float"
+      },
+      {
+        "id": "pad_04_auto_pan_depth",
+        "name": "Pad 04 Auto-Pan Depth",
+        "type": "Float"
+      },
+      {
+        "id": "pad_11_morph",
+        "name": "Pad 11 Morph",
+        "type": "Float"
+      },
+      {
+        "id": "pad_12_morph",
+        "name": "Pad 12 Morph",
+        "type": "Float"
+      },
+      {
+        "id": "pad_13_morph",
+        "name": "Pad 13 Morph",
+        "type": "Float"
+      },
+      {
+        "id": "pad_06_auto_pan_rate",
+        "name": "Pad 06 Auto-Pan Rate",
+        "type": "Float"
+      },
+      {
+        "id": "pad_14_morph",
+        "name": "Pad 14 Morph",
+        "type": "Float"
+      },
+      {
+        "id": "pad_15_morph",
+        "name": "Pad 15 Morph",
+        "type": "Float"
+      },
+      {
+        "id": "pad_15_auto_pan_depth",
+        "name": "Pad 15 Auto-Pan Depth",
+        "type": "Float"
+      },
+      {
+        "id": "pad_16_morph",
+        "name": "Pad 16 Morph",
+        "type": "Float"
+      },
+      {
+        "id": "ceiling",
+        "name": "Ceiling",
+        "type": "Float"
+      },
+      {
+        "id": "note_repeat_rate",
+        "name": "Note Repeat Rate",
+        "type": "Float"
+      },
+      {
+        "id": "pad_01_pan",
+        "name": "Pad 01 Pan",
+        "type": "Float"
+      },
+      {
+        "id": "pad_02_pan",
+        "name": "Pad 02 Pan",
+        "type": "Float"
+      },
+      {
+        "id": "pad_03_pan",
+        "name": "Pad 03 Pan",
+        "type": "Float"
+      },
+      {
+        "id": "pad_04_pan",
+        "name": "Pad 04 Pan",
+        "type": "Float"
+      },
+      {
+        "id": "pad_05_pan",
+        "name": "Pad 05 Pan",
+        "type": "Float"
+      },
+      {
+        "id": "pad_06_pan",
+        "name": "Pad 06 Pan",
+        "type": "Float"
+      },
+      {
+        "id": "pad_07_pan",
+        "name": "Pad 07 Pan",
+        "type": "Float"
+      },
+      {
+        "id": "pad_08_pan",
+        "name": "Pad 08 Pan",
+        "type": "Float"
+      },
+      {
+        "id": "pad_09_pan",
+        "name": "Pad 09 Pan",
+        "type": "Float"
+      },
+      {
+        "id": "pad_10_pan",
+        "name": "Pad 10 Pan",
+        "type": "Float"
+      },
+      {
+        "id": "pad_11_pan",
+        "name": "Pad 11 Pan",
+        "type": "Float"
+      },
+      {
+        "id": "pad_12_pan",
+        "name": "Pad 12 Pan",
+        "type": "Float"
+      },
+      {
+        "id": "pad_13_pan",
+        "name": "Pad 13 Pan",
+        "type": "Float"
+      },
+      {
+        "id": "pad_14_pan",
+        "name": "Pad 14 Pan",
+        "type": "Float"
+      },
+      {
+        "id": "pad_15_pan",
+        "name": "Pad 15 Pan",
+        "type": "Float"
+      },
+      {
+        "id": "pad_16_pan",
+        "name": "Pad 16 Pan",
+        "type": "Float"
+      },
+      {
+        "id": "pad_11_auto_pan_rate",
+        "name": "Pad 11 Auto-Pan Rate",
+        "type": "Float"
+      },
+      {
+        "id": "pad_05_auto_pan_depth",
+        "name": "Pad 05 Auto-Pan Depth",
+        "type": "Float"
+      },
+      {
+        "id": "vintage_era",
+        "name": "Vintage Era",
+        "type": "Float"
+      },
+      {
+        "id": "global_pan_depth",
+        "name": "Global Pan Depth",
+        "type": "Float"
+      },
+      {
+        "id": "pad_16_auto_pan_rate",
+        "name": "Pad 16 Auto-Pan Rate",
+        "type": "Float"
+      },
+      {
+        "id": "pad_16_auto_pan_depth",
+        "name": "Pad 16 Auto-Pan Depth",
+        "type": "Float"
+      },
+      {
+        "id": "pad_05_auto_pan_rate",
+        "name": "Pad 05 Auto-Pan Rate",
+        "type": "Float"
+      },
+      {
+        "id": "pad_10_auto_pan_depth",
+        "name": "Pad 10 Auto-Pan Depth",
+        "type": "Float"
+      },
+      {
+        "id": "master",
+        "name": "Master",
+        "type": "Float"
+      },
+      {
+        "id": "pad_06_auto_pan_depth",
+        "name": "Pad 06 Auto-Pan Depth",
+        "type": "Float"
+      },
+      {
+        "id": "pad_10_auto_pan_rate",
+        "name": "Pad 10 Auto-Pan Rate",
+        "type": "Float"
+      },
+      {
+        "id": "pad_15_auto_pan_rate",
+        "name": "Pad 15 Auto-Pan Rate",
+        "type": "Float"
+      },
+      {
+        "id": "global_morph",
+        "name": "Global Morph",
+        "type": "Float"
+      },
+      {
+        "id": "pad_04_auto_pan_rate",
+        "name": "Pad 04 Auto-Pan Rate",
+        "type": "Float"
+      },
+      {
+        "id": "pad_11_auto_pan_depth",
+        "name": "Pad 11 Auto-Pan Depth",
+        "type": "Float"
+      },
+      {
+        "id": "pad_07_auto_pan_depth",
+        "name": "Pad 07 Auto-Pan Depth",
+        "type": "Float"
+      },
+      {
+        "id": "pad_09_auto_pan_rate",
+        "name": "Pad 09 Auto-Pan Rate",
+        "type": "Float"
+      },
+      {
+        "id": "morph_wave_shape",
+        "name": "Morph Wave Shape",
+        "type": "Float"
+      },
+      {
+        "id": "morph_wave_speed",
+        "name": "Morph Wave Speed",
+        "type": "Float"
+      },
+      {
+        "id": "pad_01_auto_pan_depth",
+        "name": "Pad 01 Auto-Pan Depth",
+        "type": "Float"
+      },
+      {
+        "id": "repeat_latch",
+        "name": "Repeat Latch",
+        "type": "Bool"
+      },
+      {
+        "id": "pad_14_auto_pan_rate",
+        "name": "Pad 14 Auto-Pan Rate",
+        "type": "Float"
+      },
+      {
+        "id": "pad_01_morph",
+        "name": "Pad 01 Morph",
+        "type": "Float"
+      },
+      {
+        "id": "pad_12_auto_pan_depth",
+        "name": "Pad 12 Auto-Pan Depth",
+        "type": "Float"
+      },
+      {
+        "id": "pad_02_morph",
+        "name": "Pad 02 Morph",
+        "type": "Float"
+      },
+      {
+        "id": "pad_03_auto_pan_rate",
+        "name": "Pad 03 Auto-Pan Rate",
+        "type": "Float"
+      },
+      {
+        "id": "pad_03_morph",
+        "name": "Pad 03 Morph",
+        "type": "Float"
+      },
+      {
+        "id": "pad_04_morph",
+        "name": "Pad 04 Morph",
+        "type": "Float"
+      },
+      {
+        "id": "pad_08_auto_pan_depth",
+        "name": "Pad 08 Auto-Pan Depth",
+        "type": "Float"
+      },
+      {
+        "id": "pad_05_morph",
+        "name": "Pad 05 Morph",
+        "type": "Float"
+      },
+      {
+        "id": "pad_06_morph",
+        "name": "Pad 06 Morph",
+        "type": "Float"
+      },
+      {
+        "id": "pad_08_auto_pan_rate",
+        "name": "Pad 08 Auto-Pan Rate",
+        "type": "Float"
+      },
+      {
+        "id": "pad_07_morph",
+        "name": "Pad 07 Morph",
+        "type": "Float"
+      },
+      {
+        "id": "pad_08_morph",
+        "name": "Pad 08 Morph",
+        "type": "Float"
+      },
+      {
+        "id": "pad_02_auto_pan_depth",
+        "name": "Pad 02 Auto-Pan Depth",
+        "type": "Float"
+      },
+      {
+        "id": "pad_09_morph",
+        "name": "Pad 09 Morph",
+        "type": "Float"
+      },
+      {
+        "id": "pad_13_auto_pan_depth",
+        "name": "Pad 13 Auto-Pan Depth",
+        "type": "Float"
+      },
+      {
+        "id": "pad_13_auto_pan_rate",
+        "name": "Pad 13 Auto-Pan Rate",
+        "type": "Float"
+      },
+      {
+        "id": "global_pan_rate",
+        "name": "Global Pan Rate",
+        "type": "Float"
+      },
+      {
+        "id": "pad_09_auto_pan_depth",
+        "name": "Pad 09 Auto-Pan Depth",
+        "type": "Float"
+      },
+      {
+        "id": "pad_02_auto_pan_rate",
+        "name": "Pad 02 Auto-Pan Rate",
+        "type": "Float"
+      }
+    ],
     "presets": [
       "MODERN 808 [Stereo]",
       "ATL TRAP 2K26 [Stereo]",
@@ -3559,7 +3945,7 @@
     ],
     "placement": "Bus Preferred",
     "placementNote": "drum-family percussion adhesive; use on drum bus or parallel drum-impact return; secondary dynamics guard/cyan dot",
-    "description": "Bus-preferred drum cohesion stage for binding hits into one controlled impact field, with secondary dynamics-guard/cyan-dot behavior. A named optional Sidechain enables keyed pocket ducking and remains inactive until Sidechain Key is enabled.",
+    "description": "Bus-preferred drum cohesion stage that binds hits into one controlled impact field.",
     "parameters": [
       {
         "id": "power",
@@ -3686,7 +4072,7 @@
     ],
     "placement": "Insert Safe",
     "placementNote": "amp/color source tone",
-    "description": "Body and color processor built around color, body, petal dispersion, air, protected I/O, and channel-mode support. Body and Flower make the colour; Air adds a two-tap stereo comb shimmer to the top band.",
+    "description": "Body and color processor with color, body, petal dispersion and air controls.",
     "parameters": [
       {
         "id": "INPUT",
@@ -3864,7 +4250,7 @@
     ],
     "placement": "Insert Safe",
     "placementNote": "tape/source color; default mix canon 1/Phi; secondary silver mastering-support dot",
-    "description": "Sacred tape machine with selectable machine, Phi formula, tape type (Gold Alloy, Ferric Oxide, Metal Alloy), speed, drive, bias, wow, flutter, head bump, HF rolloff, and parallel mix.",
+    "description": "Sacred tape machine with selectable machine, Phi formula, tape type, speed, drive and parallel mix.",
     "parameters": [
       {
         "id": "power",
@@ -5454,7 +5840,7 @@
     ],
     "placement": "Bus Preferred",
     "placementNote": "reverb and spatial aux",
-    "description": "Sacred spatial reverb with pre-delay, chamber size, damping, rate, depth, Neter blend, resonance, protected presets, and an optional external key that ducks only the reverb and Solfeggio wet layer while preserving the dry path.",
+    "description": "Sacred spatial reverb with pre-delay, chamber size, damping, Neter blend and an optional external key.",
     "parameters": [
       {
         "id": "PRE_DELAY",
@@ -6621,7 +7007,7 @@
     ],
     "placement": "Insert Safe",
     "placementNote": "harmonics/pitch",
-    "description": "Harmonic motion processor using low, mid, and high ducking with depth, speed, mix, and Flower of Life mode. A named optional Sidechain provides external spectral-key detection; without a routed key, detection follows the main input.",
+    "description": "Harmonic motion processor with low, mid and high ducking, depth, speed and mix.",
     "parameters": [
       {
         "id": "power",
@@ -6801,7 +7187,7 @@
     ],
     "placement": "Insert Safe",
     "placementNote": "instrument/harmonic utility",
-    "description": "DIHWorld instrument and synth with ten factory presets: a wavetable core voice with unison, filter, amp and filter envelopes, two LFOs, chorus, delay, glide, sustain and master control.",
+    "description": "DIHWorld instrument and synth with ten factory presets, a wavetable core voice, filter, envelopes, LFOs, chorus and delay.",
     "parameters": [
       {
         "id": "PTAH",
@@ -8758,7 +9144,7 @@
     ],
     "placement": "Observation",
     "placementNote": "observation-first advisor/meter; translates phi score into guidance without altering audio",
-    "description": "Final observation and analysis lane with restored spacious panel layout and optional peak hold; Full Observation shows the complete meter set, while each named preset shows only the meter or panel relevant to that view. It is not a tone-shaping processor.",
+    "description": "Final observation and analysis lane; it is not a tone-shaping processor.",
     "parameters": [
       {
         "id": "hold_peaks",
@@ -8954,7 +9340,7 @@
     ],
     "placement": "Free reference",
     "placementNote": "planning companion, audio passes through unchanged",
-    "description": "DIH Routing Studio is the free routing reference for the DIH sidechain-routing system. It is offered with the 42 and is not one of the 42. Audio passes through it unchanged: it has no controls on the audio path, no latency and no tail. Its window is the Ten-Module Routing Studio page, which walks through how ANUBIS, TEHUTI, DrumKrushGlue, MARIANA, MONOLITH, Drum Morpher, SacredVerb, LookOut, SILVER and NTRPL are wired together, with Mode A (detector only), Mode B (conventional wet return) and Mode C (alternate unity collector to a separate return). The same page is open to everyone, in any browser, with no plug-in installed. It is a guide: it does not control the host, and it does not create routing for you.",
+    "description": "The free routing reference for the DIH sidechain-routing system. It is offered with the 42 and is not one of the 42. Audio passes through it unchanged.",
     "parameters": [],
     "presets": [
       "Default"

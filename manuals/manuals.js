@@ -194,6 +194,11 @@ function renderManual() {
   document.querySelector("#plugin-family").textContent = familyLabel(selected.family);
   document.querySelector("#plugin-name").textContent = selected.name;
   document.querySelector("#plugin-description").textContent = selected.description;
+  document.querySelector("#plugin-more")?.remove();
+  document.querySelector("#plugin-description").insertAdjacentHTML("afterend",
+    selected.demoUrl
+      ? `<p id="plugin-more"><a href="${selected.demoUrl}" target="_blank" rel="noopener">Open the routing workflow page ↗</a></p>`
+      : `<p id="plugin-more">Full description in the <a href="${manualPath(selected, "USER")}" target="_blank" rel="noopener">user manual ↗</a></p>`);
   document.querySelector("#plugin-badges").innerHTML = [`v${selected.version}`, ...selected.formats, selected.placement]
     .map((badge) => `<span>${escapeHtml(badge)}</span>`).join("");
   document.querySelector("#chapter-nav").innerHTML = chapters.map(([id, label]) =>
@@ -266,7 +271,7 @@ document.querySelector("#chapter-nav").addEventListener("click", (event) => {
 search.addEventListener("input", renderList);
 familyFilter.addEventListener("change", renderList);
 
-fetch("plugin-data.json?v=20261209-v200")
+fetch("plugin-data.json?v=20261209-brief")
   .then((response) => {
     if (!response.ok) throw new Error(`HTTP ${response.status}`);
     return response.json();
