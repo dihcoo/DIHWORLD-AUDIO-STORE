@@ -276,7 +276,7 @@ familyFilter.addEventListener("change", () => {
   list.scrollTop = 0;
 });
 
-fetch("plugin-data.json?v=20261209-family")
+fetch("plugin-data.json?v=20261209-qmark")
   .then((response) => {
     if (!response.ok) throw new Error(`HTTP ${response.status}`);
     return response.json();
@@ -290,6 +290,13 @@ fetch("plugin-data.json?v=20261209-family")
     const requested = params.get("plugin");
     const requestedChapter = params.get("chapter");
     setPlugin(requested || "DEPTH_IMPACT_HYBRID_X", false);
+    // Arriving from a plug-in's "?" button: open the library at that plug-in (highlighted in the left list, its manual on the right).
+    if (requested) {
+      const toLibrary = () => document.querySelector("#manual-library")?.scrollIntoView({ block: "start" });
+      toLibrary();
+      window.addEventListener("load", toLibrary, { once: true });
+      setTimeout(toLibrary, 600);
+    }
     // The "?" button inside each plugin's editor opens this page for that plug-in:
     // the full detailed manual (overview, signal flow, controls, meters, presets,
     // workflows, DAW setup, documents, troubleshooting). It lands on the overview;
