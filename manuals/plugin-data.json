@@ -748,7 +748,7 @@
     ],
     "placement": "Insert Safe",
     "placementNote": "vocal/mic array enhancement",
-    "description": "Three-voice vocal harmonizer with key, scale, chord, pitch correction, voice gain, pan, fine tune, and Phi field control. The current left/right voices use the repaired high-quality overlap-add pitch path for clean stereo harmonies.",
+    "description": "Three-voice vocal harmonizer with automatic pitch correction (Auto Tune: finds the key by itself, retunes a voice or an instrument to the nearest note), key, scale, chord, voice gain, pan, tuning reference and Phi field control. The left/right voices use the repaired high-quality overlap-add pitch path for clean stereo harmonies.",
     "parameters": [
       {
         "id": "L_GAIN",
@@ -842,17 +842,17 @@
       },
       {
         "id": "PITCH_CORRECT",
-        "name": "Pre Tune Field",
+        "name": "Auto Tune",
         "type": "Bool"
       },
       {
         "id": "PC_AMOUNT",
-        "name": "Pre Tune Amount",
+        "name": "Tune Amount",
         "type": "Float"
       },
       {
         "id": "FINE_TUNE",
-        "name": "Field Tune Cents",
+        "name": "Tuning Reference Cents",
         "type": "Float"
       },
       {
@@ -868,6 +868,16 @@
       {
         "id": "GAINMATCH",
         "name": "Gain Match",
+        "type": "Bool"
+      },
+      {
+        "id": "AT_SPEED",
+        "name": "Tune Smoothing",
+        "type": "Float"
+      },
+      {
+        "id": "AT_KEY",
+        "name": "Auto Key",
         "type": "Bool"
       }
     ],
