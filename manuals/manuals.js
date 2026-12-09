@@ -167,7 +167,8 @@ function filteredPlugins() {
 
 function renderList() {
   const filtered = filteredPlugins();
-  resultCount.textContent = `${filtered.length} of ${plugins.length} plugins`;
+  const core = (list) => list.filter((plugin) => !plugin.freeReference).length;
+  resultCount.textContent = `${core(filtered)} of ${core(plugins)} plugins` + (filtered.some((plugin) => plugin.freeReference) ? " · plus the free routing reference" : "");
   list.innerHTML = filtered.length ? filtered.map((plugin) => {
     const canonicalIndex = plugins.findIndex((item) => item.id === plugin.id) + 1;
     return `<button class="plugin${selected?.id === plugin.id ? " active" : ""}" data-plugin="${escapeHtml(plugin.id)}">
@@ -265,7 +266,7 @@ document.querySelector("#chapter-nav").addEventListener("click", (event) => {
 search.addEventListener("input", renderList);
 familyFilter.addEventListener("change", renderList);
 
-fetch("plugin-data.json?v=20261209-dmprograms")
+fetch("plugin-data.json?v=20261209-freeref")
   .then((response) => {
     if (!response.ok) throw new Error(`HTTP ${response.status}`);
     return response.json();

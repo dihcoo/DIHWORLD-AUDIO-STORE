@@ -8952,9 +8952,9 @@
       "AU",
       "VST3"
     ],
-    "placement": "Any track",
+    "placement": "Free reference",
     "placementNote": "planning companion, audio passes through unchanged",
-    "description": "DIH Routing Studio is the planning companion for the DIH sidechain-routing system. Audio passes through it unchanged: it has no controls on the audio path, no latency and no tail. Its window is the Ten-Module Routing Studio page, which walks through how ANUBIS, TEHUTI, DrumKrushGlue, MARIANA, MONOLITH, Drum Morpher, SacredVerb, LookOut, SILVER and NTRPL are wired together, with Mode A (detector only), Mode B (conventional wet return) and Mode C (alternate unity collector to a separate return). The same page is open to everyone, in any browser, with no plug-in installed. It is a guide: it does not control the host, and it does not create routing for you.",
+    "description": "DIH Routing Studio is the free routing reference for the DIH sidechain-routing system. It is offered with the 42 and is not one of the 42. Audio passes through it unchanged: it has no controls on the audio path, no latency and no tail. Its window is the Ten-Module Routing Studio page, which walks through how ANUBIS, TEHUTI, DrumKrushGlue, MARIANA, MONOLITH, Drum Morpher, SacredVerb, LookOut, SILVER and NTRPL are wired together, with Mode A (detector only), Mode B (conventional wet return) and Mode C (alternate unity collector to a separate return). The same page is open to everyone, in any browser, with no plug-in installed. It is a guide: it does not control the host, and it does not create routing for you.",
     "parameters": [],
     "presets": [
       "Default"
@@ -8970,6 +8970,7 @@
     },
     "demoUrl": "routing-studio/index.html",
     "noVisual": true,
-    "controlNote": "DIH Routing Studio has no controls on the audio path. Open the workflow page to plan routing: choose the modules you use, choose Mode A, B or C, and follow the numbered steps in your host."
+    "controlNote": "DIH Routing Studio has no controls on the audio path. Open the workflow page to plan routing: choose the modules you use, choose Mode A, B or C, and follow the numbered steps in your host.",
+    "freeReference": true
   }
 ]
