@@ -193,7 +193,7 @@
     "channelMode": true,
     "dualMono": true,
     "gainMatch": true,
-    "sidechain": false,
+    "sidechain": true,
     "imageRefs": [
       "assets/silver_bg.png"
     ],
@@ -2030,7 +2030,7 @@
     "channelMode": false,
     "dualMono": false,
     "gainMatch": true,
-    "sidechain": false,
+    "sidechain": true,
     "imageRefs": [
       "assets/lookout_sentinel_bg.png"
     ],
@@ -7100,38 +7100,19 @@
     "meters": [
       {
         "display": "INPUT",
-        "measures": "Main-program peak activity",
-        "reading": "Shows the signal being ducked."
+        "measures": "Main-program peak activity"
       },
       {
         "display": "SIDECHAIN SEND",
-        "measures": "External sidechain envelope",
-        "reading": "Confirms that the host sidechain is present."
+        "measures": "External sidechain envelope"
       },
       {
-        "display": "LOW GR",
-        "measures": "Reduction below 162 Hz",
-        "reading": "Shows low-band ducking driven by the sidechain."
+        "display": "LOW / MID / HIGH readouts",
+        "measures": "Current cut in dB in each band (low below 162 Hz, mid 162 Hz to 1.62 kHz, high above 1.62 kHz)"
       },
       {
-        "display": "MID GR",
-        "measures": "Reduction from 162 Hz to 1.62 kHz",
-        "reading": "Shows mid-band ducking driven by the sidechain."
-      },
-      {
-        "display": "HIGH GR",
-        "measures": "Reduction above 1.62 kHz",
-        "reading": "Shows high-band ducking driven by the sidechain."
-      },
-      {
-        "display": "Duck curves",
-        "measures": "Expected reduction versus sidechain energy",
-        "reading": "The live dot shows the current operating point."
-      },
-      {
-        "display": "History",
-        "measures": "Recent sidechain and reduction motion",
-        "reading": "Use to judge pumping and release behavior."
+        "display": "LIVE CUT / POTENTIAL CUT",
+        "measures": "Cut being applied now, and the cut available at full sidechain energy"
       }
     ],
     "channelMode": true,
@@ -8120,24 +8101,12 @@
     ],
     "meters": [
       {
-        "display": "RMS WIDTH",
-        "measures": "Input RMS feeding the width field",
-        "reading": "Shows source energy available for widening."
-      },
-      {
-        "display": "PRISM WIDTH",
-        "measures": "Measured side-field width",
-        "reading": "Higher values indicate a broader stereo prism."
-      },
-      {
-        "display": "OUTPUT FIELD",
-        "measures": "Post-process RMS energy",
-        "reading": "Use with RMS WIDTH for level context."
+        "display": "CLIP DRIVE",
+        "measures": "Percentage readout of how hard the output stage is being driven"
       },
       {
         "display": "Prism visualizer",
-        "measures": "Width, motion, focus, and output state",
-        "reading": "The polygon is a spatial-state map, not a loudness target."
+        "measures": "Width, motion and focus state drawn as a prism"
       }
     ],
     "channelMode": true,
