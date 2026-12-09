@@ -2480,14 +2480,9 @@
     ],
     "meters": [
       {
-        "display": "Touch sphere",
-        "measures": "Depth field plus live level",
-        "reading": "Water motion follows field/level activity; sphere position remains the output control."
-      },
-      {
-        "display": "Spatial field",
-        "measures": "Depth, field energy, and motion",
-        "reading": "A reactive placement view, not a calibrated spectrum."
+        "display": "Sphere / SPATIAL GAIN",
+        "measures": "Depth field with live level, and the spatial gain in dB",
+        "reading": "Water motion follows field and level activity; sphere position remains the output control."
       }
     ],
     "channelMode": true,
@@ -3890,14 +3885,9 @@
         "reading": "Use with IN for level matching."
       },
       {
-        "display": "RMS / PEAK",
-        "measures": "Body level and fast peak",
-        "reading": "Their separation describes drum crest and punch."
-      },
-      {
-        "display": "Ceiling score / hit call",
-        "measures": "Composite impact, control, and ceiling score",
-        "reading": "Walk through Home Run describes response intensity, not sports prediction."
+        "display": "ON DECK scoreboard",
+        "measures": "SCORE, GR and WINS readouts",
+        "reading": "Score and gain reduction update as drum hits arrive; WINS counts hits the stadium model has contained."
       }
     ],
     "channelMode": false,
@@ -4912,7 +4902,7 @@
     ],
     "meters": [
       {
-        "display": "RMS FIELD",
+        "display": "RMS",
         "measures": "Overall sustained field energy",
         "reading": "Shows the body of the dimensional result."
       },
@@ -9169,13 +9159,13 @@
     ],
     "meters": [
       {
-        "display": "LUFS / BODY READ",
-        "measures": "Short-window perceptual loudness",
+        "display": "LOUDNESS",
+        "measures": "Momentary, short-term and integrated LUFS, and true peak in dBTP",
         "reading": "Use for loudness context, not as the only delivery decision."
       },
       {
-        "display": "LEFT INPUT / RIGHT OUTPUT",
-        "measures": "Peak, RMS body, impact, and held peak",
+        "display": "LEFT / RIGHT",
+        "measures": "Peak, RMS body, impact and true peak for each channel",
         "reading": "Shows entry and exit behavior; Hold Peaks retains the highest marker."
       },
       {
@@ -9204,12 +9194,12 @@
         "reading": "Higher means faster, more active movement."
       },
       {
-        "display": "PHI ALIGNMENT",
+        "display": "PHI ALIGN",
         "measures": "Proximity to DIH golden-ratio checkpoints",
         "reading": "Higher means field pressure sits nearer a PHI reference point."
       },
       {
-        "display": "INTEGRITY",
+        "display": "INT",
         "measures": "Similarity between impact and field pressure",
         "reading": "Higher means transients and body remain proportionate."
       },
@@ -9219,24 +9209,9 @@
         "reading": "Summarizes impact, field, momentum, alignment, and integrity."
       },
       {
-        "display": "MOON",
+        "display": "MOONSHOT",
         "measures": "Transient shape plus momentum",
         "reading": "Higher means stronger forward or launching behavior."
-      },
-      {
-        "display": "HF RISK",
-        "measures": "High-frequency energy imbalance",
-        "reading": "Higher values warn of potential harshness."
-      },
-      {
-        "display": "PHASE RISK",
-        "measures": "Correlation and side-energy danger",
-        "reading": "Higher values warn of mono cancellation."
-      },
-      {
-        "display": "LEVEL RISK",
-        "measures": "Peak/ceiling and transient danger",
-        "reading": "Higher values warn of insufficient headroom."
       },
       {
         "display": "COMFORT",
@@ -9269,9 +9244,14 @@
         "reading": "Fourth reel; higher stages mean closer alignment."
       },
       {
-        "display": "REEL 5 - Moon",
+        "display": "REEL 5 - Moonshot",
         "measures": "Forward-propulsion rank",
         "reading": "Fifth reel; higher stages mean stronger launch."
+      },
+      {
+        "display": "BUS / PHI / INT / RISK",
+        "measures": "The four values under the Advisor",
+        "reading": "Higher RISK warns of harshness, phase or headroom problems; it is a diagnostic only."
       }
     ],
     "channelMode": true,
