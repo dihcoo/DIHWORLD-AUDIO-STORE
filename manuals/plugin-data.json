@@ -580,7 +580,7 @@
     "id": "AEGIS_NOVA",
     "name": "AEGIS_NOVA",
     "family": "VOCAL_MIC_SOURCE",
-    "version": "2.0.0",
+    "version": "2.1.0",
     "technicalPdf": "docs/plugins/AEGIS_NOVA_TECHNICAL_MANUAL.pdf",
     "manualPdf": "docs/plugins/AEGIS_NOVA_USER_MANUAL.pdf",
     "formats": [
@@ -2766,7 +2766,7 @@
     ],
     "placement": "Creative Transform",
     "placementNote": "instrument/plugin generator",
-    "description": "Sixteen-pad DIH drum sampler and host-timeline sequencer with sample loading, pad shaping, factory programs, pattern memory, capture and chop, live sidechain/MPC morph, and performance controls. Version 2.0.0 adds NOTE REPEAT (1/4 to 1/64 with triplets) from held pads, MPC, MIDI, the computer keyboard and DIH Control Hub, with LATCH, hold-to-stop and AUTO-OFF; a computer-keyboard mode that plays the selected pad in any of 15 scales; and optional scale-aware MIDI. The factory bank has 105 distinct programs, each in Stereo, Mono and Dual Mono (315 entries), including modern patterns including 808, trap, R&B, drill, Afro, Latin, house, pop, cinema and Bay Area grooves. Selectable MPC C1 chromatic mapping covers Bank A Pads 1-16 on MIDI notes 36-51 while the GM map remains available. WAV, AIFF, CAF, FLAC, MP3 and OGG loading plus live sidechain return are supported; user-owned third-party samples remain local and are not embedded in public installers.",
+    "description": "Sixteen-pad DIH drum sampler and host-timeline sequencer with 105 factory programs, sample loading, pad shaping, note repeat and live sidechain/MPC morph. The full description is in the user manual.",
     "parameters": [],
     "presets": [
       "MODERN 808 [Stereo]",
@@ -6801,7 +6801,7 @@
     ],
     "placement": "Insert Safe",
     "placementNote": "instrument/harmonic utility",
-    "description": "DIHWorld instrument and synth with eight verified embedded factory sounds, optional user-source drag-and-drop, root detection, modulation, space, glide, sustain, and master control. Afro Horn Lift uses the embedded Warm Brass source for playable brass leads, lifts, and response lines. No Santuri source is claimed or exposed.",
+    "description": "DIHWorld instrument and synth with ten factory presets: a wavetable core voice with unison, filter, amp and filter envelopes, two LFOs, chorus, delay, glide, sustain and master control.",
     "parameters": [
       {
         "id": "PTAH",
@@ -7647,7 +7647,7 @@
     ],
     "placement": "Creative Transform",
     "placementNote": "width/creative secondary",
-    "description": "Creative sting and width processor with intensity, venom saturation, convergence focus, and output control.",
+    "description": "Creative width and movement processor with Width Reach, Movement Trace, Prism Focus and Output Master controls.",
     "parameters": [
       {
         "id": "STING",
