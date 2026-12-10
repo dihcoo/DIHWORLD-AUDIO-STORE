@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>TRIPLER Sidechain Routing | DIHWorld Audio</title>
+  <style>
+    :root{color-scheme:dark;--bg:#07100f;--panel:#0d1817;--line:#35f5d5;--gold:#f0c96b;--text:#f6f2df}
+    body{margin:0;background:radial-gradient(circle at 50% 0,#18332f,#050807 72%);color:var(--text);font:16px/1.55 Inter,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+    header,main{max-width:920px;margin:auto;padding:34px 24px}a{color:#f7d775;text-decoration:none}a:hover{text-decoration:underline}
+    h1,h2{color:var(--gold);letter-spacing:.06em;text-transform:uppercase}.panel{background:rgba(13,24,23,.9);border:1px solid rgba(53,245,213,.32);border-radius:18px;padding:22px;box-shadow:0 0 34px rgba(53,245,213,.08)}
+    .route{display:grid;grid-template-columns:1fr auto 1fr auto 1fr;align-items:center;gap:10px;margin:26px 0}.node{padding:18px 12px;text-align:center;border:1px solid rgba(240,201,107,.7);border-radius:12px;color:#66ffe3;background:rgba(240,201,107,.08);font-weight:700}.arrow{color:var(--gold);font-size:1.5rem;text-align:center}
+    .note{border-left:3px solid var(--gold);padding-left:16px}.back{display:inline-block;margin-bottom:28px}li{margin:9px 0}
+    @media(max-width:680px){.route{grid-template-columns:1fr;}.arrow{transform:rotate(90deg)}}
+  </style>
+</head>
+<body>
+  <header><a class="back" href="SIDECHAIN_ROUTING_CENTER.html">← Back to Sidechain Routing Center</a><h1>TRIPLER Sidechain Routing</h1><p class="panel">TRIPLER uses the same single-input format as AUSET and DeBo. The reference track feeds TRIPLER's <strong>main input</strong>; Logic's native <strong>Side Chain</strong> menu above the plug-in editor is cosmetic for TRIPLER and does not change the signal path.</p></header>
+  <main>
+    <div class="route" aria-label="TRIPLER sidechain signal flow"><div class="node">REFERENCE TRACK<br><small>chord bed or melody</small></div><div class="arrow">→</div><div class="node">TRIPLER<br><small>REF MODE reads main input</small></div><div class="arrow">→</div><div class="node">HARMONY OUT<br><small>key-locked or pitch-locked voices</small></div></div>
+    <section class="panel"><h2>Logic Pro setup</h2><ol><li>Put TRIPLER on the <strong>reference</strong> track itself (the chord bed or the melody you want the harmonies to follow). The reference's audio is TRIPLER's main input.</li><li>In the plug-in editor, pick <strong>REF MODE</strong>:
+      <ul>
+        <li><strong>OFF</strong> — TRIPLER behaves like any Auto Tune / Auto Key session; the reference input is ignored.</li>
+        <li><strong>KEY</strong> — TRIPLER tracks the reference's key and uses it for the diatonic harmonies and for Auto Tune's key.</li>
+        <li><strong>PITCH</strong> — TRIPLER snaps the lead to the reference's pitch, note by note. Tune Amount and Smoothing still shape the move.</li>
+      </ul></li>
+      <li><strong>Reference Hold</strong> (50 ms – 2 s, default 500 ms) is how long TRIPLER keeps the last reading when the reference goes quiet; after that it falls back to its own Auto Key / Auto Tune.</li>
+      <li>The small LED to the right of the segment shows the state: off when REF MODE is OFF, dim orange when a mode is chosen and the input is silent, gold when audio is coming in but no key is locked yet, green when the key is locked.</li>
+    </ol><p class="note"><strong>Routing rule:</strong> the reference is the main input signal. Logic's generic "Side Chain" menu in the plug-in header is there for all audio plug-ins and does not affect TRIPLER — do not route anything into it expecting it to drive REF MODE.</p></section>
+    <section class="panel"><h2>Why this format</h2><p>Every DIH plug-in exposes one input bus (<code>kSidechainChannels = 0</code>) so Logic keeps a predictable layout across the range and the owner's existing templates do not change. AUSET's KEY/DUCK, DeBo's PRESSURE and TRIPLER's REF MODE all read the main input internally; none of them pull from Logic's native Side Chain menu. Place the plug-in on the track whose audio it should analyse.</p></section>
+  </main>
+<!-- DIH close button v1 -->
+<style>
+.dih-close{position:fixed;top:14px;right:14px;z-index:2147483000;width:44px;height:44px;padding:0;display:grid;place-items:center;border-radius:50%;border:1px solid #f0c96b;background:rgba(7,16,15,.92);color:#f0c96b;cursor:pointer;box-shadow:0 4px 18px rgba(0,0,0,.5);-webkit-tap-highlight-color:transparent}
+.dih-close svg{width:18px;height:18px;display:block}
+.dih-close:hover,.dih-close:focus-visible{background:#f0c96b;color:#07100f;outline:none}
+.dih-close:focus-visible{box-shadow:0 0 0 3px rgba(240,201,107,.45)}
+.masthead{padding-right:calc(clamp(18px,4vw,68px) + 60px)}
+@media (max-width:720px){.dih-close{top:10px;right:10px;width:40px;height:40px}}
+@media print{.dih-close{display:none}}
+</style>
+<button type="button" class="dih-close" id="dih-close" aria-label="Close this page and go back" title="Close (Esc)"><svg viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M3 3l12 12M15 3L3 15"/></svg></button>
+<script>
+(function(){var b=document.getElementById("dih-close");if(!b)return;var home="../../index.html",hops=0;
+window.addEventListener("hashchange",function(){hops++;});
+function ref(){try{var r=document.referrer;if(!r)return null;var u=new URL(r);return(u.origin===location.origin&&u.pathname!==location.pathname)?r:null;}catch(e){return null;}}
+function go(){var r=ref();if(r){if(hops===0&&history.length>1){history.back();}else{location.assign(r);}return;}location.assign(new URL(home,location.href).href);}
+b.addEventListener("click",go);
+document.addEventListener("keydown",function(e){if(e.key!=="Escape"||e.defaultPrevented)return;var a=document.activeElement;if(a&&/^(INPUT|TEXTAREA|SELECT)$/.test(a.tagName))return;go();});
+})();
+</script>
+<script src="../../assets/js/dih-doc-viewer.js" defer></script>
+</body>
+</html>
