@@ -8968,7 +8968,10 @@
       "GLUE FIELD",
       "FOCUS ONLY",
       "DUAL AUTH",
-      "MAXIMUM COLOR"
+      "MAXIMUM COLOR",
+      "MASTER REFERENCE",
+      "LOW END GUARD",
+      "BRIGHT MIX GUARD"
     ],
     "meters": [],
     "channelMode": true,
@@ -8985,7 +8988,10 @@
       "GLUE FIELD": "GLUE FIELD — Glues the master. Uses FE Glue to bring the master together without replacing its transient contrast.",
       "FOCUS ONLY": "FOCUS ONLY — Focus only. Uses NI Focus to clarify a crowded center before adding more authority.",
       "DUAL AUTH": "DUAL AUTH — Independent dual character. Balances independent authority lanes for a dual-source or asymmetric master.",
-      "MAXIMUM COLOR": "MAXIMUM COLOR — Everything at maximum. Engages the complete Platinum material authority field; use only after a level-matched reference."
+      "MAXIMUM COLOR": "MAXIMUM COLOR — Everything at maximum. Engages the complete Platinum material authority field; use only after a level-matched reference.",
+      "MASTER REFERENCE": "MASTER REFERENCE — Restrained mastering. Reduces AU Drive and CU Body; sets the detector high-pass and tilt off and Detector Listen off.",
+      "LOW END GUARD": "LOW END GUARD — Bass-conscious detection. Recalls an 81 Hz detector high-pass and +1.9 dB detector tilt; Detector Listen is off.",
+      "BRIGHT MIX GUARD": "BRIGHT MIX GUARD — Low-leaning detection. Recalls a 50 Hz detector high-pass and -1.9 dB detector tilt; Detector Listen is off."
     }
   },
   {

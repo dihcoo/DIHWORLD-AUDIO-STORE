@@ -276,7 +276,7 @@ familyFilter.addEventListener("change", () => {
   list.scrollTop = 0;
 });
 
-fetch("plugin-data.json?v=20261209-tilt")
+fetch("plugin-data.json?v=20261210-platinum-presets")
   .then((response) => {
     if (!response.ok) throw new Error(`HTTP ${response.status}`);
     return response.json();
