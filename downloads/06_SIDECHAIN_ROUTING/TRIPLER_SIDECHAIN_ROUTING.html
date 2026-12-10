@@ -15,19 +15,15 @@
   </style>
 </head>
 <body>
-  <header><a class="back" href="SIDECHAIN_ROUTING_CENTER.html">← Back to Sidechain Routing Center</a><h1>TRIPLER Sidechain Routing</h1><p class="panel">TRIPLER uses the same single-input format as AUSET and DeBo. The reference track feeds TRIPLER's <strong>main input</strong>; Logic's native <strong>Side Chain</strong> menu above the plug-in editor is cosmetic for TRIPLER and does not change the signal path.</p></header>
+  <header><a class="back" href="SIDECHAIN_ROUTING_CENTER.html">← Back to Sidechain Routing Center</a><h1>TRIPLER Sidechain Routing</h1><p class="panel">The current TRIPLER Audio Unit has a separate sidechain input. In Logic Pro, choose a reference track from the native <strong>Side Chain</strong> menu in the upper right of the plug-in window.</p></header>
   <main>
-    <div class="route" aria-label="TRIPLER sidechain signal flow"><div class="node">REFERENCE TRACK<br><small>chord bed or melody</small></div><div class="arrow">→</div><div class="node">TRIPLER<br><small>REF MODE reads main input</small></div><div class="arrow">→</div><div class="node">HARMONY OUT<br><small>key-locked or pitch-locked voices</small></div></div>
-    <section class="panel"><h2>Logic Pro setup</h2><ol><li>Put TRIPLER on the <strong>reference</strong> track itself (the chord bed or the melody you want the harmonies to follow). The reference's audio is TRIPLER's main input.</li><li>In the plug-in editor, pick <strong>REF MODE</strong>:
-      <ul>
-        <li><strong>OFF</strong> — TRIPLER behaves like any Auto Tune / Auto Key session; the reference input is ignored.</li>
-        <li><strong>KEY</strong> — TRIPLER tracks the reference's key and uses it for the diatonic harmonies and for Auto Tune's key.</li>
-        <li><strong>PITCH</strong> — TRIPLER snaps the lead to the reference's pitch, note by note. Tune Amount and Smoothing still shape the move.</li>
-      </ul></li>
-      <li><strong>Reference Hold</strong> (50 ms – 2 s, default 500 ms) is how long TRIPLER keeps the last reading when the reference goes quiet; after that it falls back to its own Auto Key / Auto Tune.</li>
-      <li>The small LED to the right of the segment shows the state: off when REF MODE is OFF, dim orange when a mode is chosen and the input is silent, gold when audio is coming in but no key is locked yet, green when the key is locked.</li>
-    </ol><p class="note"><strong>Routing rule:</strong> the reference is the main input signal. Logic's generic "Side Chain" menu in the plug-in header is there for all audio plug-ins and does not affect TRIPLER — do not route anything into it expecting it to drive REF MODE.</p></section>
-    <section class="panel"><h2>Why this format</h2><p>Every DIH plug-in exposes one input bus (<code>kSidechainChannels = 0</code>) so Logic keeps a predictable layout across the range and the owner's existing templates do not change. AUSET's KEY/DUCK, DeBo's PRESSURE and TRIPLER's REF MODE all read the main input internally; none of them pull from Logic's native Side Chain menu. Place the plug-in on the track whose audio it should analyse.</p></section>
+    <div class="route" aria-label="TRIPLER sidechain signal flow"><div class="node">REFERENCE TRACK<br><small>chord bed or melody</small></div><div class="arrow">→</div><div class="node">TRIPLER SIDE CHAIN<br><small>REF MODE reads reference audio</small></div><div class="arrow">→</div><div class="node">VOCAL TRACK<br><small>harmonies follow reference</small></div></div>
+    <section class="panel"><h2>Logic Pro setup</h2><ol><li>Insert the TRIPLER Audio Unit on the vocal track you want to process.</li><li>In Logic's <strong>Side Chain</strong> selector in the plug-in header, choose the track providing the reference.</li><li>In TRIPLER, select <strong>REF MODE</strong>:
+      <ul><li><strong>OFF</strong> — ignore the reference.</li><li><strong>KEY</strong> — track the reference key for diatonic harmony and Auto Tune.</li><li><strong>PITCH</strong> — use the reference pitch as the Auto Tune target; Tune Amount and Smoothing still apply.</li></ul></li>
+      <li><strong>Reference Hold</strong> (50 ms to 2 s, default 500 ms) keeps the last reading briefly after reference audio becomes quiet before falling back to internal tracking.</li>
+      <li>The reference status displays whether it is waiting, listening, or has detected a key.</li>
+    </ol><p class="note">The main input carries the vocal being processed. The separate sidechain carries the reference. Phi Field node isolation applies to the left and right harmony voices, leaving the center voice full-range.</p></section>
+    <section class="panel"><h2>Format note</h2><p>These instructions describe the current Logic Pro Audio Unit build. The VST3 has not yet received the same Phi Field update; check its available routing separately.</p></section>
   </main>
 <!-- DIH close button v1 -->
 <style>
