@@ -748,7 +748,7 @@
     ],
     "placement": "Insert Safe",
     "placementNote": "vocal/mic array enhancement",
-    "description": "Three-voice vocal harmonizer with key, scale and chord control and automatic pitch correction (Auto Tune).",
+    "description": "Three-voice vocal harmonizer with key, scale and chord control, automatic pitch correction (Auto Tune), and a sidechain reference input (Reference Mode: Off / Key / Pitch) that drives the harmony key or snaps the lead to a reference track.",
     "parameters": [
       {
         "id": "L_GAIN",
@@ -879,6 +879,16 @@
         "id": "AT_KEY",
         "name": "Auto Key",
         "type": "Bool"
+      },
+      {
+        "id": "REF_MODE",
+        "name": "Reference Mode",
+        "type": "Choice"
+      },
+      {
+        "id": "REF_FALLBACK",
+        "name": "Reference Hold",
+        "type": "Float"
       }
     ],
     "presets": [
