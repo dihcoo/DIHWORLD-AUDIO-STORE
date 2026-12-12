@@ -2774,8 +2774,8 @@
     "description": "Sixteen-pad DIH drum sampler and host-timeline sequencer with 105 factory programs.",
     "parameters": [
       {
-        "id": "pad_03_auto_pan_depth",
-        "name": "Pad 03 Auto-Pan Depth",
+        "id": "master",
+        "name": "Master",
         "type": "Float"
       },
       {
@@ -2784,8 +2784,8 @@
         "type": "Float"
       },
       {
-        "id": "pad_07_auto_pan_rate",
-        "name": "Pad 07 Auto-Pan Rate",
+        "id": "globalMorph",
+        "name": "Global Morph",
         "type": "Float"
       },
       {
@@ -2794,369 +2794,369 @@
         "type": "Float"
       },
       {
-        "id": "pad_14_auto_pan_depth",
-        "name": "Pad 14 Auto-Pan Depth",
-        "type": "Float"
-      },
-      {
-        "id": "morph_wave_return",
-        "name": "Morph Wave Return",
-        "type": "Float"
-      },
-      {
-        "id": "pad_12_auto_pan_rate",
-        "name": "Pad 12 Auto-Pan Rate",
-        "type": "Float"
-      },
-      {
-        "id": "pad_01_auto_pan_rate",
-        "name": "Pad 01 Auto-Pan Rate",
-        "type": "Float"
-      },
-      {
-        "id": "pad_10_morph",
-        "name": "Pad 10 Morph",
-        "type": "Float"
-      },
-      {
-        "id": "pad_04_auto_pan_depth",
-        "name": "Pad 04 Auto-Pan Depth",
-        "type": "Float"
-      },
-      {
-        "id": "pad_11_morph",
-        "name": "Pad 11 Morph",
-        "type": "Float"
-      },
-      {
-        "id": "pad_12_morph",
-        "name": "Pad 12 Morph",
-        "type": "Float"
-      },
-      {
-        "id": "pad_13_morph",
-        "name": "Pad 13 Morph",
-        "type": "Float"
-      },
-      {
-        "id": "pad_06_auto_pan_rate",
-        "name": "Pad 06 Auto-Pan Rate",
-        "type": "Float"
-      },
-      {
-        "id": "pad_14_morph",
-        "name": "Pad 14 Morph",
-        "type": "Float"
-      },
-      {
-        "id": "pad_15_morph",
-        "name": "Pad 15 Morph",
-        "type": "Float"
-      },
-      {
-        "id": "pad_15_auto_pan_depth",
-        "name": "Pad 15 Auto-Pan Depth",
-        "type": "Float"
-      },
-      {
-        "id": "pad_16_morph",
-        "name": "Pad 16 Morph",
-        "type": "Float"
-      },
-      {
         "id": "ceiling",
         "name": "Ceiling",
         "type": "Float"
       },
       {
-        "id": "note_repeat_rate",
-        "name": "Note Repeat Rate",
-        "type": "Float"
-      },
-      {
-        "id": "pad_01_pan",
-        "name": "Pad 01 Pan",
-        "type": "Float"
-      },
-      {
-        "id": "pad_02_pan",
-        "name": "Pad 02 Pan",
-        "type": "Float"
-      },
-      {
-        "id": "pad_03_pan",
-        "name": "Pad 03 Pan",
-        "type": "Float"
-      },
-      {
-        "id": "pad_04_pan",
-        "name": "Pad 04 Pan",
-        "type": "Float"
-      },
-      {
-        "id": "pad_05_pan",
-        "name": "Pad 05 Pan",
-        "type": "Float"
-      },
-      {
-        "id": "pad_06_pan",
-        "name": "Pad 06 Pan",
-        "type": "Float"
-      },
-      {
-        "id": "pad_07_pan",
-        "name": "Pad 07 Pan",
-        "type": "Float"
-      },
-      {
-        "id": "pad_08_pan",
-        "name": "Pad 08 Pan",
-        "type": "Float"
-      },
-      {
-        "id": "pad_09_pan",
-        "name": "Pad 09 Pan",
-        "type": "Float"
-      },
-      {
-        "id": "pad_10_pan",
-        "name": "Pad 10 Pan",
-        "type": "Float"
-      },
-      {
-        "id": "pad_11_pan",
-        "name": "Pad 11 Pan",
-        "type": "Float"
-      },
-      {
-        "id": "pad_12_pan",
-        "name": "Pad 12 Pan",
-        "type": "Float"
-      },
-      {
-        "id": "pad_13_pan",
-        "name": "Pad 13 Pan",
-        "type": "Float"
-      },
-      {
-        "id": "pad_14_pan",
-        "name": "Pad 14 Pan",
-        "type": "Float"
-      },
-      {
-        "id": "pad_15_pan",
-        "name": "Pad 15 Pan",
-        "type": "Float"
-      },
-      {
-        "id": "pad_16_pan",
-        "name": "Pad 16 Pan",
-        "type": "Float"
-      },
-      {
-        "id": "pad_11_auto_pan_rate",
-        "name": "Pad 11 Auto-Pan Rate",
-        "type": "Float"
-      },
-      {
-        "id": "pad_05_auto_pan_depth",
-        "name": "Pad 05 Auto-Pan Depth",
-        "type": "Float"
-      },
-      {
-        "id": "vintage_era",
-        "name": "Vintage Era",
-        "type": "Float"
-      },
-      {
-        "id": "global_pan_depth",
-        "name": "Global Pan Depth",
-        "type": "Float"
-      },
-      {
-        "id": "pad_16_auto_pan_rate",
-        "name": "Pad 16 Auto-Pan Rate",
-        "type": "Float"
-      },
-      {
-        "id": "pad_16_auto_pan_depth",
-        "name": "Pad 16 Auto-Pan Depth",
-        "type": "Float"
-      },
-      {
-        "id": "pad_05_auto_pan_rate",
-        "name": "Pad 05 Auto-Pan Rate",
-        "type": "Float"
-      },
-      {
-        "id": "pad_10_auto_pan_depth",
-        "name": "Pad 10 Auto-Pan Depth",
-        "type": "Float"
-      },
-      {
-        "id": "master",
-        "name": "Master",
-        "type": "Float"
-      },
-      {
-        "id": "pad_06_auto_pan_depth",
-        "name": "Pad 06 Auto-Pan Depth",
-        "type": "Float"
-      },
-      {
-        "id": "pad_10_auto_pan_rate",
-        "name": "Pad 10 Auto-Pan Rate",
-        "type": "Float"
-      },
-      {
-        "id": "pad_15_auto_pan_rate",
-        "name": "Pad 15 Auto-Pan Rate",
-        "type": "Float"
-      },
-      {
-        "id": "global_morph",
-        "name": "Global Morph",
-        "type": "Float"
-      },
-      {
-        "id": "pad_04_auto_pan_rate",
-        "name": "Pad 04 Auto-Pan Rate",
-        "type": "Float"
-      },
-      {
-        "id": "pad_11_auto_pan_depth",
-        "name": "Pad 11 Auto-Pan Depth",
-        "type": "Float"
-      },
-      {
-        "id": "pad_07_auto_pan_depth",
-        "name": "Pad 07 Auto-Pan Depth",
-        "type": "Float"
-      },
-      {
-        "id": "pad_09_auto_pan_rate",
-        "name": "Pad 09 Auto-Pan Rate",
-        "type": "Float"
-      },
-      {
-        "id": "morph_wave_shape",
+        "id": "waveShape",
         "name": "Morph Wave Shape",
         "type": "Float"
       },
       {
-        "id": "morph_wave_speed",
+        "id": "waveSpeed",
         "name": "Morph Wave Speed",
         "type": "Float"
       },
       {
-        "id": "pad_01_auto_pan_depth",
-        "name": "Pad 01 Auto-Pan Depth",
+        "id": "waveReturn",
+        "name": "Morph Wave Return",
         "type": "Float"
       },
       {
-        "id": "repeat_latch",
-        "name": "Repeat Latch",
-        "type": "Bool"
-      },
-      {
-        "id": "pad_14_auto_pan_rate",
-        "name": "Pad 14 Auto-Pan Rate",
+        "id": "vintageEra",
+        "name": "Vintage Era",
         "type": "Float"
       },
       {
-        "id": "pad_01_morph",
-        "name": "Pad 01 Morph",
-        "type": "Float"
-      },
-      {
-        "id": "pad_12_auto_pan_depth",
-        "name": "Pad 12 Auto-Pan Depth",
-        "type": "Float"
-      },
-      {
-        "id": "pad_02_morph",
-        "name": "Pad 02 Morph",
-        "type": "Float"
-      },
-      {
-        "id": "pad_03_auto_pan_rate",
-        "name": "Pad 03 Auto-Pan Rate",
-        "type": "Float"
-      },
-      {
-        "id": "pad_03_morph",
-        "name": "Pad 03 Morph",
-        "type": "Float"
-      },
-      {
-        "id": "pad_04_morph",
-        "name": "Pad 04 Morph",
-        "type": "Float"
-      },
-      {
-        "id": "pad_08_auto_pan_depth",
-        "name": "Pad 08 Auto-Pan Depth",
-        "type": "Float"
-      },
-      {
-        "id": "pad_05_morph",
-        "name": "Pad 05 Morph",
-        "type": "Float"
-      },
-      {
-        "id": "pad_06_morph",
-        "name": "Pad 06 Morph",
-        "type": "Float"
-      },
-      {
-        "id": "pad_08_auto_pan_rate",
-        "name": "Pad 08 Auto-Pan Rate",
-        "type": "Float"
-      },
-      {
-        "id": "pad_07_morph",
-        "name": "Pad 07 Morph",
-        "type": "Float"
-      },
-      {
-        "id": "pad_08_morph",
-        "name": "Pad 08 Morph",
-        "type": "Float"
-      },
-      {
-        "id": "pad_02_auto_pan_depth",
-        "name": "Pad 02 Auto-Pan Depth",
-        "type": "Float"
-      },
-      {
-        "id": "pad_09_morph",
-        "name": "Pad 09 Morph",
-        "type": "Float"
-      },
-      {
-        "id": "pad_13_auto_pan_depth",
-        "name": "Pad 13 Auto-Pan Depth",
-        "type": "Float"
-      },
-      {
-        "id": "pad_13_auto_pan_rate",
-        "name": "Pad 13 Auto-Pan Rate",
-        "type": "Float"
-      },
-      {
-        "id": "global_pan_rate",
+        "id": "globalPanRate",
         "name": "Global Pan Rate",
         "type": "Float"
       },
       {
-        "id": "pad_09_auto_pan_depth",
+        "id": "globalPanDepth",
+        "name": "Global Pan Depth",
+        "type": "Float"
+      },
+      {
+        "id": "pad01Morph",
+        "name": "Pad 01 Morph",
+        "type": "Float"
+      },
+      {
+        "id": "pad01Pan",
+        "name": "Pad 01 Pan",
+        "type": "Float"
+      },
+      {
+        "id": "pad01PanRate",
+        "name": "Pad 01 Auto-Pan Rate",
+        "type": "Float"
+      },
+      {
+        "id": "pad01PanDepth",
+        "name": "Pad 01 Auto-Pan Depth",
+        "type": "Float"
+      },
+      {
+        "id": "pad02Morph",
+        "name": "Pad 02 Morph",
+        "type": "Float"
+      },
+      {
+        "id": "pad02Pan",
+        "name": "Pad 02 Pan",
+        "type": "Float"
+      },
+      {
+        "id": "pad02PanRate",
+        "name": "Pad 02 Auto-Pan Rate",
+        "type": "Float"
+      },
+      {
+        "id": "pad02PanDepth",
+        "name": "Pad 02 Auto-Pan Depth",
+        "type": "Float"
+      },
+      {
+        "id": "pad03Morph",
+        "name": "Pad 03 Morph",
+        "type": "Float"
+      },
+      {
+        "id": "pad03Pan",
+        "name": "Pad 03 Pan",
+        "type": "Float"
+      },
+      {
+        "id": "pad03PanRate",
+        "name": "Pad 03 Auto-Pan Rate",
+        "type": "Float"
+      },
+      {
+        "id": "pad03PanDepth",
+        "name": "Pad 03 Auto-Pan Depth",
+        "type": "Float"
+      },
+      {
+        "id": "pad04Morph",
+        "name": "Pad 04 Morph",
+        "type": "Float"
+      },
+      {
+        "id": "pad04Pan",
+        "name": "Pad 04 Pan",
+        "type": "Float"
+      },
+      {
+        "id": "pad04PanRate",
+        "name": "Pad 04 Auto-Pan Rate",
+        "type": "Float"
+      },
+      {
+        "id": "pad04PanDepth",
+        "name": "Pad 04 Auto-Pan Depth",
+        "type": "Float"
+      },
+      {
+        "id": "pad05Morph",
+        "name": "Pad 05 Morph",
+        "type": "Float"
+      },
+      {
+        "id": "pad05Pan",
+        "name": "Pad 05 Pan",
+        "type": "Float"
+      },
+      {
+        "id": "pad05PanRate",
+        "name": "Pad 05 Auto-Pan Rate",
+        "type": "Float"
+      },
+      {
+        "id": "pad05PanDepth",
+        "name": "Pad 05 Auto-Pan Depth",
+        "type": "Float"
+      },
+      {
+        "id": "pad06Morph",
+        "name": "Pad 06 Morph",
+        "type": "Float"
+      },
+      {
+        "id": "pad06Pan",
+        "name": "Pad 06 Pan",
+        "type": "Float"
+      },
+      {
+        "id": "pad06PanRate",
+        "name": "Pad 06 Auto-Pan Rate",
+        "type": "Float"
+      },
+      {
+        "id": "pad06PanDepth",
+        "name": "Pad 06 Auto-Pan Depth",
+        "type": "Float"
+      },
+      {
+        "id": "pad07Morph",
+        "name": "Pad 07 Morph",
+        "type": "Float"
+      },
+      {
+        "id": "pad07Pan",
+        "name": "Pad 07 Pan",
+        "type": "Float"
+      },
+      {
+        "id": "pad07PanRate",
+        "name": "Pad 07 Auto-Pan Rate",
+        "type": "Float"
+      },
+      {
+        "id": "pad07PanDepth",
+        "name": "Pad 07 Auto-Pan Depth",
+        "type": "Float"
+      },
+      {
+        "id": "pad08Morph",
+        "name": "Pad 08 Morph",
+        "type": "Float"
+      },
+      {
+        "id": "pad08Pan",
+        "name": "Pad 08 Pan",
+        "type": "Float"
+      },
+      {
+        "id": "pad08PanRate",
+        "name": "Pad 08 Auto-Pan Rate",
+        "type": "Float"
+      },
+      {
+        "id": "pad08PanDepth",
+        "name": "Pad 08 Auto-Pan Depth",
+        "type": "Float"
+      },
+      {
+        "id": "pad09Morph",
+        "name": "Pad 09 Morph",
+        "type": "Float"
+      },
+      {
+        "id": "pad09Pan",
+        "name": "Pad 09 Pan",
+        "type": "Float"
+      },
+      {
+        "id": "pad09PanRate",
+        "name": "Pad 09 Auto-Pan Rate",
+        "type": "Float"
+      },
+      {
+        "id": "pad09PanDepth",
         "name": "Pad 09 Auto-Pan Depth",
         "type": "Float"
       },
       {
-        "id": "pad_02_auto_pan_rate",
-        "name": "Pad 02 Auto-Pan Rate",
+        "id": "pad10Morph",
+        "name": "Pad 10 Morph",
         "type": "Float"
+      },
+      {
+        "id": "pad10Pan",
+        "name": "Pad 10 Pan",
+        "type": "Float"
+      },
+      {
+        "id": "pad10PanRate",
+        "name": "Pad 10 Auto-Pan Rate",
+        "type": "Float"
+      },
+      {
+        "id": "pad10PanDepth",
+        "name": "Pad 10 Auto-Pan Depth",
+        "type": "Float"
+      },
+      {
+        "id": "pad11Morph",
+        "name": "Pad 11 Morph",
+        "type": "Float"
+      },
+      {
+        "id": "pad11Pan",
+        "name": "Pad 11 Pan",
+        "type": "Float"
+      },
+      {
+        "id": "pad11PanRate",
+        "name": "Pad 11 Auto-Pan Rate",
+        "type": "Float"
+      },
+      {
+        "id": "pad11PanDepth",
+        "name": "Pad 11 Auto-Pan Depth",
+        "type": "Float"
+      },
+      {
+        "id": "pad12Morph",
+        "name": "Pad 12 Morph",
+        "type": "Float"
+      },
+      {
+        "id": "pad12Pan",
+        "name": "Pad 12 Pan",
+        "type": "Float"
+      },
+      {
+        "id": "pad12PanRate",
+        "name": "Pad 12 Auto-Pan Rate",
+        "type": "Float"
+      },
+      {
+        "id": "pad12PanDepth",
+        "name": "Pad 12 Auto-Pan Depth",
+        "type": "Float"
+      },
+      {
+        "id": "pad13Morph",
+        "name": "Pad 13 Morph",
+        "type": "Float"
+      },
+      {
+        "id": "pad13Pan",
+        "name": "Pad 13 Pan",
+        "type": "Float"
+      },
+      {
+        "id": "pad13PanRate",
+        "name": "Pad 13 Auto-Pan Rate",
+        "type": "Float"
+      },
+      {
+        "id": "pad13PanDepth",
+        "name": "Pad 13 Auto-Pan Depth",
+        "type": "Float"
+      },
+      {
+        "id": "pad14Morph",
+        "name": "Pad 14 Morph",
+        "type": "Float"
+      },
+      {
+        "id": "pad14Pan",
+        "name": "Pad 14 Pan",
+        "type": "Float"
+      },
+      {
+        "id": "pad14PanRate",
+        "name": "Pad 14 Auto-Pan Rate",
+        "type": "Float"
+      },
+      {
+        "id": "pad14PanDepth",
+        "name": "Pad 14 Auto-Pan Depth",
+        "type": "Float"
+      },
+      {
+        "id": "pad15Morph",
+        "name": "Pad 15 Morph",
+        "type": "Float"
+      },
+      {
+        "id": "pad15Pan",
+        "name": "Pad 15 Pan",
+        "type": "Float"
+      },
+      {
+        "id": "pad15PanRate",
+        "name": "Pad 15 Auto-Pan Rate",
+        "type": "Float"
+      },
+      {
+        "id": "pad15PanDepth",
+        "name": "Pad 15 Auto-Pan Depth",
+        "type": "Float"
+      },
+      {
+        "id": "pad16Morph",
+        "name": "Pad 16 Morph",
+        "type": "Float"
+      },
+      {
+        "id": "pad16Pan",
+        "name": "Pad 16 Pan",
+        "type": "Float"
+      },
+      {
+        "id": "pad16PanRate",
+        "name": "Pad 16 Auto-Pan Rate",
+        "type": "Float"
+      },
+      {
+        "id": "pad16PanDepth",
+        "name": "Pad 16 Auto-Pan Depth",
+        "type": "Float"
+      },
+      {
+        "id": "noteRepeatRate",
+        "name": "Note Repeat Rate",
+        "type": "Int"
+      },
+      {
+        "id": "repeatLatch",
+        "name": "Repeat Latch",
+        "type": "Bool"
       }
     ],
     "presets": [
