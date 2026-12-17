@@ -11,7 +11,7 @@ endobj
 <<
 /Type /Pages
 /Count 7
-/Kids [ 4 0 R 11 0 R 13 0 R 15 0 R 17 0 R 19 0 R 26 0 R ]
+/Kids [ 4 0 R 11 0 R 13 0 R 15 0 R 17 0 R 19 0 R 27 0 R ]
 >>
 endobj
 3 0 obj
@@ -146,7 +146,7 @@ endstream
 endobj
 15 0 obj
 <<
-/Contents 16 0 R
+/Contents 26 0 R
 /MediaBox [ 0 0 612 792 ]
 /Resources <<
 /Font 6 0 R
@@ -455,10 +455,451 @@ endstream
 endobj
 26 0 obj
 <<
-/Contents 27 0 R
+/Length 8060
+>>
+stream
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+q
+BT /F1 9 Tf 10.8 TL ET
+.301961 .34902 .337255 rg
+BT 1 0 0 1 57.6 36 Tm (DIHWorld Audio  \267  SILVER User Manual  \267  v2.0.0) Tj T* ET
+BT 1 0 0 1 525.879 36 Tm (Page 4) Tj T* ET
+.721569 .52549 .176471 RG
+.8 w
+n 57.6 48.96 m 554.4 48.96 l S
+Q
+q
+1 0 0 1 57.6 449 cm
+q
+.05098 .094118 .090196 rg
+n 0 289 496.8 -23 re f*
+1 1 1 rg
+n 0 266 496.8 -38 re f*
+.956863 .945098 .901961 rg
+n 0 228 496.8 -38 re f*
+1 1 1 rg
+n 0 190 496.8 -38 re f*
+.956863 .945098 .901961 rg
+n 0 152 496.8 -38 re f*
+1 1 1 rg
+n 0 114 496.8 -38 re f*
+.956863 .945098 .901961 rg
+n 0 76 496.8 -38 re f*
+1 1 1 rg
+n 0 38 496.8 -38 re f*
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 6 271 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 3 Tm /F2 10 Tf 13 TL (#) Tj T* ET
+Q
+Q
+q
+1 0 0 1 38.4 271 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 3 Tm /F2 10 Tf 13 TL (Preset) Tj T* ET
+Q
+Q
+q
+1 0 0 1 160.8 271 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 3 Tm /F2 10 Tf 13 TL (Purpose) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 247 cm
+q
+.078431 .12549 .117647 rg
+BT 1 0 0 1 0 3.5 Tm /F1 10.5 Tf 14 TL (11) Tj T* ET
+Q
+Q
+q
+1 0 0 1 38.4 233 cm
+q
+.078431 .12549 .117647 rg
+BT 1 0 0 1 0 17.5 Tm /F2 10.5 Tf 14 TL (Instrument Detail) Tj T* ([Mono]) Tj T* ET
+Q
+Q
+q
+1 0 0 1 160.8 247 cm
+q
+.078431 .12549 .117647 rg
+BT 1 0 0 1 0 3.5 Tm /F1 10.5 Tf 14 TL (Instrument Detail [Mono] \227 Instrument detail check.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 209 cm
+q
+.078431 .12549 .117647 rg
+BT 1 0 0 1 0 3.5 Tm /F1 10.5 Tf 14 TL (12) Tj T* ET
+Q
+Q
+q
+1 0 0 1 38.4 195 cm
+q
+.078431 .12549 .117647 rg
+BT 1 0 0 1 0 17.5 Tm /F2 10.5 Tf 14 TL (M50 Reference [Dual) Tj T* (Mono]) Tj T* ET
+Q
+Q
+q
+1 0 0 1 160.8 209 cm
+q
+.078431 .12549 .117647 rg
+BT 1 0 0 1 0 3.5 Tm /F1 10.5 Tf 14 TL (M50 Reference [Dual Mono] \227 Neutral reference start.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 171 cm
+q
+.078431 .12549 .117647 rg
+BT 1 0 0 1 0 3.5 Tm /F1 10.5 Tf 14 TL (13) Tj T* ET
+Q
+Q
+q
+1 0 0 1 38.4 157 cm
+q
+.078431 .12549 .117647 rg
+BT 1 0 0 1 0 17.5 Tm /F2 10.5 Tf 14 TL (Vocal Reference) Tj T* ([Dual Mono]) Tj T* ET
+Q
+Q
+q
+1 0 0 1 160.8 171 cm
+q
+.078431 .12549 .117647 rg
+BT 1 0 0 1 0 3.5 Tm /F1 10.5 Tf 14 TL (Vocal Reference [Dual Mono] \227 Vocal reference check.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 133 cm
+q
+.078431 .12549 .117647 rg
+BT 1 0 0 1 0 3.5 Tm /F1 10.5 Tf 14 TL (14) Tj T* ET
+Q
+Q
+q
+1 0 0 1 38.4 119 cm
+q
+.078431 .12549 .117647 rg
+BT 1 0 0 1 0 17.5 Tm /F2 10.5 Tf 14 TL (Transient Focus [Dual) Tj T* (Mono]) Tj T* ET
+Q
+Q
+q
+1 0 0 1 160.8 133 cm
+q
+.078431 .12549 .117647 rg
+BT 1 0 0 1 0 3.5 Tm /F1 10.5 Tf 14 TL (Transient Focus [Dual Mono] \227 Transient detail focus.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 95 cm
+q
+.078431 .12549 .117647 rg
+BT 1 0 0 1 0 3.5 Tm /F1 10.5 Tf 14 TL (15) Tj T* ET
+Q
+Q
+q
+1 0 0 1 38.4 81 cm
+q
+.078431 .12549 .117647 rg
+BT 1 0 0 1 0 17.5 Tm /F2 10.5 Tf 14 TL (Air Translation [Dual) Tj T* (Mono]) Tj T* ET
+Q
+Q
+q
+1 0 0 1 160.8 95 cm
+q
+.078431 .12549 .117647 rg
+BT 1 0 0 1 0 3.5 Tm /F1 10.5 Tf 14 TL (Air Translation [Dual Mono] \227 Open air check.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 57 cm
+q
+.078431 .12549 .117647 rg
+BT 1 0 0 1 0 3.5 Tm /F1 10.5 Tf 14 TL (16) Tj T* ET
+Q
+Q
+q
+1 0 0 1 38.4 43 cm
+q
+.078431 .12549 .117647 rg
+BT 1 0 0 1 0 17.5 Tm /F2 10.5 Tf 14 TL (Mastering Clarity) Tj T* ([Dual Mono]) Tj T* ET
+Q
+Q
+q
+1 0 0 1 160.8 57 cm
+q
+.078431 .12549 .117647 rg
+BT 1 0 0 1 0 3.5 Tm /F1 10.5 Tf 14 TL (Mastering Clarity [Dual Mono] \227 Mastering clarity check.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 19 cm
+q
+.078431 .12549 .117647 rg
+BT 1 0 0 1 0 3.5 Tm /F1 10.5 Tf 14 TL (17) Tj T* ET
+Q
+Q
+q
+1 0 0 1 38.4 5 cm
+q
+.078431 .12549 .117647 rg
+BT 1 0 0 1 0 17.5 Tm /F2 10.5 Tf 14 TL (Instrument Detail) Tj T* ([Dual Mono]) Tj T* ET
+Q
+Q
+q
+1 0 0 1 160.8 19 cm
+q
+.078431 .12549 .117647 rg
+BT 1 0 0 1 0 3.5 Tm /F1 10.5 Tf 14 TL (Instrument Detail [Dual Mono] \227 Instrument detail check.) Tj T* ET
+Q
+Q
+q
+1 J
+1 j
+.811765 .784314 .698039 RG
+.4 w
+n 0 266 m 496.8 266 l S
+n 0 266 m 496.8 266 l S
+n 0 228 m 496.8 228 l S
+n 0 190 m 496.8 190 l S
+n 0 152 m 496.8 152 l S
+n 0 114 m 496.8 114 l S
+n 0 76 m 496.8 76 l S
+n 0 38 m 496.8 38 l S
+n 0 0 m 496.8 0 l S
+Q
+Q
+Q
+q
+1 0 0 1 57.6 449 cm
+Q
+q
+1 0 0 1 57.6 415 cm
+q
+.058824 .560784 .494118 rg
+BT 1 0 0 1 0 4 Tm /F2 16 Tf 20 TL (Professional workflows) Tj T* ET
+Q
+Q
+q
+1 0 0 1 72 314 cm
+q
+1 1 1 rg
+n 0 96 468 -24 re f*
+.956863 .945098 .901961 rg
+n 0 72 468 -24 re f*
+1 1 1 rg
+n 0 48 468 -24 re f*
+.956863 .945098 .901961 rg
+n 0 24 468 -24 re f*
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 6 77 cm
+q
+.078431 .12549 .117647 rg
+BT 1 0 0 1 0 3.5 Tm /F2 10.5 Tf 14 TL (1) Tj T* ET
+Q
+Q
+q
+1 0 0 1 34.8 77 cm
+q
+.078431 .12549 .117647 rg
+BT 1 0 0 1 0 3.5 Tm /F1 10.5 Tf 14 TL (Insert SILVER at its recommended insert safe position.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 53 cm
+q
+.078431 .12549 .117647 rg
+BT 1 0 0 1 0 3.5 Tm /F2 10.5 Tf 14 TL (2) Tj T* ET
+Q
+Q
+q
+1 0 0 1 34.8 53 cm
+q
+.078431 .12549 .117647 rg
+BT 1 0 0 1 0 3.5 Tm /F1 10.5 Tf 14 TL (Load Canon Reset or the closest factory preset and establish level-matched bypass.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 29 cm
+q
+.078431 .12549 .117647 rg
+BT 1 0 0 1 0 3.5 Tm /F2 10.5 Tf 14 TL (3) Tj T* ET
+Q
+Q
+q
+1 0 0 1 34.8 29 cm
+q
+.078431 .12549 .117647 rg
+BT 1 0 0 1 0 3.5 Tm /F1 10.5 Tf 14 TL (Use Truth Field, Precision, Ground to shape the result.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 5 cm
+q
+.078431 .12549 .117647 rg
+BT 1 0 0 1 0 3.5 Tm /F2 10.5 Tf 14 TL (4) Tj T* ET
+Q
+Q
+q
+1 0 0 1 34.8 5 cm
+q
+.078431 .12549 .117647 rg
+BT 1 0 0 1 0 3.5 Tm /F1 10.5 Tf 14 TL (Automate only after the static sound works in the full arrangement.) Tj T* ET
+Q
+Q
+q
+1 J
+1 j
+.811765 .784314 .698039 RG
+.4 w
+n 0 72 m 468 72 l S
+n 0 48 m 468 48 l S
+n 0 24 m 468 24 l S
+n 0 0 m 468 0 l S
+Q
+Q
+Q
+q
+1 0 0 1 57.6 314 cm
+Q
+q
+1 0 0 1 57.6 280 cm
+q
+.058824 .560784 .494118 rg
+BT 1 0 0 1 0 4 Tm /F2 16 Tf 20 TL (DAW setup) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.6 89 cm
+q
+1 1 1 rg
+n 0 186 496.8 -38 re f*
+.956863 .945098 .901961 rg
+n 0 148 496.8 -38 re f*
+1 1 1 rg
+n 0 110 496.8 -24 re f*
+.956863 .945098 .901961 rg
+n 0 86 496.8 -24 re f*
+1 1 1 rg
+n 0 62 496.8 -24 re f*
+.956863 .945098 .901961 rg
+n 0 38 496.8 -38 re f*
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 6 167 cm
+q
+.078431 .12549 .117647 rg
+BT 1 0 0 1 0 3.5 Tm /F2 10.5 Tf 14 TL (Logic Pro) Tj T* ET
+Q
+Q
+q
+1 0 0 1 99.6 153 cm
+q
+.078431 .12549 .117647 rg
+BT 1 0 0 1 0 17.5 Tm /F1 10.5 Tf 14 TL -0.062885 Tw (Insert Audio Units ) Tj /F3 10.5 Tf 14 TL (\256) Tj /F1 10.5 Tf 14 TL ( DIHWorld Audio. Select the reference from the plug-in header) Tj T* 0 Tw (Side Chain menu when required.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 129 cm
+q
+.078431 .12549 .117647 rg
+BT 1 0 0 1 0 3.5 Tm /F2 10.5 Tf 14 TL (Pro Tools) Tj T* ET
+Q
+Q
+q
+1 0 0 1 99.6 115 cm
+q
+.078431 .12549 .117647 rg
+BT 1 0 0 1 0 17.5 Tm /F1 10.5 Tf 14 TL (Insert using the supported host format, then assign the reference from the plug-in) Tj T* (sidechain menu.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 91 cm
+q
+.078431 .12549 .117647 rg
+BT 1 0 0 1 0 3.5 Tm /F2 10.5 Tf 14 TL (Cubase) Tj T* ET
+Q
+Q
+q
+1 0 0 1 99.6 91 cm
+q
+.078431 .12549 .117647 rg
+BT 1 0 0 1 0 3.5 Tm /F1 10.5 Tf 14 TL (Insert the VST3, activate Side-Chain, then add a send from the reference track.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 67 cm
+q
+.078431 .12549 .117647 rg
+BT 1 0 0 1 0 3.5 Tm /F2 10.5 Tf 14 TL (Studio One) Tj T* ET
+Q
+Q
+q
+1 0 0 1 99.6 67 cm
+q
+.078431 .12549 .117647 rg
+BT 1 0 0 1 0 3.5 Tm /F1 10.5 Tf 14 TL (Insert the VST3 and choose the source from the Sidechain selector.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 43 cm
+q
+.078431 .12549 .117647 rg
+BT 1 0 0 1 0 3.5 Tm /F2 10.5 Tf 14 TL (Ableton Live) Tj T* ET
+Q
+Q
+q
+1 0 0 1 99.6 43 cm
+q
+.078431 .12549 .117647 rg
+BT 1 0 0 1 0 3.5 Tm /F1 10.5 Tf 14 TL (Insert the VST3, unfold routing, enable Sidechain, and choose the source.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 19 cm
+q
+.078431 .12549 .117647 rg
+BT 1 0 0 1 0 3.5 Tm /F2 10.5 Tf 14 TL (Reaper) Tj T* ET
+Q
+Q
+q
+1 0 0 1 99.6 5 cm
+q
+.078431 .12549 .117647 rg
+BT 1 0 0 1 0 17.5 Tm /F1 10.5 Tf 14 TL (Insert the VST3, route reference to channels 3/4, and expose the auxiliary input) Tj T* (pins.) Tj T* ET
+Q
+Q
+q
+1 J
+1 j
+.811765 .784314 .698039 RG
+.4 w
+n 0 148 m 496.8 148 l S
+n 0 110 m 496.8 110 l S
+n 0 86 m 496.8 86 l S
+n 0 62 m 496.8 62 l S
+n 0 38 m 496.8 38 l S
+n 0 0 m 496.8 0 l S
+Q
+Q
+Q
+ 
+
+endstream
+endobj
+27 0 obj
+<<
+/Contents 28 0 R
 /MediaBox [ 0 0 612 792 ]
 /Resources <<
-/Font 28 0 R
+/Font 29 0 R
 /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
 >>
 /Rotate 0
@@ -468,7 +909,7 @@ endobj
 /Parent 2 0 R
 >>
 endobj
-27 0 obj
+28 0 obj
 <<
 /Filter [ /ASCII85Decode /FlateDecode ]
 /Length 845
@@ -477,13 +918,13 @@ stream
 GasIegJ6NX'R]'ok,l#UVF`]!Mg4N@$Dd4oJNb%9/8L^,OmO]:eW91('CGu;Bqoh;1G`\+3((ha(4Tm'I&ZW"H\O(A[6[h="f`Y(XS,O;APo>j'p<$oQE(beeR%%$,?olHH'U#$c+KX-FitKB,":$ks6TO$`Si7X32I'edZU8FfDG<@Y#0TQ#Ep\lM_uQjDLn0T)Hl/T_k`3G0O*KY1ed(td@u2e:0?IF9PfZAJA#IPXcU:1<*R3G(V?I;JD=YE`HkA2=`WS#PET$QP/DhMc9YCT<?&;;>17>J-L?\S8m`US1CjBWA-4^d2V><k@#?ht/(p$R]qqYrR[.$c2N+`c$88mI:I@3YP3KR>.b&nB>EMG"/A\T7AGrG87S!=#oTgHja7Kp:U9d=PEt%mP>Wu8S-TIlUUjm7_qG8@;ClS%*W[>7kMOh-KHY7tff(Ara^hb]=cHc,a5=hBn#u61p'\749q?:faRN4h9XrJ"c\Il91.rW%!Xp:;DU$i3t*e2;#O,jZ6FBtY$.bY:MB@/Agf(@ZlX!sC_Xo0H[f4[)HJ9[Ap1o@H63tMK*+rN(iOte+rPi[%rLp^#g/FpnNPf7%fI2D?m-L0pRH$A#O;82Tt6)>*U.!ffV^QRC%OEtWBjTrNEAj5u+`q%4OF5]*)XA8#b^H4kCgkdb`@mECC_Io^9(JR9i1g2g4G9S:bcDilWHcLajRt)H&ieSg>Eudi[@3&kUSg31bGrRkl<3-<L[t<'Eg2fi]RK(Kpo6d(30%T;r2I)T&ejf?b.uc)LSPP[iY/bbrY:"5HGo7d?*?Y5:[UG&AXUO\0\*Z6>)<X<44aRj.Vf-;9r<Ha7dS9~>
 endstream
 endobj
-28 0 obj
+29 0 obj
 <<
-/F1 29 0 R
-/F2 30 0 R
+/F1 30 0 R
+/F2 31 0 R
 >>
 endobj
-29 0 obj
+30 0 obj
 <<
 /BaseFont /Helvetica
 /Encoding /WinAnsiEncoding
@@ -492,7 +933,7 @@ endobj
 /Type /Font
 >>
 endobj
-30 0 obj
+31 0 obj
 <<
 /BaseFont /Helvetica-Bold
 /Encoding /WinAnsiEncoding
@@ -502,7 +943,7 @@ endobj
 >>
 endobj
 xref
-0 31
+0 32
 0000000000 65535 f 
 0000000015 00000 n 
 0000000119 00000 n 
@@ -530,16 +971,17 @@ xref
 0000589515 00000 n 
 0000589537 00000 n 
 0000593516 00000 n 
-0000593708 00000 n 
-0000594645 00000 n 
-0000594689 00000 n 
-0000594797 00000 n 
+0000601629 00000 n 
+0000601821 00000 n 
+0000602758 00000 n 
+0000602802 00000 n 
+0000602910 00000 n 
 trailer
 <<
-/Size 31
+/Size 32
 /Root 3 0 R
 /Info 1 0 R
 >>
 startxref
-594910
+603023
 %%EOF
