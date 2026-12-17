@@ -3,24 +3,27 @@
 1 0 obj
 <<
 /Producer (pypdf)
+/Title (SILVER User Manual 2\0560\0560)
+/Author (DIHWorld Audio)
 >>
 endobj
 2 0 obj
 <<
 /Type /Pages
-/Count 6
-/Kids [ 4 0 R 11 0 R 13 0 R 15 0 R 17 0 R 19 0 R ]
+/Count 7
+/Kids [ 4 0 R 11 0 R 13 0 R 15 0 R 17 0 R 19 0 R 26 0 R ]
 >>
 endobj
 3 0 obj
 <<
 /Type /Catalog
 /Pages 2 0 R
+/Outlines 24 0 R
 >>
 endobj
 4 0 obj
 <<
-/Contents 5 0 R
+/Contents 25 0 R
 /MediaBox [ 0 0 612 792 ]
 /Resources <<
 /Font 6 0 R
@@ -237,38 +240,306 @@ endobj
 /Type /Font
 >>
 endobj
+24 0 obj
+<<
+>>
+endobj
+25 0 obj
+<<
+/Length 3926
+>>
+stream
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+q
+BT /F1 9 Tf 10.8 TL ET
+.301961 .34902 .337255 rg
+BT 1 0 0 1 57.6 36 Tm (DIHWorld Audio  \267  SILVER User Manual  \267  v2.0.0) Tj T* ET
+BT 1 0 0 1 525.879 36 Tm (Page 1) Tj T* ET
+.721569 .52549 .176471 RG
+.8 w
+n 57.6 48.96 m 554.4 48.96 l S
+Q
+q
+1 0 0 1 57.6 722.4 cm
+q
+.721569 .52549 .176471 rg
+BT 1 0 0 1 0 5.6 Tm /F2 10 Tf 15.6 TL (VOCAL / MIC / SOURCE \267 USER MANUAL) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.6 685.4 cm
+q
+.078431 .12549 .117647 rg
+BT 1 0 0 1 0 4 Tm /F2 30 Tf 34 TL (SILVER) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.6 628.9 cm
+q
+.301961 .34902 .337255 rg
+BT 1 0 0 1 0 40 Tm /F1 12.5 Tf 17.5 TL (M50-referenced neutral source voicing for truthful level and tone comparisons: air,) Tj T* (articulation, transient precision, and spatial reveal. SILVER is a reference voicing, not an) Tj T* (automatic correction or universal flat-response promise.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.6 607.9 cm
+q
+.301961 .34902 .337255 rg
+BT 1 0 0 1 0 3.5 Tm /F1 9.5 Tf 13 TL (v2.0.0 \267 AU \267 VST3 \267 Insert Safe) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.6 599.9 cm
+Q
+q
+1 0 0 1 113.0036 362.3 cm
+q
+385.9928 0 0 237.6 0 0 cm
+/FormXob.54f6cfae17e06281b9ae6fd8598e3958 Do
+Q
+Q
+q
+1 0 0 1 57.6 356.3 cm
+Q
+q
+1 0 0 1 57.6 160.3 cm
+q
+1 1 1 rg
+n 0 196 496.8 -24 re f*
+.956863 .945098 .901961 rg
+n 0 172 496.8 -52 re f*
+1 1 1 rg
+n 0 120 496.8 -24 re f*
+.956863 .945098 .901961 rg
+n 0 96 496.8 -24 re f*
+1 1 1 rg
+n 0 72 496.8 -24 re f*
+.956863 .945098 .901961 rg
+n 0 48 496.8 -24 re f*
+1 1 1 rg
+n 0 24 496.8 -24 re f*
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 6 177 cm
+q
+.078431 .12549 .117647 rg
+BT 1 0 0 1 0 3.5 Tm /F2 10.5 Tf 14 TL (Preferred placement) Tj T* ET
+Q
+Q
+q
+1 0 0 1 142.8 177 cm
+q
+.078431 .12549 .117647 rg
+BT 1 0 0 1 0 3.5 Tm /F1 10.5 Tf 14 TL (Insert Safe) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 153 cm
+q
+.078431 .12549 .117647 rg
+BT 1 0 0 1 0 3.5 Tm /F2 10.5 Tf 14 TL (Placement note) Tj T* ET
+Q
+Q
+q
+1 0 0 1 142.8 125 cm
+q
+.078431 .12549 .117647 rg
+BT 1 0 0 1 0 31.5 Tm /F1 10.5 Tf 14 TL (Neutral reference stage: establish a level-matched baseline before) Tj T* (deciding whether GOLD color is musically useful. Secondary silver) Tj T* (mastering-support dot.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 101 cm
+q
+.078431 .12549 .117647 rg
+BT 1 0 0 1 0 3.5 Tm /F2 10.5 Tf 14 TL (Parameters) Tj T* ET
+Q
+Q
+q
+1 0 0 1 142.8 101 cm
+q
+.078431 .12549 .117647 rg
+BT 1 0 0 1 0 3.5 Tm /F1 10.5 Tf 14 TL (13) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 77 cm
+q
+.078431 .12549 .117647 rg
+BT 1 0 0 1 0 3.5 Tm /F2 10.5 Tf 14 TL (Factory presets) Tj T* ET
+Q
+Q
+q
+1 0 0 1 142.8 77 cm
+q
+.078431 .12549 .117647 rg
+BT 1 0 0 1 0 3.5 Tm /F1 10.5 Tf 14 TL (18) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 53 cm
+q
+.078431 .12549 .117647 rg
+BT 1 0 0 1 0 3.5 Tm /F2 10.5 Tf 14 TL (Gain Match) Tj T* ET
+Q
+Q
+q
+1 0 0 1 142.8 53 cm
+q
+.078431 .12549 .117647 rg
+BT 1 0 0 1 0 3.5 Tm /F1 10.5 Tf 14 TL (Included) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 29 cm
+q
+.078431 .12549 .117647 rg
+BT 1 0 0 1 0 3.5 Tm /F2 10.5 Tf 14 TL (Sidechain) Tj T* ET
+Q
+Q
+q
+1 0 0 1 142.8 29 cm
+q
+.078431 .12549 .117647 rg
+BT 1 0 0 1 0 3.5 Tm /F1 10.5 Tf 14 TL (Optional reference input) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 5 cm
+q
+.078431 .12549 .117647 rg
+BT 1 0 0 1 0 3.5 Tm /F2 10.5 Tf 14 TL (Channel modes) Tj T* ET
+Q
+Q
+q
+1 0 0 1 142.8 5 cm
+q
+.078431 .12549 .117647 rg
+BT 1 0 0 1 0 3.5 Tm /F1 10.5 Tf 14 TL (Selectable) Tj T* ET
+Q
+Q
+q
+1 J
+1 j
+.811765 .784314 .698039 RG
+.4 w
+n 0 172 m 496.8 172 l S
+n 0 120 m 496.8 120 l S
+n 0 96 m 496.8 96 l S
+n 0 72 m 496.8 72 l S
+n 0 48 m 496.8 48 l S
+n 0 24 m 496.8 24 l S
+n 0 0 m 496.8 0 l S
+Q
+Q
+Q
+q
+1 0 0 1 57.6 126.3 cm
+q
+.058824 .560784 .494118 rg
+BT 1 0 0 1 0 4 Tm /F2 16 Tf 20 TL (DIH operating law) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.6 90.1 cm
+q
+.078431 .12549 .117647 rg
+BT 1 0 0 1 0 20.2 Tm /F1 11 Tf 15.6 TL (Begin from Canon Reset or a purpose-matched preset. Compare at equal loudness, adjust one) Tj T* (system at a time, and judge the result in the full arrangement \227 not in solo alone.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.6 90.1 cm
+Q
+ 
+
+endstream
+endobj
+26 0 obj
+<<
+/Contents 27 0 R
+/MediaBox [ 0 0 612 792 ]
+/Resources <<
+/Font 28 0 R
+/ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+/Parent 2 0 R
+>>
+endobj
+27 0 obj
+<<
+/Filter [ /ASCII85Decode /FlateDecode ]
+/Length 845
+>>
+stream
+GasIegJ6NX'R]'ok,l#UVF`]!Mg4N@$Dd4oJNb%9/8L^,OmO]:eW91('CGu;Bqoh;1G`\+3((ha(4Tm'I&ZW"H\O(A[6[h="f`Y(XS,O;APo>j'p<$oQE(beeR%%$,?olHH'U#$c+KX-FitKB,":$ks6TO$`Si7X32I'edZU8FfDG<@Y#0TQ#Ep\lM_uQjDLn0T)Hl/T_k`3G0O*KY1ed(td@u2e:0?IF9PfZAJA#IPXcU:1<*R3G(V?I;JD=YE`HkA2=`WS#PET$QP/DhMc9YCT<?&;;>17>J-L?\S8m`US1CjBWA-4^d2V><k@#?ht/(p$R]qqYrR[.$c2N+`c$88mI:I@3YP3KR>.b&nB>EMG"/A\T7AGrG87S!=#oTgHja7Kp:U9d=PEt%mP>Wu8S-TIlUUjm7_qG8@;ClS%*W[>7kMOh-KHY7tff(Ara^hb]=cHc,a5=hBn#u61p'\749q?:faRN4h9XrJ"c\Il91.rW%!Xp:;DU$i3t*e2;#O,jZ6FBtY$.bY:MB@/Agf(@ZlX!sC_Xo0H[f4[)HJ9[Ap1o@H63tMK*+rN(iOte+rPi[%rLp^#g/FpnNPf7%fI2D?m-L0pRH$A#O;82Tt6)>*U.!ffV^QRC%OEtWBjTrNEAj5u+`q%4OF5]*)XA8#b^H4kCgkdb`@mECC_Io^9(JR9i1g2g4G9S:bcDilWHcLajRt)H&ieSg>Eudi[@3&kUSg31bGrRkl<3-<L[t<'Eg2fi]RK(Kpo6d(30%T;r2I)T&ejf?b.uc)LSPP[iY/bbrY:"5HGo7d?*?Y5:[UG&AXUO\0\*Z6>)<X<44aRj.Vf-;9r<Ha7dS9~>
+endstream
+endobj
+28 0 obj
+<<
+/F1 29 0 R
+/F2 30 0 R
+>>
+endobj
+29 0 obj
+<<
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+30 0 obj
+<<
+/BaseFont /Helvetica-Bold
+/Encoding /WinAnsiEncoding
+/Name /F2
+/Subtype /Type1
+/Type /Font
+>>
+endobj
 xref
-0 24
+0 31
 0000000000 65535 f 
 0000000015 00000 n 
-0000000054 00000 n 
-0000000148 00000 n 
-0000000197 00000 n 
-0000000450 00000 n 
-0000002077 00000 n 
-0000002128 00000 n 
-0000002235 00000 n 
-0000002347 00000 n 
-0000002424 00000 n 
-0000579988 00000 n 
-0000580179 00000 n 
-0000582514 00000 n 
-0000582705 00000 n 
-0000584545 00000 n 
-0000584736 00000 n 
-0000586843 00000 n 
-0000587034 00000 n 
-0000588379 00000 n 
-0000588571 00000 n 
-0000589160 00000 n 
-0000589204 00000 n 
-0000589312 00000 n 
+0000000119 00000 n 
+0000000220 00000 n 
+0000000286 00000 n 
+0000000540 00000 n 
+0000002167 00000 n 
+0000002218 00000 n 
+0000002325 00000 n 
+0000002437 00000 n 
+0000002514 00000 n 
+0000580078 00000 n 
+0000580269 00000 n 
+0000582604 00000 n 
+0000582795 00000 n 
+0000584635 00000 n 
+0000584826 00000 n 
+0000586933 00000 n 
+0000587124 00000 n 
+0000588469 00000 n 
+0000588661 00000 n 
+0000589250 00000 n 
+0000589294 00000 n 
+0000589402 00000 n 
+0000589515 00000 n 
+0000589537 00000 n 
+0000593516 00000 n 
+0000593708 00000 n 
+0000594645 00000 n 
+0000594689 00000 n 
+0000594797 00000 n 
 trailer
 <<
-/Size 24
+/Size 31
 /Root 3 0 R
 /Info 1 0 R
 >>
 startxref
-589425
+594910
 %%EOF
