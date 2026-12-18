@@ -16,6 +16,7 @@ endobj
 <<
 /Type /Catalog
 /Pages 2 0 R
+/Outlines 24 0 R
 >>
 endobj
 4 0 obj
@@ -167,7 +168,7 @@ endstream
 endobj
 17 0 obj
 <<
-/Contents 18 0 R
+/Contents 25 0 R
 /MediaBox [ 0 0 612 792 ]
 /Resources <<
 /Font 6 0 R
@@ -237,38 +238,302 @@ endobj
 /Type /Font
 >>
 endobj
+24 0 obj
+<<
+>>
+endobj
+25 0 obj
+<<
+/Length 5144
+>>
+stream
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+q
+BT /F1 9 Tf 10.8 TL ET
+.301961 .34902 .337255 rg
+BT 1 0 0 1 57.6 36 Tm (DIHWorld Audio  \267  Khepri User Manual  \267  v2.0.0) Tj T* ET
+BT 1 0 0 1 525.879 36 Tm (Page 5) Tj T* ET
+.721569 .52549 .176471 RG
+.8 w
+n 57.6 48.96 m 554.4 48.96 l S
+Q
+q
+1 0 0 1 57.6 718 cm
+q
+.058824 .560784 .494118 rg
+BT 1 0 0 1 0 4 Tm /F2 16 Tf 20 TL (DAW setup) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.6 489 cm
+q
+1 1 1 rg
+n 0 224 496.8 -38 re f*
+.956863 .945098 .901961 rg
+n 0 186 496.8 -38 re f*
+1 1 1 rg
+n 0 148 496.8 -24 re f*
+.956863 .945098 .901961 rg
+n 0 124 496.8 -24 re f*
+1 1 1 rg
+n 0 100 496.8 -24 re f*
+.956863 .945098 .901961 rg
+n 0 76 496.8 -38 re f*
+1 1 1 rg
+n 0 38 496.8 -38 re f*
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 6 205 cm
+q
+.078431 .12549 .117647 rg
+BT 1 0 0 1 0 3.5 Tm /F2 10.5 Tf 14 TL (Logic Pro) Tj T* ET
+Q
+Q
+q
+1 0 0 1 99.6 191 cm
+q
+.078431 .12549 .117647 rg
+BT 1 0 0 1 0 17.5 Tm /F1 10.5 Tf 14 TL -0.062885 Tw (Insert Audio Units ) Tj /F3 10.5 Tf 14 TL (\256) Tj /F1 10.5 Tf 14 TL ( DIHWorld Audio on the main signal.) Tj T* 0 Tw (No external sidechain is used.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 167 cm
+q
+.078431 .12549 .117647 rg
+BT 1 0 0 1 0 3.5 Tm /F2 10.5 Tf 14 TL (Pro Tools) Tj T* ET
+Q
+Q
+q
+1 0 0 1 99.6 153 cm
+q
+.078431 .12549 .117647 rg
+BT 1 0 0 1 0 17.5 Tm /F1 10.5 Tf 14 TL (Insert using a supported format on the main signal.) Tj T* (No external sidechain is used.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 129 cm
+q
+.078431 .12549 .117647 rg
+BT 1 0 0 1 0 3.5 Tm /F2 10.5 Tf 14 TL (Cubase) Tj T* ET
+Q
+Q
+q
+1 0 0 1 99.6 129 cm
+q
+.078431 .12549 .117647 rg
+BT 1 0 0 1 0 3.5 Tm /F1 10.5 Tf 14 TL (Insert the VST3 on the main signal; no external sidechain is used.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 105 cm
+q
+.078431 .12549 .117647 rg
+BT 1 0 0 1 0 3.5 Tm /F2 10.5 Tf 14 TL (Studio One) Tj T* ET
+Q
+Q
+q
+1 0 0 1 99.6 105 cm
+q
+.078431 .12549 .117647 rg
+BT 1 0 0 1 0 3.5 Tm /F1 10.5 Tf 14 TL (Insert the VST3 on the main signal; no external sidechain is used.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 81 cm
+q
+.078431 .12549 .117647 rg
+BT 1 0 0 1 0 3.5 Tm /F2 10.5 Tf 14 TL (Ableton Live) Tj T* ET
+Q
+Q
+q
+1 0 0 1 99.6 81 cm
+q
+.078431 .12549 .117647 rg
+BT 1 0 0 1 0 3.5 Tm /F1 10.5 Tf 14 TL (Insert the VST3 on the main signal; no external sidechain is used.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 57 cm
+q
+.078431 .12549 .117647 rg
+BT 1 0 0 1 0 3.5 Tm /F2 10.5 Tf 14 TL (Reaper) Tj T* ET
+Q
+Q
+q
+1 0 0 1 99.6 43 cm
+q
+.078431 .12549 .117647 rg
+BT 1 0 0 1 0 17.5 Tm /F1 10.5 Tf 14 TL (Insert the VST3 on the main signal.) Tj T* (No external sidechain is used.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 19 cm
+q
+.078431 .12549 .117647 rg
+BT 1 0 0 1 0 3.5 Tm /F2 10.5 Tf 14 TL (FL Studio) Tj T* ET
+Q
+Q
+q
+1 0 0 1 99.6 5 cm
+q
+.078431 .12549 .117647 rg
+BT 1 0 0 1 0 17.5 Tm /F1 10.5 Tf 14 TL (Load the VST3 on the main signal.) Tj T* (No external sidechain is used.) Tj T* ET
+Q
+Q
+q
+1 J
+1 j
+.811765 .784314 .698039 RG
+.4 w
+n 0 186 m 496.8 186 l S
+n 0 148 m 496.8 148 l S
+n 0 124 m 496.8 124 l S
+n 0 100 m 496.8 100 l S
+n 0 76 m 496.8 76 l S
+n 0 38 m 496.8 38 l S
+n 0 0 m 496.8 0 l S
+Q
+Q
+Q
+q
+1 0 0 1 57.6 489 cm
+Q
+q
+1 0 0 1 57.6 455 cm
+q
+.058824 .560784 .494118 rg
+BT 1 0 0 1 0 4 Tm /F2 16 Tf 20 TL (Troubleshooting) Tj T* ET
+Q
+Q
+q
+1 0 0 1 72 298 cm
+q
+1 1 1 rg
+n 0 152 468 -38 re f*
+.956863 .945098 .901961 rg
+n 0 114 468 -38 re f*
+1 1 1 rg
+n 0 76 468 -38 re f*
+.956863 .945098 .901961 rg
+n 0 38 468 -38 re f*
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 6 133 cm
+q
+.078431 .12549 .117647 rg
+BT 1 0 0 1 0 3.5 Tm /F2 10.5 Tf 14 TL (1) Tj T* ET
+Q
+Q
+q
+1 0 0 1 34.8 119 cm
+q
+.078431 .12549 .117647 rg
+BT 1 0 0 1 0 17.5 Tm /F1 10.5 Tf 14 TL (No sound: confirm the plug-in is enabled, the source reaches the insert, and Output is not) Tj T* (fully reduced.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 95 cm
+q
+.078431 .12549 .117647 rg
+BT 1 0 0 1 0 3.5 Tm /F2 10.5 Tf 14 TL (2) Tj T* ET
+Q
+Q
+q
+1 0 0 1 34.8 81 cm
+q
+.078431 .12549 .117647 rg
+BT 1 0 0 1 0 17.5 Tm /F1 10.5 Tf 14 TL (No audible change: reset, raise one primary control deliberately, and compare using) Tj T* (matched loudness.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 57 cm
+q
+.078431 .12549 .117647 rg
+BT 1 0 0 1 0 3.5 Tm /F2 10.5 Tf 14 TL (3) Tj T* ET
+Q
+Q
+q
+1 0 0 1 34.8 43 cm
+q
+.078431 .12549 .117647 rg
+BT 1 0 0 1 0 17.5 Tm /F1 10.5 Tf 14 TL -0.09825 Tw (Unexpected image or phase change: return width, channel mode, and dual-mono controls to) Tj T* 0 Tw (reset, then check mono.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 19 cm
+q
+.078431 .12549 .117647 rg
+BT 1 0 0 1 0 3.5 Tm /F2 10.5 Tf 14 TL (4) Tj T* ET
+Q
+Q
+q
+1 0 0 1 34.8 5 cm
+q
+.078431 .12549 .117647 rg
+BT 1 0 0 1 0 17.5 Tm /F1 10.5 Tf 14 TL (Session mismatch: confirm the current plug-in version and reload a current preset before) Tj T* (rebuilding the setting.) Tj T* ET
+Q
+Q
+q
+1 J
+1 j
+.811765 .784314 .698039 RG
+.4 w
+n 0 114 m 468 114 l S
+n 0 76 m 468 76 l S
+n 0 38 m 468 38 l S
+n 0 0 m 468 0 l S
+Q
+Q
+Q
+q
+1 0 0 1 57.6 288 cm
+Q
+q
+1 0 0 1 57.6 262 cm
+q
+BT 1 0 0 1 0 16.5 Tm -0.002941 Tw 13 TL /F2 9.5 Tf .301961 .34902 .337255 rg (Still need help?) Tj /F1 9.5 Tf ( Record the host, operating system, plug-in format, version, track type, preset, and exact result before) Tj T* 0 Tw (contacting support at dihworldaudio.com.) Tj T* ET
+Q
+Q
+ 
+
+endstream
+endobj
 xref
-0 24
+0 26
 0000000000 65535 f 
 0000000015 00000 n 
 0000000054 00000 n 
 0000000148 00000 n 
-0000000197 00000 n 
-0000000450 00000 n 
-0000002006 00000 n 
-0000002057 00000 n 
-0000002164 00000 n 
-0000002276 00000 n 
-0000002353 00000 n 
-0000662765 00000 n 
-0000662956 00000 n 
-0000665171 00000 n 
-0000665362 00000 n 
-0000667625 00000 n 
-0000667816 00000 n 
-0000669983 00000 n 
-0000670174 00000 n 
-0000672022 00000 n 
-0000672214 00000 n 
-0000672765 00000 n 
-0000672809 00000 n 
-0000672917 00000 n 
+0000000214 00000 n 
+0000000467 00000 n 
+0000002023 00000 n 
+0000002074 00000 n 
+0000002181 00000 n 
+0000002293 00000 n 
+0000002370 00000 n 
+0000662782 00000 n 
+0000662973 00000 n 
+0000665188 00000 n 
+0000665379 00000 n 
+0000667642 00000 n 
+0000667833 00000 n 
+0000670000 00000 n 
+0000670191 00000 n 
+0000672039 00000 n 
+0000672231 00000 n 
+0000672782 00000 n 
+0000672826 00000 n 
+0000672934 00000 n 
+0000673047 00000 n 
+0000673069 00000 n 
 trailer
 <<
-/Size 24
+/Size 26
 /Root 3 0 R
 /Info 1 0 R
 >>
 startxref
-673030
+678266
 %%EOF
