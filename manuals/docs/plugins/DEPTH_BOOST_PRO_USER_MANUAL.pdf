@@ -16,6 +16,7 @@ endobj
 <<
 /Type /Catalog
 /Pages 2 0 R
+/Outlines 30 0 R
 >>
 endobj
 4 0 obj
@@ -215,7 +216,7 @@ endstream
 endobj
 21 0 obj
 <<
-/Contents 22 0 R
+/Contents 31 0 R
 /MediaBox [ 0 0 612 792 ]
 /Resources <<
 /Font 6 0 R
@@ -309,44 +310,391 @@ endobj
 /Type /Font
 >>
 endobj
+30 0 obj
+<<
+>>
+endobj
+31 0 obj
+<<
+/Length 6433
+>>
+stream
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+q
+BT /F1 9 Tf 10.8 TL ET
+.301961 .34902 .337255 rg
+BT 1 0 0 1 57.6 36 Tm (DIHWorld Audio  \267  DEPTH_BOOST_PRO User Manual  \267  v2.0.0) Tj T* ET
+BT 1 0 0 1 525.879 36 Tm (Page 7) Tj T* ET
+.721569 .52549 .176471 RG
+.8 w
+n 57.6 48.96 m 554.4 48.96 l S
+Q
+q
+1 0 0 1 57.6 583 cm
+q
+.05098 .094118 .090196 rg
+n 0 155 496.8 -23 re f*
+1 1 1 rg
+n 0 132 496.8 -66 re f*
+.956863 .945098 .901961 rg
+n 0 66 496.8 -66 re f*
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 6 137 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 3 Tm /F2 10 Tf 13 TL (#) Tj T* ET
+Q
+Q
+q
+1 0 0 1 38.4 137 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 3 Tm /F2 10 Tf 13 TL (Preset) Tj T* ET
+Q
+Q
+q
+1 0 0 1 160.8 137 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 3 Tm /F2 10 Tf 13 TL (Purpose) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 113 cm
+q
+.078431 .12549 .117647 rg
+BT 1 0 0 1 0 3.5 Tm /F1 10.5 Tf 14 TL (40) Tj T* ET
+Q
+Q
+q
+1 0 0 1 38.4 99 cm
+q
+.078431 .12549 .117647 rg
+BT 1 0 0 1 0 17.5 Tm /F2 10.5 Tf 14 TL (MONO BASS FOCUS) Tj T* ([Dual Mono]) Tj T* ET
+Q
+Q
+q
+1 0 0 1 160.8 71 cm
+q
+.078431 .12549 .117647 rg
+BT 1 0 0 1 0 45.5 Tm /F1 10.5 Tf 14 TL (MONO BASS FOCUS [Dual Mono] \227 Minimal, mono-safe bass.) Tj T* (Extends low-end depth and weight while keeping the bass center) Tj T* (mono-compatible. Dual-mono variant: preserve independent left/right) Tj T* (decisions for asymmetric sources.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 47 cm
+q
+.078431 .12549 .117647 rg
+BT 1 0 0 1 0 3.5 Tm /F1 10.5 Tf 14 TL (41) Tj T* ET
+Q
+Q
+q
+1 0 0 1 38.4 33 cm
+q
+.078431 .12549 .117647 rg
+BT 1 0 0 1 0 17.5 Tm /F2 10.5 Tf 14 TL (FULL BUS DEPTH) Tj T* ([Dual Mono]) Tj T* ET
+Q
+Q
+q
+1 0 0 1 160.8 5 cm
+q
+.078431 .12549 .117647 rg
+BT 1 0 0 1 0 45.5 Tm /F1 10.5 Tf 14 TL (FULL BUS DEPTH [Dual Mono] \227 Maximum bus depth. Sets a) Tj T* (measured depth/gain relationship for moving the source in) Tj T* (front-to-back space. Dual-mono variant: preserve independent left/right) Tj T* (decisions for asymmetric sources.) Tj T* ET
+Q
+Q
+q
+1 J
+1 j
+.811765 .784314 .698039 RG
+.4 w
+n 0 132 m 496.8 132 l S
+n 0 132 m 496.8 132 l S
+n 0 66 m 496.8 66 l S
+n 0 0 m 496.8 0 l S
+Q
+Q
+Q
+q
+1 0 0 1 57.6 583 cm
+Q
+q
+1 0 0 1 57.6 549 cm
+q
+.058824 .560784 .494118 rg
+BT 1 0 0 1 0 4 Tm /F2 16 Tf 20 TL (Professional workflows) Tj T* ET
+Q
+Q
+q
+1 0 0 1 72 448 cm
+q
+1 1 1 rg
+n 0 96 468 -24 re f*
+.956863 .945098 .901961 rg
+n 0 72 468 -24 re f*
+1 1 1 rg
+n 0 48 468 -24 re f*
+.956863 .945098 .901961 rg
+n 0 24 468 -24 re f*
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 6 77 cm
+q
+.078431 .12549 .117647 rg
+BT 1 0 0 1 0 3.5 Tm /F2 10.5 Tf 14 TL (1) Tj T* ET
+Q
+Q
+q
+1 0 0 1 34.8 77 cm
+q
+.078431 .12549 .117647 rg
+BT 1 0 0 1 0 3.5 Tm /F1 10.5 Tf 14 TL (Insert DEPTH_BOOST_PRO at its recommended low end source position.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 53 cm
+q
+.078431 .12549 .117647 rg
+BT 1 0 0 1 0 3.5 Tm /F2 10.5 Tf 14 TL (2) Tj T* ET
+Q
+Q
+q
+1 0 0 1 34.8 53 cm
+q
+.078431 .12549 .117647 rg
+BT 1 0 0 1 0 3.5 Tm /F1 10.5 Tf 14 TL (Load Canon Reset or the closest factory preset and establish level-matched bypass.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 29 cm
+q
+.078431 .12549 .117647 rg
+BT 1 0 0 1 0 3.5 Tm /F2 10.5 Tf 14 TL (3) Tj T* ET
+Q
+Q
+q
+1 0 0 1 34.8 29 cm
+q
+.078431 .12549 .117647 rg
+BT 1 0 0 1 0 3.5 Tm /F1 10.5 Tf 14 TL (Use Input Trim, Gain Match, Spatial Depth to shape the result.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 5 cm
+q
+.078431 .12549 .117647 rg
+BT 1 0 0 1 0 3.5 Tm /F2 10.5 Tf 14 TL (4) Tj T* ET
+Q
+Q
+q
+1 0 0 1 34.8 5 cm
+q
+.078431 .12549 .117647 rg
+BT 1 0 0 1 0 3.5 Tm /F1 10.5 Tf 14 TL (Automate only after the static sound works in the full arrangement.) Tj T* ET
+Q
+Q
+q
+1 J
+1 j
+.811765 .784314 .698039 RG
+.4 w
+n 0 72 m 468 72 l S
+n 0 48 m 468 48 l S
+n 0 24 m 468 24 l S
+n 0 0 m 468 0 l S
+Q
+Q
+Q
+q
+1 0 0 1 57.6 448 cm
+Q
+q
+1 0 0 1 57.6 414 cm
+q
+.058824 .560784 .494118 rg
+BT 1 0 0 1 0 4 Tm /F2 16 Tf 20 TL (DAW setup) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.6 185 cm
+q
+1 1 1 rg
+n 0 224 496.8 -38 re f*
+.956863 .945098 .901961 rg
+n 0 186 496.8 -38 re f*
+1 1 1 rg
+n 0 148 496.8 -24 re f*
+.956863 .945098 .901961 rg
+n 0 124 496.8 -24 re f*
+1 1 1 rg
+n 0 100 496.8 -24 re f*
+.956863 .945098 .901961 rg
+n 0 76 496.8 -38 re f*
+1 1 1 rg
+n 0 38 496.8 -38 re f*
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 6 205 cm
+q
+.078431 .12549 .117647 rg
+BT 1 0 0 1 0 3.5 Tm /F2 10.5 Tf 14 TL (Logic Pro) Tj T* ET
+Q
+Q
+q
+1 0 0 1 99.6 191 cm
+q
+.078431 .12549 .117647 rg
+BT 1 0 0 1 0 17.5 Tm /F1 10.5 Tf 14 TL -0.062885 Tw (Insert Audio Units ) Tj /F3 10.5 Tf 14 TL (\256) Tj /F1 10.5 Tf 14 TL ( DIHWorld Audio on the main signal.) Tj T* 0 Tw (No external sidechain is used.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 167 cm
+q
+.078431 .12549 .117647 rg
+BT 1 0 0 1 0 3.5 Tm /F2 10.5 Tf 14 TL (Pro Tools) Tj T* ET
+Q
+Q
+q
+1 0 0 1 99.6 153 cm
+q
+.078431 .12549 .117647 rg
+BT 1 0 0 1 0 17.5 Tm /F1 10.5 Tf 14 TL (Insert using a supported format on the main signal.) Tj T* (No external sidechain is used.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 129 cm
+q
+.078431 .12549 .117647 rg
+BT 1 0 0 1 0 3.5 Tm /F2 10.5 Tf 14 TL (Cubase) Tj T* ET
+Q
+Q
+q
+1 0 0 1 99.6 129 cm
+q
+.078431 .12549 .117647 rg
+BT 1 0 0 1 0 3.5 Tm /F1 10.5 Tf 14 TL (Insert the VST3 on the main signal; no external sidechain is used.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 105 cm
+q
+.078431 .12549 .117647 rg
+BT 1 0 0 1 0 3.5 Tm /F2 10.5 Tf 14 TL (Studio One) Tj T* ET
+Q
+Q
+q
+1 0 0 1 99.6 105 cm
+q
+.078431 .12549 .117647 rg
+BT 1 0 0 1 0 3.5 Tm /F1 10.5 Tf 14 TL (Insert the VST3 on the main signal; no external sidechain is used.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 81 cm
+q
+.078431 .12549 .117647 rg
+BT 1 0 0 1 0 3.5 Tm /F2 10.5 Tf 14 TL (Ableton Live) Tj T* ET
+Q
+Q
+q
+1 0 0 1 99.6 81 cm
+q
+.078431 .12549 .117647 rg
+BT 1 0 0 1 0 3.5 Tm /F1 10.5 Tf 14 TL (Insert the VST3 on the main signal; no external sidechain is used.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 57 cm
+q
+.078431 .12549 .117647 rg
+BT 1 0 0 1 0 3.5 Tm /F2 10.5 Tf 14 TL (Reaper) Tj T* ET
+Q
+Q
+q
+1 0 0 1 99.6 43 cm
+q
+.078431 .12549 .117647 rg
+BT 1 0 0 1 0 17.5 Tm /F1 10.5 Tf 14 TL (Insert the VST3 on the main signal.) Tj T* (No external sidechain is used.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 19 cm
+q
+.078431 .12549 .117647 rg
+BT 1 0 0 1 0 3.5 Tm /F2 10.5 Tf 14 TL (FL Studio) Tj T* ET
+Q
+Q
+q
+1 0 0 1 99.6 5 cm
+q
+.078431 .12549 .117647 rg
+BT 1 0 0 1 0 17.5 Tm /F1 10.5 Tf 14 TL (Load the VST3 on the main signal.) Tj T* (No external sidechain is used.) Tj T* ET
+Q
+Q
+q
+1 J
+1 j
+.811765 .784314 .698039 RG
+.4 w
+n 0 186 m 496.8 186 l S
+n 0 148 m 496.8 148 l S
+n 0 124 m 496.8 124 l S
+n 0 100 m 496.8 100 l S
+n 0 76 m 496.8 76 l S
+n 0 38 m 496.8 38 l S
+n 0 0 m 496.8 0 l S
+Q
+Q
+Q
+q
+1 0 0 1 57.6 185 cm
+Q
+ 
+
+endstream
+endobj
 xref
-0 30
+0 32
 0000000000 65535 f 
 0000000015 00000 n 
 0000000054 00000 n 
 0000000169 00000 n 
-0000000218 00000 n 
-0000000471 00000 n 
-0000001995 00000 n 
-0000002046 00000 n 
-0000002153 00000 n 
-0000002265 00000 n 
-0000002342 00000 n 
-0000399334 00000 n 
-0000399525 00000 n 
-0000402002 00000 n 
-0000402193 00000 n 
-0000404223 00000 n 
-0000404414 00000 n 
-0000406427 00000 n 
-0000406618 00000 n 
-0000408490 00000 n 
-0000408681 00000 n 
-0000410534 00000 n 
-0000410725 00000 n 
-0000412863 00000 n 
-0000413054 00000 n 
-0000414282 00000 n 
-0000414474 00000 n 
-0000415296 00000 n 
-0000415340 00000 n 
-0000415448 00000 n 
+0000000235 00000 n 
+0000000488 00000 n 
+0000002012 00000 n 
+0000002063 00000 n 
+0000002170 00000 n 
+0000002282 00000 n 
+0000002359 00000 n 
+0000399351 00000 n 
+0000399542 00000 n 
+0000402019 00000 n 
+0000402210 00000 n 
+0000404240 00000 n 
+0000404431 00000 n 
+0000406444 00000 n 
+0000406635 00000 n 
+0000408507 00000 n 
+0000408698 00000 n 
+0000410551 00000 n 
+0000410742 00000 n 
+0000412880 00000 n 
+0000413071 00000 n 
+0000414299 00000 n 
+0000414491 00000 n 
+0000415313 00000 n 
+0000415357 00000 n 
+0000415465 00000 n 
+0000415578 00000 n 
+0000415600 00000 n 
 trailer
 <<
-/Size 30
+/Size 32
 /Root 3 0 R
 /Info 1 0 R
 >>
 startxref
-415561
+422086
 %%EOF
