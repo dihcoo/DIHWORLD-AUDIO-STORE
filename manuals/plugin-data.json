@@ -32,37 +32,37 @@
       {
         "id": "sourcearray",
         "name": "Source / Mic Array",
-        "type": "Factory"
+        "type": "Float"
       },
       {
         "id": "AG_AIR",
         "name": "Ag Air",
-        "type": "Factory"
+        "type": "Float"
       },
       {
         "id": "CU_BODY",
         "name": "Cu Body",
-        "type": "Factory"
+        "type": "Float"
       },
       {
         "id": "FE_GLUE",
         "name": "Fe Weight",
-        "type": "Factory"
+        "type": "Float"
       },
       {
         "id": "AU_DRIVE",
         "name": "Au Presence",
-        "type": "Factory"
+        "type": "Float"
       },
       {
         "id": "PT_AUTHORITY",
         "name": "Pt Authority",
-        "type": "Factory"
+        "type": "Float"
       },
       {
         "id": "NI_FOCUS",
         "name": "Ni Focus",
-        "type": "Factory"
+        "type": "Float"
       }
     ],
     "presets": [
@@ -889,6 +889,41 @@
         "id": "REF_FALLBACK",
         "name": "Reference Hold",
         "type": "Float"
+      },
+      {
+        "id": "SOL396",
+        "name": "Isolate 396 Hz",
+        "type": "Bool"
+      },
+      {
+        "id": "SOL417",
+        "name": "Isolate 417 Hz",
+        "type": "Bool"
+      },
+      {
+        "id": "SOL528",
+        "name": "Isolate 528 Hz",
+        "type": "Bool"
+      },
+      {
+        "id": "SOL639",
+        "name": "Isolate 639 Hz",
+        "type": "Bool"
+      },
+      {
+        "id": "SOL741",
+        "name": "Isolate 741 Hz",
+        "type": "Bool"
+      },
+      {
+        "id": "SOL852",
+        "name": "Isolate 852 Hz",
+        "type": "Bool"
+      },
+      {
+        "id": "SOL963",
+        "name": "Isolate 963 Hz",
+        "type": "Bool"
       }
     ],
     "presets": [
@@ -1841,6 +1876,11 @@
         "id": "MB3_RELEASE",
         "name": "High Release",
         "type": "Float"
+      },
+      {
+        "id": "DET_HP60",
+        "name": "Detector HP 60 Hz",
+        "type": "Bool"
       }
     ],
     "presets": [
@@ -2376,24 +2416,24 @@
       "source/monolith_bg.png"
     ],
     "presetDescriptions": {
-      "PHI IMPACT [Stereo]": "PHI IMPACT [Stereo] — Balanced impact start. Balanced impact and weight with a compact shape for adding physical hit without flattening the envelope. Factory recipe: Impact 38%, Weight 62%, Shape 38%. Stereo variant: keep the linked center intact and audition width in the full mix.",
-      "PHI IMPACT [Mono]": "PHI IMPACT [Mono] — Balanced impact start. Balanced impact and weight with a compact shape for adding physical hit without flattening the envelope. Factory recipe: Impact 38%, Weight 62%, Shape 38%. Mono variant: collapse the field and use it as a center-focused insert.",
-      "TRANSIENT STONE [Stereo]": "TRANSIENT STONE [Stereo] — Harder attack hit. Higher impact and weight with a tight shape turns the leading edge into a harder, more stable transient. Factory recipe: Impact 62%, Weight 62%, Shape 38%.",
-      "TRANSIENT STONE [Mono]": "TRANSIENT STONE [Mono] — Harder attack hit. Higher impact and weight with a tight shape turns the leading edge into a harder, more stable transient. Factory recipe: Impact 62%, Weight 62%, Shape 38%.",
-      "BODY WEIGHT [Stereo]": "BODY WEIGHT [Stereo] — Fuller sustained body. Maximum Weight with moderate Impact emphasizes sustained body for bass, kick, or a thin bus. Factory recipe: Impact 38%, Weight 100%, Shape 38%. Stereo variant: keep the linked center intact and audition width in the full mix.",
-      "BODY WEIGHT [Mono]": "BODY WEIGHT [Mono] — Fuller sustained body. Maximum Weight with moderate Impact emphasizes sustained body for bass, kick, or a thin bus. Factory recipe: Impact 38%, Weight 100%, Shape 38%. Mono variant: collapse the field and use it as a center-focused insert.",
-      "SHAPE IMPACT [Stereo]": "SHAPE IMPACT [Stereo] — Reshapes hit contour. Shape-forward impact changes the contour more than the mass; use it when the hit needs a different silhouette. Factory recipe: Impact 38%, Weight 62%, Shape 62%. Stereo variant: keep the linked center intact and audition width in the full mix.",
-      "SHAPE IMPACT [Mono]": "SHAPE IMPACT [Mono] — Reshapes hit contour. Shape-forward impact changes the contour more than the mass; use it when the hit needs a different silhouette. Factory recipe: Impact 38%, Weight 62%, Shape 62%. Mono variant: collapse the field and use it as a center-focused insert.",
-      "BUS CARVE [Stereo]": "BUS CARVE [Stereo] — Light bus carve. A lighter impact recipe for carving a bus pocket while keeping weight centered and musical. Factory recipe: Impact 24%, Weight 62%, Shape 38%. Stereo variant: keep the linked center intact and audition width in the full mix.",
-      "BUS CARVE [Mono]": "BUS CARVE [Mono] — Light bus carve. A lighter impact recipe for carving a bus pocket while keeping weight centered and musical. Factory recipe: Impact 24%, Weight 62%, Shape 38%. Mono variant: collapse the field and use it as a center-focused insert.",
-      "GATEWAY [Stereo]": "GATEWAY [Stereo] — Animated, driven hit. Higher impact and shape open a more animated transient gateway; audition it against the dry bus before stacking color. Factory recipe: Impact 62%, Weight 38%, Shape 62%. Stereo variant: keep the linked center intact and audition width in the full mix.",
-      "GATEWAY [Mono]": "GATEWAY [Mono] — Animated, driven hit. Higher impact and shape open a more animated transient gateway; audition it against the dry bus before stacking color. Factory recipe: Impact 62%, Weight 38%, Shape 62%. Mono variant: collapse the field and use it as a center-focused insert.",
-      "PHI IMPACT [Dual Mono]": "PHI IMPACT [Dual Mono] — Balanced impact start. Balanced impact and weight with a compact shape for adding physical hit without flattening the envelope. Factory recipe: Impact 38%, Weight 62%, Shape 38%. Dual-mono variant: preserve independent left/right decisions for asymmetric sources.",
-      "TRANSIENT STONE [Dual Mono]": "TRANSIENT STONE [Dual Mono] — Harder attack hit. Higher impact and weight with a tight shape turns the leading edge into a harder, more stable transient. Factory recipe: Impact 62%, Weight 62%, Shape 38%.",
-      "BODY WEIGHT [Dual Mono]": "BODY WEIGHT [Dual Mono] — Fuller sustained body. Maximum Weight with moderate Impact emphasizes sustained body for bass, kick, or a thin bus. Factory recipe: Impact 38%, Weight 100%, Shape 38%. Dual-mono variant: preserve independent left/right decisions for asymmetric sources.",
-      "SHAPE IMPACT [Dual Mono]": "SHAPE IMPACT [Dual Mono] — Reshapes hit contour. Shape-forward impact changes the contour more than the mass; use it when the hit needs a different silhouette. Factory recipe: Impact 38%, Weight 62%, Shape 62%. Dual-mono variant: preserve independent left/right decisions for asymmetric sources.",
-      "BUS CARVE [Dual Mono]": "BUS CARVE [Dual Mono] — Light bus carve. A lighter impact recipe for carving a bus pocket while keeping weight centered and musical. Factory recipe: Impact 24%, Weight 62%, Shape 38%. Dual-mono variant: preserve independent left/right decisions for asymmetric sources.",
-      "GATEWAY [Dual Mono]": "GATEWAY [Dual Mono] — Animated, driven hit. Higher impact and shape open a more animated transient gateway; audition it against the dry bus before stacking color. Factory recipe: Impact 62%, Weight 38%, Shape 62%. Dual-mono variant: preserve independent left/right decisions for asymmetric sources.",
+      "PHI IMPACT [Stereo]": "PHI IMPACT [Stereo] — Balanced impact start. Balanced impact and weight with a compact shape for adding physical hit without flattening the envelope. Factory recipe: Impact 38%, Weight 62%, Drive 38%. Stereo variant: keep the linked center intact and audition width in the full mix.",
+      "PHI IMPACT [Mono]": "PHI IMPACT [Mono] — Balanced impact start. Balanced impact and weight with a compact shape for adding physical hit without flattening the envelope. Factory recipe: Impact 38%, Weight 62%, Drive 38%. Mono variant: collapse the field and use it as a center-focused insert.",
+      "TRANSIENT STONE [Stereo]": "TRANSIENT STONE [Stereo] — Harder attack hit. Higher impact and weight with a tight shape turns the leading edge into a harder, more stable transient. Factory recipe: Impact 62%, Weight 62%, Drive 38%.",
+      "TRANSIENT STONE [Mono]": "TRANSIENT STONE [Mono] — Harder attack hit. Higher impact and weight with a tight shape turns the leading edge into a harder, more stable transient. Factory recipe: Impact 62%, Weight 62%, Drive 38%.",
+      "BODY WEIGHT [Stereo]": "BODY WEIGHT [Stereo] — Fuller sustained body. Maximum Weight with moderate Impact emphasizes sustained body for bass, kick, or a thin bus. Factory recipe: Impact 38%, Weight 100%, Drive 38%. Stereo variant: keep the linked center intact and audition width in the full mix.",
+      "BODY WEIGHT [Mono]": "BODY WEIGHT [Mono] — Fuller sustained body. Maximum Weight with moderate Impact emphasizes sustained body for bass, kick, or a thin bus. Factory recipe: Impact 38%, Weight 100%, Drive 38%. Mono variant: collapse the field and use it as a center-focused insert.",
+      "SHAPE IMPACT [Stereo]": "SHAPE IMPACT [Stereo] — Reshapes hit contour. Shape-forward impact changes the contour more than the mass; use it when the hit needs a different silhouette. Factory recipe: Impact 38%, Weight 62%, Drive 62%. Stereo variant: keep the linked center intact and audition width in the full mix.",
+      "SHAPE IMPACT [Mono]": "SHAPE IMPACT [Mono] — Reshapes hit contour. Shape-forward impact changes the contour more than the mass; use it when the hit needs a different silhouette. Factory recipe: Impact 38%, Weight 62%, Drive 62%. Mono variant: collapse the field and use it as a center-focused insert.",
+      "BUS CARVE [Stereo]": "BUS CARVE [Stereo] — Light bus carve. A lighter impact recipe for carving a bus pocket while keeping weight centered and musical. Factory recipe: Impact 24%, Weight 62%, Drive 38%. Stereo variant: keep the linked center intact and audition width in the full mix.",
+      "BUS CARVE [Mono]": "BUS CARVE [Mono] — Light bus carve. A lighter impact recipe for carving a bus pocket while keeping weight centered and musical. Factory recipe: Impact 24%, Weight 62%, Drive 38%. Mono variant: collapse the field and use it as a center-focused insert.",
+      "GATEWAY [Stereo]": "GATEWAY [Stereo] — Animated, driven hit. Higher impact and shape open a more animated transient gateway; audition it against the dry bus before stacking color. Factory recipe: Impact 62%, Weight 38%, Drive 62%. Stereo variant: keep the linked center intact and audition width in the full mix.",
+      "GATEWAY [Mono]": "GATEWAY [Mono] — Animated, driven hit. Higher impact and shape open a more animated transient gateway; audition it against the dry bus before stacking color. Factory recipe: Impact 62%, Weight 38%, Drive 62%. Mono variant: collapse the field and use it as a center-focused insert.",
+      "PHI IMPACT [Dual Mono]": "PHI IMPACT [Dual Mono] — Balanced impact start. Balanced impact and weight with a compact shape for adding physical hit without flattening the envelope. Factory recipe: Impact 38%, Weight 62%, Drive 38%. Dual-mono variant: preserve independent left/right decisions for asymmetric sources.",
+      "TRANSIENT STONE [Dual Mono]": "TRANSIENT STONE [Dual Mono] — Harder attack hit. Higher impact and weight with a tight shape turns the leading edge into a harder, more stable transient. Factory recipe: Impact 62%, Weight 62%, Drive 38%.",
+      "BODY WEIGHT [Dual Mono]": "BODY WEIGHT [Dual Mono] — Fuller sustained body. Maximum Weight with moderate Impact emphasizes sustained body for bass, kick, or a thin bus. Factory recipe: Impact 38%, Weight 100%, Drive 38%. Dual-mono variant: preserve independent left/right decisions for asymmetric sources.",
+      "SHAPE IMPACT [Dual Mono]": "SHAPE IMPACT [Dual Mono] — Reshapes hit contour. Shape-forward impact changes the contour more than the mass; use it when the hit needs a different silhouette. Factory recipe: Impact 38%, Weight 62%, Drive 62%. Dual-mono variant: preserve independent left/right decisions for asymmetric sources.",
+      "BUS CARVE [Dual Mono]": "BUS CARVE [Dual Mono] — Light bus carve. A lighter impact recipe for carving a bus pocket while keeping weight centered and musical. Factory recipe: Impact 24%, Weight 62%, Drive 38%. Dual-mono variant: preserve independent left/right decisions for asymmetric sources.",
+      "GATEWAY [Dual Mono]": "GATEWAY [Dual Mono] — Animated, driven hit. Higher impact and shape open a more animated transient gateway; audition it against the dry bus before stacking color. Factory recipe: Impact 62%, Weight 38%, Drive 62%. Dual-mono variant: preserve independent left/right decisions for asymmetric sources.",
       "KICK OPENS STONE [Stereo]": "KICK OPENS STONE [Stereo] — Kick-keyed stone duck.",
       "GENTLE STONE POCKET [Stereo]": "GENTLE STONE POCKET [Stereo] — Gentle keyed pocket."
     }
@@ -3842,17 +3882,17 @@
       {
         "id": "gainmatch",
         "name": "Gain Match",
-        "type": "Factory"
+        "type": "Float"
       },
       {
         "id": "moundgain",
         "name": "Mound Gain",
-        "type": "Factory"
+        "type": "Float"
       },
       {
         "id": "switchhitter",
         "name": "Switch Hitter",
-        "type": "Factory"
+        "type": "Bool"
       }
     ],
     "presets": [
@@ -8768,72 +8808,72 @@
       {
         "id": "volume",
         "name": "Volume",
-        "type": "Factory"
+        "type": "Float"
       },
       {
         "id": "drive",
         "name": "Drive",
-        "type": "Factory"
+        "type": "Float"
       },
       {
         "id": "maximizer",
         "name": "Maximizer",
-        "type": "Factory"
+        "type": "Float"
       },
       {
         "id": "depth",
         "name": "Depth",
-        "type": "Factory"
+        "type": "Float"
       },
       {
         "id": "clarity",
         "name": "Clarity",
-        "type": "Factory"
+        "type": "Float"
       },
       {
         "id": "mix",
         "name": "Mix",
-        "type": "Factory"
+        "type": "Float"
       },
       {
         "id": "gravity",
         "name": "Gravity",
-        "type": "Factory"
+        "type": "Float"
       },
       {
         "id": "pull",
         "name": "Pull",
-        "type": "Factory"
+        "type": "Float"
       },
       {
         "id": "collapse",
         "name": "Collapse",
-        "type": "Factory"
+        "type": "Float"
       },
       {
         "id": "return",
         "name": "Return",
-        "type": "Factory"
+        "type": "Float"
       },
       {
         "id": "eventBlend",
         "name": "Event Blend",
-        "type": "Factory"
+        "type": "Float"
       },
       {
         "id": "horizonBlend",
         "name": "Horizon Blend",
-        "type": "Factory"
+        "type": "Float"
       },
       {
         "id": "field",
         "name": "Field Of Life",
-        "type": "Factory"
+        "type": "Float"
       },
       {
         "id": "mode",
         "name": "Mode",
-        "type": "Factory"
+        "type": "Float"
       }
     ],
     "presets": [
@@ -9027,37 +9067,37 @@
       {
         "id": "foundation",
         "name": "Foundation",
-        "type": "Factory"
+        "type": "Float"
       },
       {
         "id": "architecture",
         "name": "Architecture",
-        "type": "Factory"
+        "type": "Float"
       },
       {
         "id": "dimension",
         "name": "Dimension",
-        "type": "Factory"
+        "type": "Float"
       },
       {
         "id": "finish",
         "name": "Finish",
-        "type": "Factory"
+        "type": "Float"
       },
       {
         "id": "tilt",
         "name": "Tonal Axis",
-        "type": "Factory"
+        "type": "Float"
       },
       {
         "id": "input",
         "name": "Input Trim",
-        "type": "Factory"
+        "type": "Float"
       },
       {
         "id": "output",
         "name": "Output Trim",
-        "type": "Factory"
+        "type": "Float"
       }
     ],
     "presets": [
