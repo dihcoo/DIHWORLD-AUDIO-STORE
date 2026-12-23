@@ -30,7 +30,7 @@ const sidechainIllustrations = {
 };
 
 const specialFlows = {
-  DIH_ROUTING_STUDIO: ["AUDIO IN", "PASS-THROUGH (UNCHANGED)", "AUDIO OUT", "TEN-MODULE ROUTING PLANNER (SEPARATE PAGE)", "YOUR SIDECHAIN MODULES"],
+  DIH_ROUTING_STUDIO: ["AUDIO IN", "PASS-THROUGH (UNCHANGED)", "AUDIO OUT", "ELEVEN-MODULE ROUTING PLANNER (SEPARATE PAGE)", "YOUR SIDECHAIN MODULES"],
   DIH_DRUM_MORPHER: ["MIDI / PAD TRIGGER", "SAMPLE · HYBRID · SYNTH ENGINE", "PAD ENVELOPE & MORPH", "SEQUENCER / PERFORMANCE", "DIH FIELD & GOVERNOR", "STEREO OUTPUT"],
   WPR: ["USER MIC INPUT", "PROXIMITY / POLAR FIELD", "RIBBON ELEMENT", "MECHANICAL PRESSURE / EXCURSION", "TRANSFORMER / IRON CORE", "PROTECTED OUTPUT"],
   TEHUTI: ["MAIN INPUT", "SIDECHAIN DETECTOR", "3-BAND SPLITTER", "ENVELOPE FOLLOWERS", "GAIN REDUCTION", "FLOWER ENGINE", "MIX", "OUTPUT"],
@@ -246,7 +246,7 @@ function renderChapter() {
     if (selected.demoUrl) { daws.length = 0; daws.push(["Logic Pro", "Insert DIH Routing Studio as an Audio Unit on any track (Mix → Search and Add Plug-in). The routing page opens in the plug-in window."], ["Any browser", "Open the workflow page directly. No plug-in is needed to read it."]); }
     chapterContent.innerHTML = chapterFrame("07", "DAW SETUP", "Routing in major hosts", `<div class="daw-grid">${daws.map(([daw, instruction]) => `<div><strong>${daw}</strong><p>${instruction}</p></div>`).join("")}</div>`);
   } else if (activeChapter === "documents" && selected.demoUrl) {
-    chapterContent.innerHTML = chapterFrame("08", "WORKFLOW PAGE", `${name} workflow`, `<p>The workflow page is the only document for ${name}. It opens in any browser and works offline once loaded.</p><div class="document-cards"><a class="primary" href="${selected.demoUrl}" target="_blank" rel="noopener"><span>HTML · ROUTING WORKFLOW</span><strong>Ten-Module Routing Studio</strong><p>Pick modules, choose Mode A, B or C, and follow the routing steps.</p><b>Open workflow page in new tab ↗</b></a></div>`);
+    chapterContent.innerHTML = chapterFrame("08", "WORKFLOW PAGE", `${name} workflow`, `<p>The workflow page is the only document for ${name}. It opens in any browser and works offline once loaded.</p><div class="document-cards"><a class="primary" href="${selected.demoUrl}" target="_blank" rel="noopener"><span>HTML · ROUTING WORKFLOW</span><strong>Eleven-Module Routing Studio</strong><p>Pick modules, choose Mode A, B or C, and follow the routing steps.</p><b>Open workflow page in new tab ↗</b></a></div>`);
   } else if (activeChapter === "documents") {
     const label = escapeHtml(familyLabel(selected.family));
     chapterContent.innerHTML = chapterFrame("08", "FAMILY DOCUMENTS", `${name} downloads`, `<p>The customer manual is the primary companion for ${name}. The technical manual preserves advanced implementation and support detail.</p><div class="document-cards"><a class="primary" href="${manualPath(selected, "USER")}" target="_blank" rel="noopener"><span>PDF · CUSTOMER MANUAL</span><strong>${name} User Manual</strong><p>Use cases, controls, signal flow, presets, and practical operation.</p><b>Open user manual in new tab ↗</b></a><a href="${manualPath(selected, "TECHNICAL")}" target="_blank" rel="noopener"><span>PDF · ADVANCED / SUPPORT</span><strong>${name} Technical Manual</strong><p>Engineering-facing behavior, implementation notes, and deeper reference.</p><b>Open technical manual in new tab ↗</b></a></div><div class="related-docs"><a href="docs/templates/42_PLUGIN_PLACEMENT_SCHEMATIC.pdf" target="_blank" rel="noopener">PDF · 42-plugin placement schematic ↗</a><a href="docs/guides/PLUGIN_CATEGORY_CHEAT_SHEET.pdf" target="_blank" rel="noopener">PDF · Plugin category cheat sheet ↗</a><a href="docs/guides/BETTER_BUS_MAP.pdf" target="_blank" rel="noopener">PDF · Better Bus map ↗</a></div>`);
@@ -276,7 +276,7 @@ familyFilter.addEventListener("change", () => {
   list.scrollTop = 0;
 });
 
-fetch("plugin-data.json?v=20261210-platinum-presets")
+fetch("plugin-data.json?v=20261223-eleven")
   .then((response) => {
     if (!response.ok) throw new Error(`HTTP ${response.status}`);
     return response.json();

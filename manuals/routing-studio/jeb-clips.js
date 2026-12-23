@@ -41,9 +41,9 @@ window.JEB_CLIPS={
   "file": "scenario.mp3",
   "hash": "1c32z6o"
  },
- "Ten plugin modules": {
+ "Eleven plugin modules": {
   "file": "modules.mp3",
-  "hash": "1hi07hw"
+  "hash": "y5j1ch"
  },
  "Signal flow diagram": {
   "file": "diagram.mp3",

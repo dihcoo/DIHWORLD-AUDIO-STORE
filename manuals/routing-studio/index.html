@@ -42,7 +42,7 @@ th{color:#edc67e}
 .tag.src{border-color:#7fb28f;color:#9ce2ba}.tag.host{border-color:#7ea6d6;color:#a9c7e6}.tag.pend{border-color:#c9a36a;color:#ffbf95}.tag.own{border-color:#d4b679;color:#f1d18c}
 svg{max-width:100%;height:auto;min-width:780px}#diagram{overflow:auto}
 details summary{cursor:pointer;color:#edc67e}
-@media(max-width:750px){.flow,.geb-stages{grid-template-columns:1fr}.geb{grid-template-columns:1fr}.geb-art{max-width:132px}.jeb-controls{align-items:stretch}.jeb-controls label{width:100%}.jeb-controls select,.jeb-controls input{max-width:none;width:100%}}
+@media(max-width:750px){label{max-width:100%}label select,label input{max-width:100%;min-width:0}.flow,.geb-stages{grid-template-columns:1fr}.geb{grid-template-columns:1fr}.geb-art{max-width:132px}.jeb-controls{align-items:stretch}.jeb-controls label{width:100%}.jeb-controls select,.jeb-controls input{max-width:none;width:100%}}
 @media print{button,input[type=file]{display:none}body{background:white;color:black}section{break-inside:avoid}h1,h2,h3,th,a{color:#5a3d00}p,small,.note,.geb-stage span{color:#222}details>*{display:block}.geb{background:white}.geb-stage{background:white}}
 </style>
 </head>
@@ -320,7 +320,8 @@ function validate(c){
  if(sharedMode&&!alt){if(c.feed.collectorOut==='noout')hostChecks.push('The detector aux is set to No Output: confirm in the current plugin that the Side Chain menu still delivers the key (a meter move or a key/no-key level change). This worked for ANUBIS on one Logic setup; check each plugin and build.');
   else hostChecks.push('The detector aux is audible: make sure the key is not doubling the source in the mix.');}
  if(active.some(p=>p.type==='capture'))hostChecks.push('Drum Morpher: MPC-to-METAMORPH capture was owner-confirmed in Logic; verify monitoring, silence, no-dry-doubling, and bounce/recall.');
- if(active.some(p=>p.type==='reference'))hostChecks.push('SILVER: keep the reference input analysis-only; compare matched reference-on/off renders before claiming behavior.');
+ if(active.some(p=>p.name==='SILVER'))hostChecks.push('SILVER: keep the reference input analysis-only; compare matched reference-on/off renders before claiming behavior.');
+  if(active.some(p=>p.name==='TRIPLER'))hostChecks.push('TRIPLER: keep the reference input analysis-only, and confirm in your host that Key and Reference respond to it.');
  if(active.some(p=>!['capture','reference'].includes(p.type)))hostChecks.push('Choosing "Side Chain: None" may not disconnect a key on plugin builds made before 20 Nov 2026 (see Known build notes). Remove the send or bypass the plugin to prove a no-key state.');
  if(active.some(p=>['ANUBIS','DrumKrushGlue','MARIANA','MONOLITH'].includes(p.name)))hostChecks.push('On mono tracks, check that the key is not heard in the right output or at half strength on builds before 20 Nov 2026.');
  return {errors,warnings,hostChecks,info};

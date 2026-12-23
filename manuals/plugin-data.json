@@ -9357,7 +9357,7 @@
     "sidechain": false,
     "imageRefs": [],
     "presetDescriptions": {
-      "Default": "Default — Pass-through. Audio is not changed; the window shows the ten-module routing planner."
+      "Default": "Default — Pass-through. Audio is not changed; the window shows the eleven-module routing planner."
     },
     "demoUrl": "routing-studio/index.html",
     "noVisual": true,
