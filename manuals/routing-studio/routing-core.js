@@ -5,7 +5,7 @@
   if (!registry) throw new Error('routing-core.js requires routing-registry.js');
 
   const goalLabels = Object.freeze({
-    'broadband-duck': 'Broadband attenuation', 'external-gate': 'Key-triggered gate', 'spectral-duck': 'Spectral attenuation',
+    'pitch-reference': 'Pitch reference', 'broadband-duck': 'Broadband attenuation', 'external-gate': 'Key-triggered gate', 'spectral-duck': 'Spectral attenuation',
     'reverb-tail-management': 'Reverb-tail management', 'reference-matching': 'Reference matching',
     'capture': 'Capture / instrument routing', 'rewrite': 'Rewrite / alternate processing', 'transient-control': 'Transient control',
     'drum-layer': 'Drum layer', 'bass-layer': 'Bass layer', 'impact-layer': 'Impact layer', 'instrument-routing': 'Instrument routing', 'wet-return-duck': 'Wet-return duck'

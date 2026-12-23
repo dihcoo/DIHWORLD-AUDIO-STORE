@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>DIH World Audio | Ten-Module Routing Studio v5</title>
+<title>DIH World Audio | Eleven-Module Routing Studio v6</title>
 <style>
 :root{color-scheme:dark}
 *{box-sizing:border-box}
@@ -33,6 +33,7 @@ th{color:#edc67e}
 .geb-stage{border:1px solid #607384;border-radius:8px;padding:9px;background:#101820}.geb-stage strong{display:block;color:#edc67e;font-size:12px;letter-spacing:.06em}.geb-stage span{color:#c6d0d7;font-size:12px;line-height:1.35;display:block;margin-top:4px}
 .geb details{margin-top:12px}.geb details p{margin:8px 0 0}
 .jeb-controls{display:flex;align-items:end;gap:8px;flex-wrap:wrap;margin-top:14px;padding-top:12px;border-top:1px solid #425362}.jeb-controls label{margin:0;font-size:12px}.jeb-controls input{width:155px}.jeb-controls select{max-width:220px}.jeb-controls button{margin:0}
+.jeb-welcome{margin:14px 0;padding:14px 16px;border-left:3px solid #edc67e;background:#101820;border-radius:0 8px 8px 0}.jeb-welcome p{margin:0;font-size:17px;line-height:1.55}.jeb-welcome button{margin:10px 0 0}
 .jeb-read{font-size:12px;padding:6px 9px;margin:8px 0 0}.jeb-listening{position:relative;outline:1px solid #edc67e;outline-offset:4px}.jeb-avatar{position:absolute;right:12px;top:12px;width:52px;height:52px;border:1px solid #edc67e;border-radius:50%;background:#17212a url('assets/geb/geb-routing-guide-v1.png') center/84px no-repeat;opacity:.72;box-shadow:0 3px 10px #0008;z-index:2}.jeb-avatar:focus-visible{outline:2px solid #fff;outline-offset:2px}
 .plugin-size{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin:8px 0;font-size:13px}.plugin-size[hidden]{display:none}.plugin-size button{padding:4px 10px}.jeb-hover{position:fixed;z-index:30;display:flex;flex-direction:row-reverse;align-items:center;gap:8px;pointer-events:none;opacity:0;transition:top .26s ease,right .26s ease,opacity .22s ease}.jeb-hover.on{opacity:.42}.jeb-hover button{pointer-events:auto}.jeb-hover .jeb-fly{width:46px;height:46px;border-radius:50%;border:1px solid #edc67e;background:#17212a url('assets/geb/geb-routing-guide-v1.png') center/72px no-repeat;padding:0;cursor:pointer;box-shadow:0 3px 10px #0007}.jeb-hover .jeb-ask{font-size:12px;padding:5px 9px;margin:0;opacity:0;transform:translateX(6px);transition:opacity .18s,transform .18s;white-space:nowrap}.jeb-hover:hover,.jeb-hover:focus-within{opacity:.97}.jeb-hover:hover .jeb-ask,.jeb-hover:focus-within .jeb-ask{opacity:1;transform:none}
 @media (prefers-reduced-motion:reduce){.jeb-hover,.jeb-hover .jeb-ask{transition:none}}
@@ -47,8 +48,8 @@ details summary{cursor:pointer;color:#edc67e}
 </head>
 <body>
 <p><a href="../index.html">← DIH World Audio manuals</a></p>
-<h1>DIH WORLD AUDIO · TEN-MODULE ROUTING STUDIO</h1>
-<p>Planning companion · Logic Pro / AU · offline · no direct DAW control · revision 26 November 2026 (v5). Static checks never mean "Logic verified"; the Mode C panel below separates what was measured in Logic 12.2 from what is still untested.</p>
+<h1>DIH WORLD AUDIO · ELEVEN-MODULE ROUTING STUDIO</h1>
+<p>Planning companion · Logic Pro / AU · offline · no direct DAW control · eleven-module revision (v6). Static checks never mean "Logic verified"; the Mode C panel below separates what was measured in Logic 12.2 from what is still untested.</p>
 <div id="pluginSize" class="plugin-size" hidden><span>Plug-in window size:</span><button type="button" data-size="compact">Compact</button><button type="button" data-size="standard">Standard</button><button type="button" data-size="wide">Wide</button><small>The window follows these sizes (760 to 1800 wide); shown only inside the DIH Routing Studio plug-in.</small></div>
 
 <section class="geb" id="geb-guide" aria-labelledby="geb-title" data-jeb-label="GEB routing-guide identity">
@@ -57,6 +58,7 @@ details summary{cursor:pointer;color:#edc67e}
 <h2 id="geb-title">GEB (Jeb) - Ducking and Sidechain Routing Guide</h2>
 <p class="geb-kicker">GEB / DIH World Audio / Ducking and Sidechain Routing Guide / Control - Route - Balance</p>
 <p>GEB is the visual identity for routing guidance only. It does not rename ANUBIS or any other DIH processor, and it does not change DSP, factory presets, parameter IDs, or plugin identifiers.</p>
+<div class="jeb-welcome"><p>I’m Jeb, your routing guide at DIHWorld Audio. Yes, I’m a goose, and geese know how to keep a line in order. I cover ducking and sidechain routing: the key, the target, the ducking, and the recovery. Choose a section, and I’ll read it to you. This page helps you plan. It isn’t connected to Logic, so check every route in your own session.</p><button type="button" id="jebWelcome">Play Jeb’s welcome</button></div>
 <div class="geb-stages" aria-label="GEB routing stages">
 <div class="geb-stage"><strong>1. KEY / TRIGGER</strong><span>The source signal that controls attenuation. It can travel on a detector-only bus.</span></div>
 <div class="geb-stage"><strong>2. TARGET</strong><span>The audible program or wet return being processed. It is not the key bus.</span></div>
@@ -66,11 +68,11 @@ details summary{cursor:pointer;color:#edc67e}
 <details><summary>GEB routing safeguards</summary><p>A No Output detector bus is never an audible return. A wet effect return needs an audible destination. In the alternate unity-collector route, the collector main output remains No Output while its documented downstream send feeds the audible return. Keep trigger, target, return, and master paths independent to prevent feedback or accidental doubled audio.</p></details>
 <div class="jeb-controls" aria-label="Jeb spoken-guide controls">
 <label>Section<select id="jebSection"><option value="geb-guide">GEB identity</option><option value="owner-chain">Original workflow: TEHUTI → ANUBIS</option><option value="routing-modes">Three routing modes (A, B, C)</option><option value="detector-feed">Detector feed (modes A and B)</option><option value="mode-c">Mode C collector: measured in Logic</option><option value="logic-setup">Logic setup and verification</option></select></label>
-<label>Voice<select id="jebVoice"><option value="">Natural voice (automatic)</option></select><small id="jebVoiceNote">Automatic picks the most natural English voice installed. For the best sound add a Premium or Enhanced voice in System Settings, Accessibility, Spoken Content.</small></label>
-<label>Speed <input id="jebRate" type="range" min="0.6" max="1.25" step="0.05" value="0.8"><output id="jebRateValue">0.80x</output></label>
+<label>Voice<select id="jebVoice"><option value="">Jeb (recorded)</option></select><small id="jebVoiceNote">Jeb is a recorded, AI-generated voice. If you change a section, or a recording can’t load, your browser’s voice reads it instead.</small></label>
+<label>Speed <input id="jebRate" type="range" min="0.6" max="1.25" step="0.05" value="1"><output id="jebRateValue">1.00x</output></label>
 <label class="jeb-follow"><input type="checkbox" id="jebFollow" checked> Jeb follows my cursor</label><button id="jebRead" type="button">Have Jeb read selected section</button><button id="jebPause" type="button">Pause</button><button id="jebResume" type="button">Resume</button><button id="jebStop" type="button">Stop</button>
 </div>
-<p id="jebStatus" class="note" aria-live="polite">Jeb uses your browser's available system voice. This control reads documentation; it has no connection to Logic meters or plug-in DSP.</p>
+<p id="jebStatus" class="note" aria-live="polite">Jeb reads this documentation aloud. He has no connection to Logic meters or plug-in DSP.</p>
 </div>
 </section>
 
@@ -161,8 +163,8 @@ details summary{cursor:pointer;color:#edc67e}
 <label>Wet send level (planning only)<select id="wetSend"><option value="user-set">Set in Logic by ear</option><option value="low">Low</option><option value="medium">Medium</option><option value="high">High</option></select></label>
 </section>
 
-<section data-jeb-label="Ten plugin modules">
-<h2>All ten plugin modules</h2>
+<section data-jeb-label="Eleven plugin modules">
+<h2>All eleven plugin modules</h2>
 <div class="scroll"><table><thead><tr><th>Plugin / behavior</th><th>Audio target</th><th>External feed</th><th>Enable</th></tr></thead><tbody id="processors"></tbody></table></div>
 <div id="validation" role="status"></div>
 </section>
@@ -188,7 +190,7 @@ details summary{cursor:pointer;color:#edc67e}
 </section>
 
 <section>
-<h2>Help: the ten modules and what is established</h2>
+<h2>Help: the eleven modules and what is established</h2>
 <div class="scroll"><table><thead><tr><th>Plugin</th><th>Behavior</th><th>Routing distinction</th><th>Status</th></tr></thead><tbody id="helptable"></tbody></table></div>
 <p class="note">Host tags cite bounded Logic 12.2 bounce tests made on 20 November. They establish only the named configuration, default/preset state, and source material; they are not an all-settings certification. See the current functional-evidence snapshot and remaining tests and the historical host-test log.</p>
 <details><summary>Known build notes (owner / internal, 20 Nov 2026)</summary><div id="notesbody"></div></details>
@@ -199,12 +201,13 @@ details summary{cursor:pointer;color:#edc67e}
 <label>Import JSON<input type="file" id="import" accept=".json,application/json"></label>
 </section>
 
-<script src="routing-registry.js"></script>
-<script src="routing-core.js"></script>
+<script src="jeb-clips.js?v=6"></script>
+<script src="routing-registry.js?v=6"></script>
+<script src="routing-core.js?v=6"></script>
 <script>
 'use strict';
-const FORMAT='DIH-ten-module-routing-v5';
-const OLD_FORMATS=['DIH-nine-plugin-routing-v4','DIH-nine-plugin-routing-v3','DIH-nine-plugin-routing-v2','DIH-nine-plugin-routing-v1','DIH-eight-plugin-routing-v1'];
+const FORMAT='DIH-eleven-module-routing-v6';
+const OLD_FORMATS=['DIH-ten-module-routing-v5','DIH-nine-plugin-routing-v4','DIH-nine-plugin-routing-v3','DIH-nine-plugin-routing-v2','DIH-nine-plugin-routing-v1','DIH-eight-plugin-routing-v1'];
 const WORKFLOWS=['chain','anubisonly','standard','wet','delay','altcollector','capture','reference'];
 /* kind: detector = key bus, collector = No Output collector aux, target = audible program bus, return = audible wet return */
 const BUS_ROLES=[['vocal','Narration / vocal key (detector)','detector',32],['kick','Kick detector','detector',33],['music','Music target','target',12],['drums','Drum target','target',14],['bass','Bass target','target',15],['impact','Impact target','target',16],['fx','FX target','target',9],['master','Master target','target',10],['capture','Capture feed','detector',34],['reference','Reference key','detector',35],['reverb','Audible reverb return','return',36],['delay','Audible delay return','return',37],['collector','Alternate collector bus','collector',38],['altdest','Alternate destination bus','return',39]];
@@ -233,12 +236,13 @@ const HELP={
 'SacredVerb':{behavior:'Reverb with a native Reverb Duck keyed from its own Side Chain (attenuates the wet reverb only, never the dry). Sits before ANUBIS when ANUBIS ducks the wet signal (Mode C).',distinct:'SacredVerb has two separate ducks: its own Reverb Duck and ANUBIS after it; they stack. Set Reverb Duck to 0.00 when ANUBIS should be the only duck.',status:[['src','source: native duck = −24 dB × Reverb Duck/100 × clamp(key envelope × 4) on the wet signal'],['host','Logic 12.2 DIH_7P bounce (20 Nov, SacredVerb 4.0.0, wet-only vs CHAIN_0): duck −5.23 dB mean during vocal activity, −0.82 dB in gaps'],['host','Logic 12.2 Mode C (21 Nov 2026): Reverb Duck 50 alone took about −2.4 to −5.2 dB off the wet return in phrases and stacked with ANUBIS (about −22 to −24 dB together); the reverb is not sample-reproducible between renders'],['pend','Reverb Duck alone at other settings, mono/stereo, other hosts; the shipped default 50.00 is a canon decision, not changed here'],['pend','independent review 22 Nov (Proving Ground flowchart, 0.25 s windows): bypass A carries the vocal at gain 2.007 (+6.05 dB) and B at 1.31x, so use CHAIN_0 as the dry reference; wet duck C minus B measured −4.14 dB mean (−11.05 worst) versus −5.23 dB here (windows differ); the studio lists 4.0.0 but the storefront lists 3.5.7, to be reconciled with a build hash']]},
 'LookOut':{behavior:'Transient key and broadband duck with independent Key and Duck switches.',distinct:'Test Key only, Duck only and Key + Duck separately.',status:[['src','source read: duck follows raw instantaneous key level and acts on whole output'],['host','Logic 12.2 default bounce: Duck on vs neither −1.66 dB mean, p10 −3.98 dB, min −5.93 dB'],['pend','Key-only and Key+Duck remain separate tests; judge high Duck Amount by ear'],['pend','independent review 22 Nov (Proving Ground flowchart, 0.25 s windows): Duck on vs neither mean −0.70 dB, p10 −2.63 dB, min −5.92 dB (the minimum matches the log); window length and key mask must be stated with any number']]},
 'SILVER':{behavior:'Reference-driven level matching with a two-channel reference sidechain.',distinct:'The reference is not a ducking detector and not an audible track.',status:[['src','source: two-channel reference follower, Ref Match 0..1'],['host','Logic 12.2: verified Reference control moved output; real-reference run swung −6.50 to +12.92 dB by 0.25 s window'],['pend','choose/refine smoothing by ear; this is level following, not ducking'],['pend','independent review 22 Nov (Proving Ground flowchart, 0.25 s windows): the −6.50 dB minimum reproduces but the +12.92 dB maximum is undefined without a stated window and silence floor']]},
-'NTRPL':{behavior:'Rewrite-layer duck (Interpol).',distinct:'The key attenuates the generated rewrite layer, not the whole main signal.',status:[['src','source: rewrite-layer duck and sidechain controls'],['host','Logic 12.2 default A/B/C bounce: key-on vs key-off −0.04 dB mean, min −0.52 dB; main path stayed near unity'],['pend','repeat with a production rewrite amount and listening'],['pend','independent review 22 Nov (Proving Ground flowchart, 0.25 s windows): A, B and C agree within 0.1 dB, so no layer is demonstrated and the layer-only reading above is unsupported until a layer-only render with a known stimulus confirms it']]}
+'NTRPL':{behavior:'Rewrite-layer duck (Interpol).',distinct:'The key attenuates the generated rewrite layer, not the whole main signal.',status:[['src','source: rewrite-layer duck and sidechain controls'],['host','Logic 12.2 default A/B/C bounce: key-on vs key-off −0.04 dB mean, min −0.52 dB; main path stayed near unity'],['pend','repeat with a production rewrite amount and listening'],['pend','independent review 22 Nov (Proving Ground flowchart, 0.25 s windows): A, B and C agree within 0.1 dB, so no layer is demonstrated and the layer-only reading above is unsupported until a layer-only render with a known stimulus confirms it']]},
+'TRIPLER':{behavior:'Reference-driven pitch target for the TRIPLER workflow.',distinct:'Reference input is analysis for pitch, not an audio-ducking detector. Routing is format- and build-specific.',status:[['src','current AU and VST3 builds declare an auxiliary reference input for Key and Reference'],['pend','verify reference routing and response in your host']]}
 };
 // Owner statement, 21 Nov 2026 (pre-launch): the plugins work as intended in the owner's own testing; some test bounces were lost; remaining audio proof is to be re-supplied or corrected later.
 // This is the owner's confirmation, not a Logic measurement made by this page or its author, and it is shown beside (never instead of) the source and host evidence above.
 const OWNER_NOTE='owner statement 21 Nov 2026 (pre-launch): works as intended in the owner\'s testing. Some test bounces were lost; the remaining audio proof will be re-supplied or corrected later. Not a measurement made by this page.';
-for(const n of Object.keys(HELP))HELP[n].status.push(['own',n==='TEHUTI'?OWNER_NOTE+' The Side Chain None gap offset above stays an open item.':OWNER_NOTE]);
+for(const n of Object.keys(HELP).filter(n=>n!=='TRIPLER'))HELP[n].status.push(['own',n==='TEHUTI'?OWNER_NOTE+' The Side Chain None gap offset above stays an open item.':OWNER_NOTE]);
 const NOTES=[
 'Chain order: the owner decision is TEHUTI before ANUBIS. That order was measured in Logic 12.2 with Bus 32: TEHUTI + ANUBIS was −5.41 dB active / −0.03 dB gaps relative to bypass in a single real-stem bounce. This does not validate every preset or level.',
 'The shared AU wrapper now accepts Logic\'s empty sidechain disconnect property-set: the installed TEHUTI direct probe returned 0 for NULL,0 callbacks and connections. In Logic, Side Chain None no longer behaved identically to Bus 32, but TEHUTI still showed an unexplained ≈−1.1 dB gap offset with None. To establish a neutral no-key comparison, remove the send or bypass the plugin. Since then the TEHUTI source gained a DC blocker on the key path (21 Nov) and that build is installed; the None re-test is pending.',
@@ -246,7 +250,7 @@ const NOTES=[
 'ANUBIS: duck depth now rises from the Threshold control over a window above it (before, Threshold had no effect in DUCK mode). Presets and their stored values are unchanged.',
 'Native DSP was changed on 20 Nov 2026 at the owner\'s request (TEHUTI, ANUBIS, MARIANA, MONOLITH, DrumKrushGlue and the shared AU wrapper). This package itself contains no native code.'
 ];
-const TEST_FIELDS=[['plugin','Plugin under test','sel:(not set),ANUBIS,TEHUTI,DrumKrushGlue,MARIANA,MONOLITH,Drum Morpher,LookOut,SILVER,NTRPL'],['build','Plugin build / version','text'],['au','AU version / format','text'],['logic','Logic version','text'],['rate','Sample rate / buffer','text'],['input','Input signal and detector material','text'],['sc','AU sidechain input exposed and responding','sel:unknown,yes,no'],['detmeter','Detector meter reading','text'],['outmeter','Output meter reading','text'],['bypass','Level: processor bypassed','text'],['active','Level: key active','text'],['gap','Level: key gap','text'],['bounce','Offline bounce matches playback','sel:unknown,yes,no'],['recall','Recall after save / reopen','sel:unknown,pass,fail'],['monostereo','Mono and stereo checked','sel:unknown,yes,no'],['collsend','Collector send delivers from a No Output aux','sel:unknown,yes,no'],['pre','Pre-fader collector send behavior','text'],['post','Post-fader collector send behavior','text'],['outcome','Outcome (measured, one line; never inferred from this page)','text']];
+const TEST_FIELDS=[['plugin','Plugin under test','sel:(not set),ANUBIS,TEHUTI,DrumKrushGlue,MARIANA,MONOLITH,Drum Morpher,SacredVerb,LookOut,SILVER,NTRPL,TRIPLER'],['build','Plugin build / version','text'],['au','AU version / format','text'],['logic','Logic version','text'],['rate','Sample rate / buffer','text'],['input','Input signal and detector material','text'],['sc','AU sidechain input exposed and responding','sel:unknown,yes,no'],['detmeter','Detector meter reading','text'],['outmeter','Output meter reading','text'],['bypass','Level: processor bypassed','text'],['active','Level: key active','text'],['gap','Level: key gap','text'],['bounce','Offline bounce matches playback','sel:unknown,yes,no'],['recall','Recall after save / reopen','sel:unknown,pass,fail'],['monostereo','Mono and stereo checked','sel:unknown,yes,no'],['collsend','Collector send delivers from a No Output aux','sel:unknown,yes,no'],['pre','Pre-fader collector send behavior','text'],['post','Post-fader collector send behavior','text'],['outcome','Outcome (measured, one line; never inferred from this page)','text']];
 
 const esc=x=>String(x).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 function defaultAlt(){return {source:'Track 1 (vocal / narration)',sourceOut:'mix',srcLevel:'unity',srcMode:'post',collOut:'noout',collFader:'unity',effect:'reverb',effectName:'',sendOn:'yes',retLevel:'unity',retMode:'postpan',retOut:'mix',detPlugin:'none',detSource:'detector',processor:'ANUBIS'}}
@@ -437,10 +441,10 @@ function stepsForConfig(c){const act=n=>c.plugins.some(p=>p.name===n&&p.enabled)
  return c.plugins.filter(p=>p.enabled).map(p=>({title:p.name,steps:stepsFor(p,c)}))}
 function normalizeImport(raw){const c=defaultConfig();
  if(!raw||typeof raw!=='object')throw Error('Unsupported profile');
- if(![FORMAT].concat(OLD_FORMATS).includes(raw.format)||!raw.buses||typeof raw.buses!=='object'||!Array.isArray(raw.plugins)||![8,9,10].includes(raw.plugins.length))throw Error('Unsupported profile');
+ if(![FORMAT].concat(OLD_FORMATS).includes(raw.format)||!raw.buses||typeof raw.buses!=='object'||!Array.isArray(raw.plugins)||![8,9,10,11].includes(raw.plugins.length))throw Error('Unsupported profile');
  for(const [id,,,def] of BUS_ROLES){const n=raw.buses[id]!==undefined?raw.buses[id]:(OPTIONAL_ROLES.includes(id)?def:null);if(!Number.isInteger(n)||n<1||n>256)throw Error('Invalid bus '+id);c.buses[id]=n}
  const T=new Set(BUS_ROLES.filter(r=>r[2]==='target'||r[2]==='return').map(r=>r[0]).concat(['capture','reference'])),S=new Set(['vocal','kick','music','drums','bass','impact','fx','reference','capture','none']);
- for(const p of c.plugins){const q=raw.plugins.find(x=>x&&x.name===p.name);if(!q){if(p.name==='NTRPL'||p.name==='SacredVerb'){p.enabled=false;continue}throw Error('Missing '+p.name)}
+ for(const p of c.plugins){const q=raw.plugins.find(x=>x&&x.name===p.name);if(!q){if(p.name==='NTRPL'||p.name==='SacredVerb'||(p.name==='TRIPLER'&&raw.format!==FORMAT)){p.enabled=false;continue}throw Error('Missing '+p.name)}
   if(q.type!==p.type||!T.has(q.target)||!S.has(q.source)||typeof q.enabled!=='boolean')throw Error('Invalid module '+p.name);p.target=q.target;p.source=q.source;p.enabled=q.enabled}
  c.workflow=WORKFLOWS.includes(raw.workflow)?raw.workflow:'standard';
  if(['user-set','low','medium','high'].includes(raw.wetSend))c.wetSend=raw.wetSend;
@@ -450,7 +454,7 @@ function normalizeImport(raw){const c=defaultConfig();
   if(typeof r.source==='string'&&r.source.length<80)A.source=r.source;if(typeof r.effectName==='string'&&r.effectName.length<80)A.effectName=r.effectName}
  if(raw.testRecord&&typeof raw.testRecord==='object'){for(const [k] of TEST_FIELDS)if(typeof raw.testRecord[k]==='string'&&raw.testRecord[k].length<200)c.testRecord[k]=raw.testRecord[k];if(typeof raw.testRecord.notes==='string'&&raw.testRecord.notes.length<400)c.testRecord.notes=raw.testRecord.notes}
  return c}
-function exportText(c){const L=['DIH WORLD AUDIO — TEN MODULE ROUTING (v5) — STATIC PLAN, NOT LOGIC VERIFIED','Workflow: '+c.workflow,'Enabled modules: '+(c.plugins.filter(p=>p.enabled).map(p=>p.name).join(', ')||'None'),'Mode C collector processor: '+c.alt.processor,'A No Output detector or collector aux works only if the plugin / separate send still receives the signal in Logic; audible targets and returns MUST output to the mix.'];
+function exportText(c){const L=['DIH WORLD AUDIO — ELEVEN MODULE ROUTING (v6) — STATIC PLAN, NOT LOGIC VERIFIED','Workflow: '+c.workflow,'Enabled modules: '+(c.plugins.filter(p=>p.enabled).map(p=>p.name).join(', ')||'None'),'Mode C collector processor: '+c.alt.processor,'A No Output detector or collector aux works only if the plugin / separate send still receives the signal in Logic; audible targets and returns MUST output to the mix.'];
  for(const g of stepsForConfig(c))L.push('\n'+g.title+'\n'+g.steps.map((x,i)=>(i+1)+'. '+x).join('\n'));
  if(c.workflow==='altcollector')L.push('\nMODE C MEASURED IN LOGIC PRO 12.2 (21 NOV 2026, ANUBIS route; see CLAUDE_MODEC_FULL_TESTS_20261121.md)','- Return off: bounce equals the dry source bit-exactly; return carries no dry signal.','- No Output collector delivers through Send 2; destination aux audible.','- Send 2 default is Post Pan and follows the collector fader; Pre Fader ignores it.','- ANUBIS (Side Chain = dry source, Duck ON, Range -19.8 dB): about -19.8 to -20.3 dB duck on the wet return, full depth within about 20 ms, recovery to about 0 dB in gaps of 0.5 s or more.','- Detector independent of Send 2 level, return mute and source main output; settings persist after reopen; realtime matches offline within 0.5 dB.','- SacredVerb Reverb Duck: set 0.00 (shipped default 50.00; default change pending next canon build).','- Not yet tested in Mode C: TEHUTI, LookOut, SILVER, mono, other effects, other Logic versions.');
  L.push('\nTEST CHECKLIST');for(const [t,k] of checklistFor(c))L.push('- '+t+' ['+k+']');
@@ -477,23 +481,41 @@ const jebRead=$('jebRead'),jebPause=$('jebPause'),jebResume=$('jebResume'),jebSt
 const jebAvatar=document.createElement('button');jebAvatar.type='button';jebAvatar.className='jeb-avatar';jebAvatar.title='Jeb is reading this section';jebAvatar.setAttribute&&jebAvatar.setAttribute('aria-label','Jeb guide avatar');
 let jebCurrent=null;
 function jebSetStatus(s){if(jebStatus)jebStatus.textContent=s}
-function jebText(section){const copy=section.cloneNode(true);copy.querySelectorAll&&copy.querySelectorAll('.jeb-controls,.jeb-read,.jeb-avatar,button,input,select,output').forEach(n=>n.remove());return (copy.innerText||copy.textContent||'').replace(/\s+/g,' ').trim()}
+function jebText(section){const copy=section.cloneNode(true);copy.querySelectorAll&&copy.querySelectorAll('.jeb-controls,.jeb-read,.jeb-avatar,.jeb-welcome,#jebStatus,button,input,select,output').forEach(n=>n.remove());return (copy.innerText||copy.textContent||'').replace(/\s+/g,' ').trim()}
 function jebMove(section,noScroll){if(!section)return;if(jebCurrent&&jebCurrent.classList)jebCurrent.classList.remove('jeb-listening');jebCurrent=section;if(section.classList)section.classList.add('jeb-listening');if(section.appendChild)section.appendChild(jebAvatar);if(!noScroll&&section.scrollIntoView)section.scrollIntoView({behavior:'smooth',block:'start'})}
 function jebChosenVoice(){const voices=window.speechSynthesis.getVoices(),name=jebVoice.value;if(name){const v=voices.find(x=>x.name===name);if(v)return v}return jebPickNaturalVoice(voices,typeof navigator!=='undefined'?navigator.language:'')}
-function jebPopulateVoices(){if(!JEB_AVAILABLE)return;let selected=jebVoice.value;try{if(!selected)selected=localStorage.getItem('jebVoice')||''}catch(e){}jebVoice.innerHTML='<option value="">Natural voice (automatic)</option>';window.speechSynthesis.getVoices().forEach(v=>{const o=document.createElement('option');o.value=v.name;o.textContent=v.name+(v.lang?' ('+v.lang+')':'');if(v.name===selected)o.selected=true;jebVoice.appendChild(o)});const auto=jebPickNaturalVoice(window.speechSynthesis.getVoices(),typeof navigator!=='undefined'?navigator.language:'');const note=$('jebVoiceNote');if(note&&auto&&!jebVoice.value)note.textContent='Automatic is using '+auto.name+'. For the best sound add a Premium or Enhanced voice in System Settings, Accessibility, Spoken Content.'}
-function jebSpeak(section,noScroll){if(!section)return;jebMove(section,noScroll);if(!JEB_AVAILABLE){jebSetStatus('Speech synthesis is unavailable in this browser. The routing guide remains readable on screen.');return}window.speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(jebText(section)),voice=jebChosenVoice();if(voice)u.voice=voice;u.rate=Number(jebRate.value)||0.8;u.onstart=()=>jebSetStatus('Jeb is reading: '+(section.dataset.jebLabel||'selected section')+'.');u.onend=()=>jebSetStatus('Jeb finished reading: '+(section.dataset.jebLabel||'selected section')+'.');u.onerror=()=>jebSetStatus('Jeb could not start speech in this browser.');window.speechSynthesis.speak(u)}
+function jebPopulateVoices(){if(!JEB_AVAILABLE)return;let selected=jebVoice.value;try{if(!selected)selected=localStorage.getItem('jebVoice')||''}catch(e){}jebVoice.innerHTML='<option value="">Jeb (recorded)</option>';window.speechSynthesis.getVoices().forEach(v=>{const o=document.createElement('option');o.value=v.name;o.textContent=v.name+(v.lang?' ('+v.lang+')':'');if(v.name===selected)o.selected=true;jebVoice.appendChild(o)});}
+// Jeb's recordings (jeb-clips.js + assets/jeb). Each recording is tied to a fingerprint of the words it reads: if the section on screen
+// no longer says the same thing (another workflow, bus number or edit), the browser voice reads the current words instead.
+const JEB_CLIPS=(typeof window!=='undefined'&&window.JEB_CLIPS)||{};
+function jebHash(t){let h=5381;for(let i=0;i<t.length;i++)h=((h*33)^t.charCodeAt(i))>>>0;return h.toString(36)}
+const jebAudio=typeof Audio!=='undefined'?new Audio():null;let jebMode='',jebName='',jebTurn=0;if(jebAudio)jebAudio.preload='none';
+// One soft goose call opens a reading session and one closes it: never during the words, never on pause or stop, and not again
+// for sections read within two minutes of each other. The welcome recording carries its own pair.
+let jebCalls={in:0,out:0,at:-1e9};
+function jebCall(which,then){const t=Date.now();if(t-jebCalls.at>120000)jebCalls={in:0,out:0,at:t};jebCalls.at=t;const c=JEB_CLIPS['quack-'+which];if(jebCalls[which]||!c||!jebAudio)return then();jebCalls[which]=1;
+ const turn=jebTurn;let done=false;const go=()=>{if(done||turn!==jebTurn)return;done=true;then()};jebAudio.onplaying=null;jebAudio.src='assets/jeb/'+c.file;jebAudio.playbackRate=jebAudio.defaultPlaybackRate=1;jebAudio.onended=go;jebAudio.onerror=go;const p=jebAudio.play();if(p)p.catch(e=>{if(!e||e.name!=='AbortError')go()})}
+function jebHush(){jebTurn++;if(jebAudio)jebAudio.pause();if(JEB_AVAILABLE)window.speechSynthesis.cancel();jebMode=''}
+function jebPlayClip(file,name,onFail,calls){jebHush();const turn=jebTurn;let failed=false;const fail=e=>{if(failed||turn!==jebTurn||(e&&e.name==='AbortError'))return;failed=true;jebMode='';onFail()};
+ jebMode='clip';jebName=name;const read=()=>{jebAudio.src='assets/jeb/'+file;jebAudio.playbackRate=jebAudio.defaultPlaybackRate=Number(jebRate.value)||1;jebAudio.onplaying=()=>{if(turn===jebTurn)jebSetStatus('Jeb is reading: '+name+'.')};jebAudio.onended=()=>{if(turn!==jebTurn)return;jebSetStatus('Jeb finished reading: '+name+'.');if(calls){jebCalls.at=Date.now();jebCall('out',()=>{jebMode=''})}else{jebCalls={in:1,out:1,at:Date.now()};jebMode=''}};jebAudio.onerror=fail;const p=jebAudio.play();if(p)p.catch(fail)};
+ if(calls)jebCall('in',read);else{jebCalls={in:1,out:0,at:Date.now()};read()}}
+function jebSpeak(section,noScroll){if(!section)return;jebMove(section,noScroll);const name=section.dataset.jebLabel||'selected section',c=JEB_CLIPS[name];
+ if(jebAudio&&c&&!jebVoice.value&&c.hash===jebHash(jebText(section)))jebPlayClip(c.file,name,()=>jebBrowserSpeak(section),true);else{jebHush();jebBrowserSpeak(section)}}
+function jebBrowserSpeak(section){jebMode='browser';if(!JEB_AVAILABLE){jebSetStatus('Speech synthesis is unavailable in this browser. The routing guide remains readable on screen.');return}window.speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(jebText(section)),voice=jebChosenVoice();if(voice)u.voice=voice;u.rate=0.8*(Number(jebRate.value)||1);u.onstart=()=>jebSetStatus('Your browser’s voice is reading: '+(section.dataset.jebLabel||'selected section')+'.');u.onend=()=>jebSetStatus('Jeb finished reading: '+(section.dataset.jebLabel||'selected section')+'.');u.onerror=e=>{if(e&&/cancel|interrupt/.test(e.error||''))return;jebSetStatus('Jeb could not start speech in this browser. The guide remains readable on screen.')};window.speechSynthesis.speak(u)}
 if(jebVoice){jebVoice.addEventListener('change',()=>{try{localStorage.setItem('jebVoice',jebVoice.value)}catch(e){}})}
-if(jebRate){jebRate.addEventListener('input',()=>{jebRateValue.textContent=Number(jebRate.value).toFixed(2)+'x'})}
+if(jebRate){jebRate.addEventListener('input',()=>{jebRateValue.textContent=Number(jebRate.value).toFixed(2)+'x';if(jebAudio)jebAudio.playbackRate=Number(jebRate.value)||1})}
 if(jebRead)jebRead.addEventListener('click',()=>jebSpeak($(jebSection.value)));
-if(jebPause)jebPause.addEventListener('click',()=>{if(JEB_AVAILABLE){window.speechSynthesis.pause();jebSetStatus('Jeb is paused.')}});
-if(jebResume)jebResume.addEventListener('click',()=>{if(JEB_AVAILABLE){window.speechSynthesis.resume();jebSetStatus('Jeb resumed.')}});
-if(jebStop)jebStop.addEventListener('click',()=>{if(JEB_AVAILABLE){window.speechSynthesis.cancel();jebSetStatus('Jeb stopped.')}});
-if(JEB_AVAILABLE){jebPopulateVoices();window.speechSynthesis.onvoiceschanged=jebPopulateVoices}else{jebSetStatus('Speech synthesis is unavailable in this browser. The routing guide remains readable on screen.')}
+if(jebPause)jebPause.addEventListener('click',()=>{if(jebMode==='clip')jebAudio.pause();else if(jebMode==='browser'&&JEB_AVAILABLE)window.speechSynthesis.pause();else return;jebSetStatus('Jeb is paused.')});
+if(jebResume)jebResume.addEventListener('click',()=>{if(jebMode==='clip'){const p=jebAudio.play();if(p)p.catch(()=>{})}else if(jebMode==='browser'&&JEB_AVAILABLE)window.speechSynthesis.resume();else return;jebSetStatus('Jeb resumed.')});
+if(jebStop)jebStop.addEventListener('click',()=>{jebHush();jebSetStatus('Jeb stopped.')});
+if(JEB_AVAILABLE){jebPopulateVoices();window.speechSynthesis.onvoiceschanged=jebPopulateVoices}
+if($('jebWelcome'))$('jebWelcome').addEventListener('click',()=>{if(jebAudio&&JEB_CLIPS.welcome)jebPlayClip(JEB_CLIPS.welcome.file,'welcome',()=>jebWelcomeFallback());else jebWelcomeFallback()});
+function jebWelcomeFallback(){if(!JEB_AVAILABLE){jebSetStatus('The audio didn’t load, but you can read Jeb’s welcome above.');return}jebHush();jebMode='browser';const u=new SpeechSynthesisUtterance(document.querySelector('.jeb-welcome p').textContent),v=jebChosenVoice();if(v)u.voice=v;u.rate=0.8*(Number(jebRate.value)||1);u.onstart=()=>jebSetStatus('Your browser’s voice is reading: welcome.');u.onend=()=>jebSetStatus('Jeb finished reading: welcome.');u.onerror=()=>jebSetStatus('The audio didn’t load, but you can read Jeb’s welcome above.');window.speechSynthesis.speak(u)}
 document.querySelectorAll('section[data-jeb-label]').forEach(section=>{const b=document.createElement('button');b.type='button';b.className='jeb-read';b.textContent='Have Jeb read this section';b.addEventListener('click',()=>jebSpeak(section));section.appendChild(b)});
 // Inside the DIH Routing Studio plug-in (WKWebView with the dihResize message handler) the host window cannot be dragged larger, so the page asks the plug-in to resize its own view.
 try{const mh=window.webkit&&window.webkit.messageHandlers&&window.webkit.messageHandlers.dihResize,bar=$('pluginSize');if(mh&&bar){bar.hidden=false;bar.querySelectorAll('button[data-size]').forEach(b=>b.addEventListener('click',()=>{const z=PLUGIN_SIZES[b.dataset.size];if(z)mh.postMessage({w:z[0],h:z[1]})}))}}catch(e){}
 // Floating Jeb: a transparent Jeb glides to whichever section the cursor is over and offers "Have Jeb read this". It never speaks by itself; a click asks it to.
-try{if(JEB_AVAILABLE&&typeof document.addEventListener==='function'&&typeof window.matchMedia==='function'){
+try{if((JEB_AVAILABLE||jebAudio)&&typeof document.addEventListener==='function'&&typeof window.matchMedia==='function'){
  const hover=document.createElement('div');hover.className='jeb-hover';const fly=document.createElement('button');fly.type='button';fly.className='jeb-fly';fly.setAttribute('aria-label','Have Jeb read this section');const ask=document.createElement('button');ask.type='button';ask.className='jeb-ask';ask.textContent='Have Jeb read this';hover.appendChild(fly);hover.appendChild(ask);document.body.appendChild(hover);
  const box=$('jebFollow');try{if(box&&localStorage.getItem('jebFollow')==='off')box.checked=false}catch(e){}
  if(box)box.addEventListener('change',()=>{try{localStorage.setItem('jebFollow',box.checked?'on':'off')}catch(e){}if(!box.checked)hover.classList.remove('on')});
@@ -530,8 +552,8 @@ function render(){const c=getConfig(),r=validate(c);let h='';
  $('verification').innerHTML=verification(c).map(x=>'<li>'+esc(x)+'</li>').join('')+'<li><strong>Checklist for this workflow:</strong><ul>'+checklistFor(c).map(([t,k])=>'<li>'+esc(t)+' <small>['+esc(k)+']</small></li>').join('')+'</ul></li>';
  return {c,r}}
 function download(name,content,mime){const url=URL.createObjectURL(new Blob([content],{type:mime})),a=document.createElement('a');a.href=url;a.download=name;document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),1000)}
-$('json').onclick=()=>{const {c,r}=render();if(!r.errors.length)download('DIH_Ten_Module_Routing_v5.json',JSON.stringify(c,null,2),'application/json')};
-$('txt').onclick=()=>{const {c,r}=render();if(!r.errors.length)download('DIH_Ten_Module_Logic_Routing_v5.txt',exportText(c),'text/plain')};
+$('json').onclick=()=>{const {c,r}=render();if(!r.errors.length)download('DIH_Eleven_Module_Routing_v6.json',JSON.stringify(c,null,2),'application/json')};
+$('txt').onclick=()=>{const {c,r}=render();if(!r.errors.length)download('DIH_Eleven_Module_Logic_Routing_v6.txt',exportText(c),'text/plain')};
 $('print').onclick=()=>window.print();
 $('import').onchange=async e=>{try{const f=e.target.files[0];if(!f||f.size>100000)throw Error('Invalid file');setConfig(normalizeImport(JSON.parse(await f.text())));render()}catch(ex){$('validation').innerHTML='<p class="bad">Import rejected: '+esc(ex.message)+'</p>'}finally{e.target.value=''}};
 $('workflow').addEventListener('change',()=>{const c=getConfig();c.workflow=$('workflow').value;setConfig(c);render()});

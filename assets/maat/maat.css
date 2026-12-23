@@ -1,0 +1,40 @@
+/* Ma'at voice guide. All rules are scoped to .maat so nothing else on the site changes. */
+.maat,.maat *{box-sizing:border-box}
+.maat{--mg:#e6b95d;--mc:#50dfd4;--mk:#0b0f0d;--mt:#f4ead2;--mm:#b9b3a5;font-family:"Helvetica Neue",Helvetica,Arial,sans-serif;line-height:1.5}
+.maat [hidden]{display:none!important}
+.maat button,.maat input{font:inherit}
+.maat-open{position:fixed;right:18px;bottom:18px;z-index:2147482000;display:flex;align-items:center;gap:10px;min-height:52px;padding:8px 18px 8px 10px;border:1px solid var(--mg);border-radius:999px;background:var(--mk);color:var(--mt);font-weight:700;font-size:16px;cursor:pointer;box-shadow:0 10px 30px rgba(0,0,0,.35)}
+.maat-mark{width:36px;height:36px;flex:none;display:grid;place-items:center;border-radius:50%;background:#1a1f19;color:var(--mg)}
+.maat-mark svg{width:22px;height:22px}
+.maat-panel{position:fixed;right:18px;bottom:18px;z-index:2147482001;width:min(390px,calc(100vw - 24px));max-height:min(640px,calc(100dvh - 36px));display:flex;flex-direction:column;border:1px solid rgba(230,185,93,.55);border-radius:18px;background:var(--mk);color:var(--mt);box-shadow:0 24px 70px rgba(0,0,0,.5);overflow:hidden}
+.maat-head{display:flex;align-items:center;gap:12px;padding:14px 14px 12px 16px;border-bottom:1px solid rgba(230,185,93,.25)}
+.maat-head strong{display:block;font-size:19px;line-height:1.2;color:var(--mt)}
+.maat-head small{display:block;font-size:13px;color:var(--mm)}
+.maat-x{margin-left:auto;width:44px;height:44px;border:0;border-radius:50%;background:transparent;color:var(--mt);font-size:24px!important;line-height:1;cursor:pointer}
+.maat-body{padding:16px;overflow:auto;overscroll-behavior:contain}
+.maat-title{margin:0 0 6px;font-size:14px;font-weight:700;color:var(--mg)}
+.maat-text{margin:0;font-size:16px;color:var(--mt)}
+.maat-bar{height:4px;margin:14px 0;border-radius:4px;background:#2a302a;overflow:hidden}
+.maat-bar i{display:block;height:100%;width:0;background:var(--mc)}
+.maat-ctl{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.maat-btn,.maat-link{min-height:44px;padding:9px 16px;display:inline-flex;align-items:center;border-radius:999px;border:1px solid rgba(230,185,93,.5);background:transparent;color:var(--mt)!important;font-size:15px!important;font-weight:600;text-decoration:none;cursor:pointer}
+.maat-btn.main{background:var(--mg);border-color:var(--mg);color:#14110a!important}
+.maat-note{margin:10px 0 0;font-size:14px;color:var(--mm)}
+.maat-chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px;padding-top:16px;border-top:1px solid rgba(230,185,93,.2)}
+.maat-chips button{min-height:40px;padding:7px 13px;border:1px solid #3b433b;border-radius:999px;background:#151a16;color:var(--mt);font-size:14px;cursor:pointer}
+.maat-ask{display:flex;gap:8px;padding:12px;border-top:1px solid rgba(230,185,93,.25)}
+.maat-ask input{flex:1;min-width:0;min-height:46px;padding:0 14px;border:1px solid #475047;border-radius:999px;background:#141914;color:var(--mt);font-size:16px}
+.maat-ask input::placeholder{color:#a8a396}
+.maat-hear{min-height:44px;margin:14px 0 0;padding:8px 16px 8px 12px;display:inline-flex;align-items:center;gap:8px;border:1px solid #a98233;border-radius:999px;background:#0b0f0d;color:#f4ead2;font-size:15px!important;font-weight:600;cursor:pointer}
+.maat-hear svg{width:18px;height:18px;color:#e6b95d}
+.maat button:hover,.maat-link:hover{border-color:var(--mc,#50dfd4)}
+.maat button:focus-visible,.maat input:focus-visible,.maat a:focus-visible{outline:3px solid #50dfd4;outline-offset:2px}
+.maat-welcome{display:flex;gap:26px;align-items:flex-start;padding:38px clamp(20px,6vw,88px);background:#0b0f0d;border-block:1px solid rgba(230,185,93,.35);color:var(--mt)}
+.maat-welcome>.maat-mark{width:76px;height:76px;border:1px solid var(--mg)}
+.maat-welcome>.maat-mark svg{width:42px;height:42px}
+.maat-wcopy{max-width:760px;min-width:0}
+.maat-wtitle{margin:0 0 8px;font-size:28px;line-height:1.2;color:var(--mg)}
+.maat-welcome .maat-text{font-size:19px;line-height:1.6}
+.maat-small{margin:12px 0 0;font-size:14px;color:var(--mm)}
+@media(max-width:560px){.maat-welcome{gap:14px;padding:28px 18px}.maat-welcome>.maat-mark{width:48px;height:48px}.maat-welcome>.maat-mark svg{width:28px;height:28px}.maat-welcome .maat-text{font-size:17px}.maat-panel{right:12px;bottom:12px;max-height:76dvh}.maat-open{right:12px;bottom:12px}}
+@media print{.maat{display:none!important}}
