@@ -1,7 +1,7 @@
 /* Which recording Ma'at reads for each section. clip = assets/maat/audio/<clip>.mp3
    hash = fingerprint of the words on the home page when the reading was recorded; if a section changes, its shorter fallback clip plays instead. */
 window.MAAT_READ = {
- "v": "20261223d",
+ "v": "20261224a",
  "home": [
   {
    "clip": "home-hero",
@@ -444,6 +444,255 @@ window.MAAT_READ = {
    "clip": "s-dj-preset-catalog-prep",
    "sel": "#prep",
    "label": "DJ Prep / Insert or Stem"
+  }
+ ],
+ "sheet-vocal-production-chains": [
+  {
+   "clip": "s-vocal-production-chains-intro",
+   "sel": "#intro",
+   "label": "Vocal Production Core"
+  },
+  {
+   "clip": "s-vocal-production-chains-lead",
+   "sel": "#lead",
+   "label": "Modern Lead Vocal"
+  },
+  {
+   "clip": "s-vocal-production-chains-double",
+   "sel": "#double",
+   "label": "Double and Ad-Lib Field"
+  },
+  {
+   "clip": "s-vocal-production-chains-throw",
+   "sel": "#throw",
+   "label": "Ducking Throw Return"
+  },
+  {
+   "clip": "s-before",
+   "sel": "#before",
+   "label": "Before you commit"
+  }
+ ],
+ "sheet-producer-beat-chains": [
+  {
+   "clip": "s-producer-beat-chains-intro",
+   "sel": "#intro",
+   "label": "Producer Beat Core"
+  },
+  {
+   "clip": "s-producer-beat-chains-beat",
+   "sel": "#beat",
+   "label": "Beat Foundation"
+  },
+  {
+   "clip": "s-producer-beat-chains-punch",
+   "sel": "#punch",
+   "label": "Punch Without Crowding"
+  },
+  {
+   "clip": "s-producer-beat-chains-print",
+   "sel": "#print",
+   "label": "Producer Print Check"
+  },
+  {
+   "clip": "s-before",
+   "sel": "#before",
+   "label": "Before you commit"
+  }
+ ],
+ "sheet-mix-master-chains": [
+  {
+   "clip": "s-mix-master-chains-intro",
+   "sel": "#intro",
+   "label": "Mix and Master Core"
+  },
+  {
+   "clip": "s-mix-master-chains-mixbus",
+   "sel": "#mixbus",
+   "label": "Mix Bus Translation"
+  },
+  {
+   "clip": "s-mix-master-chains-safety",
+   "sel": "#safety",
+   "label": "Master Revision Safety"
+  },
+  {
+   "clip": "s-mix-master-chains-lowend",
+   "sel": "#lowend",
+   "label": "Low-End A/B"
+  },
+  {
+   "clip": "s-mix-master-chains-mixab",
+   "sel": "#mixab",
+   "label": "Mix A/B"
+  },
+  {
+   "clip": "s-before",
+   "sel": "#before",
+   "label": "Before you commit"
+  }
+ ],
+ "sheet-dialogue-content-chains": [
+  {
+   "clip": "s-dialogue-content-chains-intro",
+   "sel": "#intro",
+   "label": "Dialogue and Content Core"
+  },
+  {
+   "clip": "s-dialogue-content-chains-spoken",
+   "sel": "#spoken",
+   "label": "Spoken-Word Clarity"
+  },
+  {
+   "clip": "s-dialogue-content-chains-bed",
+   "sel": "#bed",
+   "label": "Clean Music Bed Duck"
+  },
+  {
+   "clip": "s-dialogue-content-chains-narrative",
+   "sel": "#narrative",
+   "label": "Controlled Narrative"
+  },
+  {
+   "clip": "s-before",
+   "sel": "#before",
+   "label": "Before you commit"
+  }
+ ],
+ "sheet-spatial-creative-chains": [
+  {
+   "clip": "s-spatial-creative-chains-intro",
+   "sel": "#intro",
+   "label": "Spatial and Creative Core"
+  },
+  {
+   "clip": "s-spatial-creative-chains-wide",
+   "sel": "#wide",
+   "label": "Wide-but-Centered Lead"
+  },
+  {
+   "clip": "s-spatial-creative-chains-motion",
+   "sel": "#motion",
+   "label": "Motion Return"
+  },
+  {
+   "clip": "s-spatial-creative-chains-depth",
+   "sel": "#depth",
+   "label": "Depth Layers"
+  },
+  {
+   "clip": "s-spatial-creative-chains-halo",
+   "sel": "#halo",
+   "label": "Halo Chamber"
+  },
+  {
+   "clip": "s-before",
+   "sel": "#before",
+   "label": "Before you commit"
+  }
+ ],
+ "sheet-core-chains": [
+  {
+   "clip": "s-core-chains-intro",
+   "sel": "#intro",
+   "label": "42 Core Chains"
+  },
+  {
+   "clip": "s-core-chains-vocal",
+   "sel": "#vocal",
+   "label": "Vocal"
+  },
+  {
+   "clip": "s-core-chains-dynamics",
+   "sel": "#dynamics",
+   "label": "Dynamics"
+  },
+  {
+   "clip": "s-core-chains-low-end",
+   "sel": "#low-end",
+   "label": "Low End"
+  },
+  {
+   "clip": "s-core-chains-harmonics",
+   "sel": "#harmonics",
+   "label": "Harmonics"
+  },
+  {
+   "clip": "s-core-chains-drums",
+   "sel": "#drums",
+   "label": "Drums"
+  },
+  {
+   "clip": "s-core-chains-color",
+   "sel": "#color",
+   "label": "Color"
+  },
+  {
+   "clip": "s-core-chains-field",
+   "sel": "#field",
+   "label": "Field"
+  },
+  {
+   "clip": "s-core-chains-dimension",
+   "sel": "#dimension",
+   "label": "Dimension"
+  },
+  {
+   "clip": "s-core-chains-space",
+   "sel": "#space",
+   "label": "Space"
+  },
+  {
+   "clip": "s-core-chains-creative",
+   "sel": "#creative",
+   "label": "Creative"
+  },
+  {
+   "clip": "s-core-chains-mastering",
+   "sel": "#mastering",
+   "label": "Mastering"
+  },
+  {
+   "clip": "s-core-chains-utility",
+   "sel": "#utility",
+   "label": "Utility"
+  },
+  {
+   "clip": "s-core-chains-before",
+   "sel": "#before",
+   "label": "Before you load"
+  }
+ ],
+ "chain-maps": [
+  {
+   "clip": "map-intro",
+   "sel": ".map-intro",
+   "label": "DIH Chain Maps"
+  },
+  {
+   "clip": "map-producer",
+   "sel": ".maps figure:nth-of-type(1)",
+   "label": "Producer and beat map"
+  },
+  {
+   "clip": "map-dialogue",
+   "sel": ".maps figure:nth-of-type(2)",
+   "label": "Dialogue and content map"
+  },
+  {
+   "clip": "map-mix",
+   "sel": ".maps figure:nth-of-type(3)",
+   "label": "Mix and master map"
+  },
+  {
+   "clip": "map-vocal",
+   "sel": ".maps figure:nth-of-type(4)",
+   "label": "Vocal production map"
+  },
+  {
+   "clip": "map-spatial",
+   "sel": ".maps figure:nth-of-type(5)",
+   "label": "Spatial and creative map"
   }
  ]
 };
