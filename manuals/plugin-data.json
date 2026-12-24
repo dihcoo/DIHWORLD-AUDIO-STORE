@@ -974,7 +974,7 @@
     "channelMode": true,
     "dualMono": true,
     "gainMatch": true,
-    "sidechain": false,
+    "sidechain": true,
     "imageRefs": [
       "assets/TRIPLER.png"
     ],
@@ -9158,7 +9158,7 @@
       "VST3"
     ],
     "placement": "Observation",
-    "placementNote": "observation-first advisor/meter; translates phi score into guidance without altering audio",
+    "placementNote": "observation-first advisor and meter; turns readings into guidance without altering audio",
     "description": "Final observation and analysis lane; it is not a tone-shaping processor.",
     "parameters": [
       {
@@ -9198,20 +9198,20 @@
       }
     ],
     "presets": [
-      "FULL OBSERVATION",
-      "PEAK / TRUE PEAK",
-      "TRANSIENT IMPACT",
-      "FIELD PRESSURE",
-      "MOMENTUM DRIFT",
-      "PHI ALIGNMENT",
-      "INTEGRITY GRID",
-      "CROWN / MOONSHOT",
-      "LUFS BODY",
-      "CORRELATION",
-      "SOLFEGGIO ENERGY",
-      "TRANSIENT HISTORY",
-      "SIDE PRESSURE",
-      "PRINT SCAN"
+      "All Meters",
+      "Peak / True Peak",
+      "Transients",
+      "Body",
+      "Level Changes",
+      "Phase",
+      "Consistency",
+      "Ceiling",
+      "Loudness",
+      "Stereo Correlation",
+      "Frequency Energy",
+      "Transient History",
+      "Side Level",
+      "Final Check"
     ],
     "meters": [
       {
@@ -9221,7 +9221,7 @@
       },
       {
         "display": "LEFT / RIGHT",
-        "measures": "Peak, RMS body, impact and true peak for each channel",
+        "measures": "Peak, RMS, peak level and true peak for each channel",
         "reading": "Shows entry and exit behavior; Hold Peaks retains the highest marker."
       },
       {
@@ -9230,84 +9230,84 @@
         "reading": "+1 is coherent, 0 is wide/uncorrelated, negative values risk cancellation."
       },
       {
-        "display": "SOLFEGGIO FREQUENCIES",
-        "measures": "Energy near the seven displayed resonant bands",
-        "reading": "Shows tonal concentration around 396 through 963 Hz."
+        "display": "FREQUENCY ENERGY",
+        "measures": "Energy at seven set frequencies",
+        "reading": "Shows which frequencies from 396 to 963 Hz carry the most energy."
       },
       {
-        "display": "IMPACT",
-        "measures": "Fast peak relative to the canon ceiling",
-        "reading": "Higher means stronger transient force."
+        "display": "PEAK LEVEL",
+        "measures": "Fast peak relative to the plug-in ceiling",
+        "reading": "Higher means stronger hits."
       },
       {
-        "display": "FIELD",
-        "measures": "Body RMS plus stereo-side pressure",
-        "reading": "Higher means denser sustained spatial load."
+        "display": "BODY",
+        "measures": "Body RMS plus stereo-side level",
+        "reading": "Higher means a denser, fuller signal."
       },
       {
-        "display": "MOMENTUM",
-        "measures": "Change in impact plus transient shape",
+        "display": "MOVEMENT",
+        "measures": "Change in peak level plus transient shape",
         "reading": "Higher means faster, more active movement."
       },
       {
-        "display": "PHI ALIGN",
-        "measures": "Proximity to DIH golden-ratio checkpoints",
-        "reading": "Higher means field pressure sits nearer a PHI reference point."
+        "display": "LEVEL FIT",
+        "measures": "How close the body level is to a built-in reference",
+        "reading": "Higher means a closer fit to the reference."
       },
       {
-        "display": "INT",
-        "measures": "Similarity between impact and field pressure",
-        "reading": "Higher means transients and body remain proportionate."
+        "display": "EVEN",
+        "measures": "Similarity between peak level and body",
+        "reading": "Higher means peaks and body stay in proportion."
       },
       {
-        "display": "CROWN",
-        "measures": "Weighted combined observation score",
-        "reading": "Summarizes impact, field, momentum, alignment, and integrity."
+        "display": "OVERALL",
+        "measures": "Weighted combined score",
+        "reading": "Combines peak level, body, movement, level fit and evenness."
       },
       {
-        "display": "MOONSHOT",
-        "measures": "Transient shape plus momentum",
-        "reading": "Higher means stronger forward or launching behavior."
+        "display": "PUNCH",
+        "measures": "Transient shape plus movement",
+        "reading": "Higher means more forward punch."
       },
       {
         "display": "COMFORT",
-        "measures": "Alignment, integrity, and low-risk balance",
-        "reading": "Higher values indicate a more stable field."
+        "measures": "Level fit, evenness, and low risk",
+        "reading": "Higher means a more stable signal."
       },
       {
         "display": "ADVISOR",
-        "measures": "Combined risk recommendation",
-        "reading": "A diagnostic suggestion; it does not change audio."
+        "measures": "Combined risk suggestion",
+        "reading": "Suggests what to check. It does not change audio."
       },
       {
-        "display": "REEL 1 - Impact",
-        "measures": "Transient-force rank",
-        "reading": "First reel; 396 is low and MOON is highest."
+        "display": "QUICK 1",
+        "measures": "Peak level",
+        "reading": "First Quick Levels bar, 0 to 100%."
       },
       {
-        "display": "REEL 2 - Field",
-        "measures": "Sustained spatial-pressure rank",
-        "reading": "Second reel; numbers are symbolic stages, not Hz."
+        "display": "QUICK 2",
+        "measures": "Body",
+        "reading": "Second Quick Levels bar, 0 to 100%."
       },
       {
-        "display": "REEL 3 - Momentum",
-        "measures": "Motion/transient-change rank",
-        "reading": "Third reel; higher stages mean more movement."
+        "display": "QUICK 3",
+        "measures": "Movement",
+        "reading": "Third Quick Levels bar, 0 to 100%."
       },
       {
-        "display": "REEL 4 - Alignment",
-        "measures": "PHI-alignment rank",
-        "reading": "Fourth reel; higher stages mean closer alignment."
+        "display": "QUICK 4",
+        "measures": "Level fit",
+        "reading": "Fourth Quick Levels bar, 0 to 100%."
       },
       {
-        "display": "REEL 5 - Moonshot",
-        "measures": "Forward-propulsion rank",
-        "reading": "Fifth reel; higher stages mean stronger launch."
+        "display": "QUICK 5",
+        "measures": "Punch",
+        "reading": "Fifth Quick Levels bar, 0 to 100%."
       },
       {
-        "display": "BUS / PHI / INT / RISK",
-        "measures": "The four values under the Advisor",
-        "reading": "Higher RISK warns of harshness, phase or headroom problems; it is a diagnostic only."
+        "display": "LOAD / FIT / EVEN / RISK",
+        "measures": "Load, level fit, evenness and risk scores",
+        "reading": "The four small readings in the Comfort panel."
       }
     ],
     "channelMode": true,
@@ -9318,20 +9318,20 @@
       "source/Seshat.png"
     ],
     "presetDescriptions": {
-      "FULL OBSERVATION": "FULL OBSERVATION — All meters view. Opens the full observation surface for a complete measurement pass.",
-      "PEAK / TRUE PEAK": "PEAK / TRUE PEAK — True peak view. Holds and reports true peaks so ceiling events can be located before changing the master.",
-      "TRANSIENT IMPACT": "TRANSIENT IMPACT — Transient impact view. Records transient impact/history so short events are not mistaken for average loudness.",
-      "FIELD PRESSURE": "FIELD PRESSURE — Pressure over time. Observes pressure or LUFS body over time for a level/contour decision.",
-      "MOMENTUM DRIFT": "MOMENTUM DRIFT — Level drift view. Tracks movement/drift across the passage so automation and dynamics can be judged in context.",
-      "PHI ALIGNMENT": "PHI ALIGNMENT — Phase alignment view. Checks alignment, stereo integrity, or correlation before committing a balance move.",
-      "INTEGRITY GRID": "INTEGRITY GRID — Integrity check view. Checks alignment, stereo integrity, or correlation before committing a balance move.",
-      "CROWN / MOONSHOT": "CROWN / MOONSHOT — Top ceiling view. Observes the high/finished field and its ceiling behavior.",
-      "LUFS BODY": "LUFS BODY — Loudness body view. Observes pressure or LUFS body over time for a level/contour decision.",
-      "CORRELATION": "CORRELATION — Stereo correlation view. Checks alignment, stereo integrity, or correlation before committing a balance move.",
-      "SOLFEGGIO ENERGY": "SOLFEGGIO ENERGY — Harmonic energy view. Shows the harmonic-energy observation lane; read it alongside actual host meters.",
-      "TRANSIENT HISTORY": "TRANSIENT HISTORY — Transient history view. Records transient impact/history so short events are not mistaken for average loudness.",
-      "SIDE PRESSURE": "SIDE PRESSURE — Side pressure view. Observes pressure or LUFS body over time for a level/contour decision.",
-      "PRINT SCAN": "PRINT SCAN — Pre-print scan. Sets SESHAT’s observation hold and gain-match view for the named measurement question."
+      "All Meters": "Shows every meter at once for a complete measurement pass.",
+      "Peak / True Peak": "Holds true peaks so you can find overs before changing the master.",
+      "Transients": "Tracks short hits so they are not mistaken for average loudness.",
+      "Body": "Shows body over time to help set level and contour.",
+      "Level Changes": "Tracks level changes across a passage to judge automation and dynamics.",
+      "Phase": "Checks stereo phase before you commit a balance change.",
+      "Consistency": "Checks that peaks and body stay in proportion.",
+      "Ceiling": "Watches the loudest parts and how they sit against the ceiling.",
+      "Loudness": "Shows loudness over time for level decisions.",
+      "Stereo Correlation": "Checks mono safety before you commit a width or balance change.",
+      "Frequency Energy": "Shows energy at the seven set frequencies. Read it with your other meters.",
+      "Transient History": "Shows recent hits so short events are not missed.",
+      "Side Level": "Shows how much is happening in the stereo sides.",
+      "Final Check": "A last read-only check before printing, with Gain Match available."
     }
   },
   {
