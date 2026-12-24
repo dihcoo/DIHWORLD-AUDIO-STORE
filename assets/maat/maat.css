@@ -38,3 +38,25 @@
 .maat-small{margin:12px 0 0;font-size:14px;color:var(--mm)}
 @media(max-width:560px){.maat-welcome{gap:14px;padding:28px 18px}.maat-welcome>.maat-mark{width:48px;height:48px}.maat-welcome>.maat-mark svg{width:28px;height:28px}.maat-welcome .maat-text{font-size:17px}.maat-panel{right:12px;bottom:12px;max-height:76dvh}.maat-open{right:12px;bottom:12px}}
 @media print{.maat{display:none!important}}
+/* Floating Ma'at: glides to the section you are on. */
+.maat-float{position:fixed;z-index:2147481000;display:flex;flex-direction:row-reverse;align-items:center;gap:8px;pointer-events:none;opacity:0;visibility:hidden;transition:top .28s ease,right .28s ease,opacity .22s ease,visibility 0s .22s}
+.maat-float.on{opacity:.62;visibility:visible;transition:top .28s ease,right .28s ease,opacity .22s ease}
+.maat-float button{pointer-events:auto;cursor:pointer}
+.maat-fly{position:relative;width:52px;height:52px;padding:0;display:grid;place-items:center;border:0;border-radius:50%;background:var(--mk);color:var(--mg);box-shadow:0 4px 16px rgba(0,0,0,.45)}
+.maat-fly>svg:not(.maat-ring){width:27px;height:27px}
+.maat-ring{position:absolute;inset:0;width:100%;height:100%;transform:rotate(-90deg)}
+.maat-ring circle{fill:none;stroke:var(--mg);stroke-width:1.6}
+.maat-ring .on{stroke:var(--mc);stroke-width:3.6;stroke-dasharray:100;stroke-dashoffset:100}
+.maat-tag{min-height:40px;padding:8px 15px;border:1px solid var(--mg);border-radius:999px;background:var(--mk);color:var(--mt);font-size:14px!important;font-weight:600;line-height:1.2;white-space:nowrap;box-shadow:0 4px 14px rgba(0,0,0,.35);opacity:0;visibility:hidden;transform:translateX(8px);transition:opacity .18s,transform .18s,visibility 0s .18s}
+.maat-float:hover,.maat-float:focus-within,.maat-float.peek,.maat-float.busy{opacity:1}
+.maat-float:hover .maat-tag,.maat-float:focus-within .maat-tag,.maat-float.peek .maat-tag,.maat-float.busy .maat-tag{opacity:1;visibility:visible;transform:none;transition:opacity .18s,transform .18s}
+.maat-float:not(.on) .maat-tag{visibility:hidden!important}
+.maat-float.live .maat-fly{animation:maat-glow 2.4s ease-in-out infinite}
+@keyframes maat-glow{50%{box-shadow:0 0 0 7px rgba(80,223,212,.22),0 4px 16px rgba(0,0,0,.45)}}
+.maat-listening{outline:2px solid #e6b95d;outline-offset:-3px}
+.maat-sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+.maat-follow{display:inline-flex;align-items:center;gap:10px;min-height:44px;font-size:15px;color:inherit;cursor:pointer}
+.maat-follow input{width:20px;height:20px;min-height:0;margin:0;accent-color:#e6b95d}
+.maat-pause{display:none!important}.maat-float.live.mine .maat-fly>svg:not(.maat-ring){display:none}.maat-float.live.mine .maat-fly>.maat-pause{display:block!important}
+@media(max-width:560px){.maat-fly{width:48px;height:48px}.maat-tag{min-height:44px;padding:8px 13px}.maat-float.mine .maat-tag:not(.maat-stop){display:none}}
+@media(prefers-reduced-motion:reduce){.maat-float,.maat-tag{transition:none!important}.maat-float.live .maat-fly{animation:none}}

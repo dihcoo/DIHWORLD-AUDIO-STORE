@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>DJ Preset Catalog — DIHWorld Audio Cheat Sheets</title>
+  <meta name="description" content="Plugin-specific DJ categories, plus a single DJ FX Return bank. Use AU or VST3 plugins through your DJ system’s effect send and return path.">
+  <link rel="stylesheet" href="sheet.css?v=20261223d">
+  <link rel="stylesheet" href="../../assets/maat/maat.css?v=20261223d">
+</head>
+<body>
+<main>
+  <section id="intro" class="lead">
+    <p class="eyebrow">DIHWORLD AUDIO · DJ WORKFLOW</p>
+    <h1>DJ Preset Catalog</h1>
+    <p>Plugin-specific DJ categories, plus a single DJ FX Return bank. Use AU or VST3 plugins through your DJ system’s effect send and return path.</p>
+    <div class="links"><a class="button" href="DIH_DJ_FX_SEND_PRESET_CATALOG_20261004.pdf" download>Download the PDF</a><a class="button" href="../../manuals/#cheat-sheets" target="_top">All cheat sheets</a></div>
+    <div class="maat maat-row"><label class="maat-follow"><input type="checkbox" data-maat-follow checked><span>Ma’at follows me and reads each section</span></label></div>
+  </section>
+  <section id="defaults">
+    <h2>Routing defaults</h2>
+    <ul><li>Dry path: stays at the DJ mixer.</li><li>Return mix: 100% wet.</li><li>Return fader: 0 dB, or unity.</li><li>Intensity control: the DJ mixer send.</li><li>Live processors per return: two at most.</li><li>Sidechain: detector only, and only when the host has a separate key input.</li><li>Safety: match perceived loudness, check mono, and leave output headroom.</li></ul>
+  </section>
+  <section id="space">
+    <h2>DJ Return / Space</h2>
+    <div class="chain"><span>SACREDVERB and PARALLAX</span></div>
+    <p>For the vocal throw, club safe FX, and wide break.</p>
+  </section>
+  <section id="motion">
+    <h2>DJ Return / Motion</h2>
+    <div class="chain"><span>NSR, NTRSTLLR, and EchoLocate</span></div>
+    <p>For the deep return, dry/wet cut, and transition space.</p>
+  </section>
+  <section id="keyed">
+    <h2>DJ Return / Keyed Spectral</h2>
+    <div class="chain"><span>TEHUTI</span></div>
+    <p>One return, with an optional external key.</p>
+  </section>
+  <section id="prep">
+    <h2>DJ Prep / Insert or Stem</h2>
+    <div class="chain"><span>OTIS, ANUBIS, MARIANA, MONOLITH, DrumKrushGlue, MAAT, SPHYNX, PLATINUM, and IMHOTEP</span></div>
+    <p>Use these as an insert, on a family bus, or before you export a stem.</p>
+  </section>
+  <footer>DIHWorld Audio · DJ Preset Catalog</footer>
+</main>
+<!-- DIH close button v1 -->
+<style>
+.dih-close{position:fixed;top:14px;right:14px;z-index:2147483000;width:44px;height:44px;padding:0;display:grid;place-items:center;border-radius:50%;border:1px solid #f0c96b;background:rgba(7,16,15,.92);color:#f0c96b;cursor:pointer;box-shadow:0 4px 18px rgba(0,0,0,.5);-webkit-tap-highlight-color:transparent}
+.dih-close svg{width:18px;height:18px;display:block}
+.dih-close:hover,.dih-close:focus-visible{background:#f0c96b;color:#07100f;outline:none}
+.dih-close:focus-visible{box-shadow:0 0 0 3px rgba(240,201,107,.45)}
+.masthead{padding-right:calc(clamp(18px,4vw,68px) + 60px)}
+@media (max-width:720px){.dih-close{top:10px;right:10px;width:40px;height:40px}}
+@media print{.dih-close{display:none}}
+</style>
+<button type="button" class="dih-close" id="dih-close" aria-label="Close this page and go back" title="Close (Esc)"><svg viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M3 3l12 12M15 3L3 15"/></svg></button>
+<script>
+(function(){var b=document.getElementById("dih-close");if(!b)return;var home="../../index.html",hops=0;
+window.addEventListener("hashchange",function(){hops++;});
+function ref(){try{var r=document.referrer;if(!r)return null;var u=new URL(r);return(u.origin===location.origin&&u.pathname!==location.pathname)?r:null;}catch(e){return null;}}
+function go(){var r=ref();if(r){if(hops===0&&history.length>1){history.back();}else{location.assign(r);}return;}location.assign(new URL(home,location.href).href);}
+b.addEventListener("click",go);
+document.addEventListener("keydown",function(e){if(e.key!=="Escape"||e.defaultPrevented)return;var a=document.activeElement;if(a&&/^(INPUT|TEXTAREA|SELECT)$/.test(a.tagName))return;go();});
+})();
+</script>
+<script src="../../assets/js/dih-doc-viewer.js?v=20261223d" defer></script>
+<script src="../../assets/maat/maat-data.js?v=20261223d" defer></script>
+<script src="../../assets/maat/maat.js?v=20261223d" defer></script>
+<script src="../../assets/maat/maat-read-data.js?v=20261223d" defer></script>
+<script src="../../assets/maat/maat-read.js?v=20261223d" data-page="sheet-dj-preset-catalog" defer></script>
+</body>
+</html>

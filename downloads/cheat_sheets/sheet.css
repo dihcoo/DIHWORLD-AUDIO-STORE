@@ -1,0 +1,27 @@
+/* DIHWorld Audio cheat-sheet pages */
+:root{color-scheme:dark;--panel:#111b2b;--line:#36536d;--gold:#f2c56b;--cyan:#4fe7ff;--text:#edf4ff;--muted:#c3d2e2}
+*{box-sizing:border-box}
+body{margin:0;background:#0a131f;color:var(--text);font:18px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+main{max-width:920px;margin:0 auto;padding:40px 24px 120px}
+section{margin:0 0 20px;padding:26px 28px;border:1px solid var(--line);border-radius:14px;background:var(--panel)}
+section.lead{border:0;background:none;padding:26px 76px 10px 28px}
+section:not(.lead) h2{padding-right:64px}
+.eyebrow{margin:0;color:var(--cyan);letter-spacing:.12em;font-size:14px;font-weight:700}
+h1{margin:.15em 0 .4em;color:var(--gold);font-size:clamp(34px,6vw,54px);line-height:1.08}
+h2{margin:0 0 14px;color:var(--gold);font-size:25px;line-height:1.25}
+p{margin:0 0 14px;color:var(--muted)}
+section>:last-child{margin-bottom:0}
+strong{color:var(--text)}
+ul,ol{margin:0 0 14px;padding-left:24px;color:var(--muted)}
+li{margin:0 0 9px}
+.chain{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:0 0 14px}
+.chain span{padding:7px 13px;border:1px solid var(--line);border-radius:8px;background:#0c1623;color:var(--text);font-weight:600;font-size:16px}
+.chain i{color:var(--gold);font-style:normal}
+.chain .lane{flex-basis:100%;color:var(--text);font-size:16px}
+.test{padding:12px 16px;border-radius:8px;background:#0c1623}
+.links{display:flex;flex-wrap:wrap;gap:12px;margin:18px 0 6px}
+.button{display:inline-flex;align-items:center;min-height:46px;padding:10px 18px;border:1px solid var(--gold);border-radius:9px;color:var(--gold);text-decoration:none;font-weight:600;font-size:16px}
+.button:hover,.button:focus-visible{background:var(--gold);color:#0a131f;outline:none}
+footer{margin:34px 28px 0;color:#a9bacb;font-size:15px}
+@media(max-width:600px){main{padding:18px 14px 120px}section{padding:20px 18px}section.lead{padding:20px 60px 6px 8px}h2{font-size:22px}}
+@media print{body{background:#fff;color:#000}section{break-inside:avoid;background:#fff;border-color:#999}h1,h2,p,li,strong,.chain span{color:#000;background:none}.links,.maat-row{display:none}}

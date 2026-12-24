@@ -82,6 +82,8 @@
   }
 
   function open(href, label) {
+    /* Ma'at stops reading the page behind the document. */
+    try { document.dispatchEvent(new CustomEvent('maat:quiet', { detail: 'viewer' })); } catch (e) {}
     build();
     var u = new URL(href, location.href);
     var src = u.href;

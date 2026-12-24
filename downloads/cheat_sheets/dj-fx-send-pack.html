@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>DJ FX Send Pack — DIHWorld Audio Cheat Sheets</title>
+  <meta name="description" content="Use the effect sends and returns your DJ mixer, controller, or interface already has. The dry deck path stays in the mixer while a DIHWorld plugin processes a dedicated return.">
+  <link rel="stylesheet" href="sheet.css?v=20261223d">
+  <link rel="stylesheet" href="../../assets/maat/maat.css?v=20261223d">
+</head>
+<body>
+<main>
+  <section id="intro" class="lead">
+    <p class="eyebrow">DIHWORLD AUDIO · DJ WORKFLOW</p>
+    <h1>DJ FX Send Pack</h1>
+    <p>Use the effect sends and returns your DJ mixer, controller, or interface already has. The dry deck path stays in the mixer while a DIHWorld plugin processes a dedicated return.</p><p>Direct Serato, Rekordbox, or Traktor integration is not available. DIH Live is a future project.</p>
+    <div class="links"><a class="button" href="DIH_DJ_FX_SEND_PACK_HANDOFF_20261004.pdf" download>Download the PDF</a><a class="button" href="../../manuals/#cheat-sheets" target="_top">All cheat sheets</a></div>
+    <div class="maat maat-row"><label class="maat-follow"><input type="checkbox" data-maat-follow checked><span>Ma’at follows me and reads each section</span></label></div>
+  </section>
+  <section id="need">
+    <h2>What you need</h2>
+    <ul><li>A DJ mixer or controller with an FX send and return, or an external effects loop.</li><li>A Mac and a host that can load AU or VST3 effects on live input, such as Logic Pro or Ableton Live.</li><li>An audio interface with at least two inputs and two outputs.</li><li>Two stereo cable pairs, unless the mixer sends and returns over USB.</li></ul>
+  </section>
+  <section id="route">
+    <h2>Reference routing</h2>
+    <div class="chain"><span>Deck A/B</span><i aria-hidden="true">→</i><span>DJ mixer FX Send</span><i aria-hidden="true">→</i><span>DIHWorld plugin return</span><i aria-hidden="true">→</i><span>DJ mixer FX Return</span><i aria-hidden="true">→</i><span>master</span></div>
+    <p>The mixer remains the source of the dry signal. The return is an effects-only lane.</p>
+  </section>
+  <section id="logic">
+    <h2>Logic Pro setup</h2>
+    <ol><li>Connect the mixer FX Send to interface inputs 1 and 2, and interface outputs 1 and 2 to the mixer FX Return.</li><li>Start with a 128-sample buffer, or 64 if the computer remains stable.</li><li>Create a stereo audio track, choose inputs 1 and 2, enable input monitoring, and route its output to the return pair.</li><li>Insert one DIH plugin and set Mix to 100% wet.</li><li>Set the mixer return to unity, then raise the channel FX send.</li></ol>
+    <p>Ableton Live uses the same topology. Never assign the FX Return back into the FX Send. That creates a feedback loop.</p>
+  </section>
+  <section id="level">
+    <h2>Level, latency, and tempo</h2>
+    <ul><li>Aim for interface input peaks around -12 to -6 dBFS. Never hit 0 dBFS.</li><li>At 48 kHz, 64 samples is about 2.7 milliseconds round trip before converter time, and 128 is about 5.3.</li><li>The Mac does not know the deck BPM. Use free-time settings, tap tempo, or set the host tempo manually.</li></ul>
+  </section>
+  <section id="roles">
+    <h2>Send-friendly return roles</h2>
+    <ul><li>Vocal throw or transition tail: SACREDVERB, 100% wet, short to medium decay. Keep the dry vocal in the deck path.</li><li>Wide break: PARALLAX, moderate width and depth. Check mono.</li><li>Spatial movement: NSR or NTRSTLLR, moderate motion. Avoid extreme width on a crowded club system.</li><li>Vocal movement: EchoLocate. Automate the send, and keep the source intelligible.</li><li>Spectral movement: TEHUTI, only when a separate key input is available.</li></ul>
+    <p>Start with one processor per return. Two is the upper limit for a first live pass.</p>
+  </section>
+  <section id="starters">
+    <h2>DJ starter workflows</h2>
+    <ul><li>Transition throw: raise the send for the last vocal, stab, or phrase, then pull it back before the next downbeat.</li><li>Vocal lift: use EchoLocate or SACREDVERB on a return, and automate the send instead of the plugin output.</li><li>Width break: use PARALLAX on a return. Check mono, and do not widen the low end.</li><li>Club-safe FX: use SACREDVERB or PARALLAX with a matched return level. If punch softens, reduce the send.</li><li>Stem preparation: use OTIS, MARIANA, MONOLITH, MAAT, or PLATINUM before exporting, and print a dry reference too.</li></ul>
+  </section>
+  <section id="rules">
+    <h2>Technical rules</h2>
+    <ul><li>Return plugins are 100% wet unless a guide says otherwise.</li><li>Keep the return fader at unity, and perform with the mixer send.</li><li>Use sidechain only when the host exposes a separate key input.</li><li>Match perceived level before judging better.</li><li>Check mono before a club set, especially with PARALLAX, NSR, and NTRSTLLR.</li><li>Leave headroom for the mixer and the PA.</li></ul>
+  </section>
+  <footer>DIHWorld Audio · DJ FX Send Pack</footer>
+</main>
+<!-- DIH close button v1 -->
+<style>
+.dih-close{position:fixed;top:14px;right:14px;z-index:2147483000;width:44px;height:44px;padding:0;display:grid;place-items:center;border-radius:50%;border:1px solid #f0c96b;background:rgba(7,16,15,.92);color:#f0c96b;cursor:pointer;box-shadow:0 4px 18px rgba(0,0,0,.5);-webkit-tap-highlight-color:transparent}
+.dih-close svg{width:18px;height:18px;display:block}
+.dih-close:hover,.dih-close:focus-visible{background:#f0c96b;color:#07100f;outline:none}
+.dih-close:focus-visible{box-shadow:0 0 0 3px rgba(240,201,107,.45)}
+.masthead{padding-right:calc(clamp(18px,4vw,68px) + 60px)}
+@media (max-width:720px){.dih-close{top:10px;right:10px;width:40px;height:40px}}
+@media print{.dih-close{display:none}}
+</style>
+<button type="button" class="dih-close" id="dih-close" aria-label="Close this page and go back" title="Close (Esc)"><svg viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M3 3l12 12M15 3L3 15"/></svg></button>
+<script>
+(function(){var b=document.getElementById("dih-close");if(!b)return;var home="../../index.html",hops=0;
+window.addEventListener("hashchange",function(){hops++;});
+function ref(){try{var r=document.referrer;if(!r)return null;var u=new URL(r);return(u.origin===location.origin&&u.pathname!==location.pathname)?r:null;}catch(e){return null;}}
+function go(){var r=ref();if(r){if(hops===0&&history.length>1){history.back();}else{location.assign(r);}return;}location.assign(new URL(home,location.href).href);}
+b.addEventListener("click",go);
+document.addEventListener("keydown",function(e){if(e.key!=="Escape"||e.defaultPrevented)return;var a=document.activeElement;if(a&&/^(INPUT|TEXTAREA|SELECT)$/.test(a.tagName))return;go();});
+})();
+</script>
+<script src="../../assets/js/dih-doc-viewer.js?v=20261223d" defer></script>
+<script src="../../assets/maat/maat-data.js?v=20261223d" defer></script>
+<script src="../../assets/maat/maat.js?v=20261223d" defer></script>
+<script src="../../assets/maat/maat-read-data.js?v=20261223d" defer></script>
+<script src="../../assets/maat/maat-read.js?v=20261223d" data-page="sheet-dj-fx-send-pack" defer></script>
+</body>
+</html>

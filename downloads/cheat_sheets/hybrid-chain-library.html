@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Hybrid Chain Library — DIHWorld Audio Cheat Sheets</title>
+  <meta name="description" content="Vocal, drums, bass, and instrument routing recipes. Hybrid routing, not generic stacking.">
+  <link rel="stylesheet" href="sheet.css?v=20261223d">
+  <link rel="stylesheet" href="../../assets/maat/maat.css?v=20261223d">
+</head>
+<body>
+<main>
+  <section id="intro" class="lead">
+    <p class="eyebrow">DIHWORLD AUDIO · HYBRID CHAINS</p>
+    <h1>Hybrid Chain Library</h1>
+    <p>Vocal, drums, bass, and instrument routing recipes. Hybrid routing, not generic stacking.</p><p>Every recipe combines a controlled source lane with a parallel or aux lane, plus detector-only sidechain control only where it solves a real masking problem.</p>
+    <div class="links"><a class="button" href="DIH_Hybrid_Chain_Library_20260904.pdf" download>Download the PDF</a><a class="button" href="../../manuals/#cheat-sheets" target="_top">All cheat sheets</a></div>
+    <div class="maat maat-row"><label class="maat-follow"><input type="checkbox" data-maat-follow checked><span>Ma’at follows me and reads each section</span></label></div>
+  </section>
+  <section id="law">
+    <h2>Operating law</h2>
+    <ul><li>SILVER is the neutral M50 reference mic: gain-match it to the dry source before judging tone or level.</li><li>GOLD is the color mic: compare it against SILVER at equal loudness, and keep it only for deliberate body, presence, soul, weight, or lift.</li><li>Do not make a serial GOLD-to-SILVER chain the default. SILVER is the baseline, and GOLD is an optional color choice.</li><li>Gain-stage first. Start bus auditioning around -18 dBFS and make every decision at matched loudness.</li><li>Keep a source or bus lane to three active processors maximum. Aux returns are distinct lanes.</li><li>A sidechain is detector control only: it must never become audible in the destination.</li><li>Keep a stage only if it improves the arrangement, not only a soloed source.</li><li>Check mono whenever EchoLocate, Depth Boost Pro, PARALLAX, or NSR is active.</li></ul>
+  </section>
+  <section id="v01">
+    <h2>V-01 Present Lead / Controlled Intimacy</h2>
+    <p class="use"><strong>Use when:</strong> The lead needs to stay upfront without becoming sharp or flat.</p>
+    <div class="chain"><b class="lane">Reference check</b><span>SILVER</span><i aria-hidden="true">→</i><span>level-matched comparison</span></div>
+    <div class="chain"><b class="lane">Color option</b><span>GOLD</span><i aria-hidden="true">→</i><span>AEGIS NOVA</span><i aria-hidden="true">→</i><span>OTIS</span><i aria-hidden="true">→</i><span>Lead Vocal Bus</span></div>
+    <div class="chain"><span>Lead Vocal Bus send</span><i aria-hidden="true">→</i><span>Cathedral</span><i aria-hidden="true">→</i><span>ANUBIS (lead keyed, Duck on)</span><i aria-hidden="true">→</i><span>return</span></div>
+    <ul><li>SILVER establishes the honest vocal baseline before you change character.</li><li>GOLD adds restrained Body, Presence, and Focus only when the arrangement benefits from it.</li><li>AEGIS NOVA controls plosives and sibilance before dynamics react. OTIS catches micro peaks with only enough Meso Density to stabilize phrases.</li><li>The Cathedral return is ducked by the dry lead, so the tail blooms between words.</li></ul>
+    <p class="test"><strong>Success test:</strong> The lyric stays fixed in front while consonants and reverb do not jump forward.</p>
+  </section>
+  <section id="v02">
+    <h2>V-02 Rap Front / Dry Authority</h2>
+    <p class="use"><strong>Use when:</strong> The vocal has to carry rhythm and articulation with almost no audible wash.</p>
+    <div class="chain"><b class="lane">Lead vocal</b><span>SILVER</span><i aria-hidden="true">→</i><span>AEGIS NOVA</span><i aria-hidden="true">→</i><span>DEBO</span><i aria-hidden="true">→</i><span>Lead Vocal Bus</span></div>
+    <div class="chain"><span>Lead Vocal Bus send</span><i aria-hidden="true">→</i><span>NTRSTLLR</span><i aria-hidden="true">→</i><span>ANUBIS (lead keyed, Duck on)</span><i aria-hidden="true">→</i><span>throw return</span></div>
+    <ul><li>On SILVER, use Truth and Precision for intelligibility. Add Air only after sibilance is controlled.</li><li>Set DEBO for a steady hold, then bypass-match before adding Maximize.</li><li>Use NTRSTLLR only as an automated phrase-end throw, not a permanent audible delay.</li></ul>
+    <p class="test"><strong>Success test:</strong> Every word reads at low level, and delay appears only at chosen phrase endings.</p>
+  </section>
+  <section id="v03">
+    <h2>V-03 Halo 2 / Wide Vocal Atmosphere</h2>
+    <p class="use"><strong>Use when:</strong> You want a cinematic halo without losing a dry, stable center.</p>
+    <div class="chain"><b class="lane">Dry lead</b><span>WPR</span><i aria-hidden="true">→</i><span>AEGIS NOVA</span><i aria-hidden="true">→</i><span>OTIS</span><i aria-hidden="true">→</i><span>Lead Vocal Bus</span></div>
+    <div class="chain"><b class="lane">Halo 2 aux</b><span>TRIPLER</span><i aria-hidden="true">→</i><span>EchoLocate</span><i aria-hidden="true">→</i><span>SacredVerb</span><i aria-hidden="true">→</i><span>ANUBIS (lead keyed, Duck on)</span></div>
+    <ul><li>WPR sets a controlled ribbon and proximity character on the dry lead.</li><li>TRIPLER intervals must follow the song key and scale. Start support voices lower than the center.</li><li>EchoLocate and SacredVerb live only on the aux, so the lead remains controllable.</li><li>Duck the return from the dry lead, and use pre-delay to separate voice and halo.</li></ul>
+    <p class="test"><strong>Success test:</strong> The lead works when the aux is muted, and the aux adds width without weakening the center.</p>
+  </section>
+  <section id="d01">
+    <h2>D-01 Modern Programmed Kit / Punch With a Stable Bus</h2>
+    <p class="use"><strong>Use when:</strong> A programmed kit needs movement and impact in a dense arrangement.</p>
+    <div class="chain"><b class="lane">Instrument track</b><span>DIH Drum Morpher</span><i aria-hidden="true">→</i><span>BALLPARK</span><i aria-hidden="true">→</i><span>DrumKrushGlue</span><i aria-hidden="true">→</i><span>Drum Bus</span></div>
+    <div class="chain"><span>Kick pad send</span><i aria-hidden="true">→</i><span>MARIANA or MONOLITH sidechain input on bass lane</span></div>
+    <ul><li>Start Drum Morpher in HYBRID for kick, snare, and tom body. Leave hats nearer SAMPLE.</li><li>Start Layer around 15 to 30% and Variation around 5 to 15%.</li><li>Use Ballpark for impact and placement before DrumKrushGlue cohesion.</li><li>Send only a kick guide to the bass key path. It moves the added low-end layer, not the dry bass.</li></ul>
+    <p class="test"><strong>Success test:</strong> The bus adds authority without making the kick smaller or flatter.</p>
+  </section>
+  <section id="d02">
+    <h2>D-02 Parallel Drum Impact / Transient Body Split</h2>
+    <p class="use"><strong>Use when:</strong> The main drum bus is balanced but needs optional weight and aggression.</p>
+    <div class="chain"><b class="lane">Main drum bus</b><span>LOOKOUT</span><i aria-hidden="true">→</i><span>KHEPRI</span><i aria-hidden="true">→</i><span>APIS</span><i aria-hidden="true">→</i><span>Drum Master</span></div>
+    <div class="chain"><b class="lane">Parallel Impact aux</b><span>DrumKrushGlue</span><i aria-hidden="true">→</i><span>return blended under main bus</span></div>
+    <ul><li>LOOKOUT selects the envelope first: add Attack for snap or Sustain for body, never both aggressively.</li><li>Start KHEPRI with a drum tape setting, and reduce Drive first if cymbals become grainy.</li><li>Blend the DrumKrushGlue return under the dry bus until it is felt rather than separately obvious.</li></ul>
+    <p class="test"><strong>Success test:</strong> Kick and snare are easier to follow at low volume, with no brittle hat edge.</p>
+  </section>
+  <section id="d03">
+    <h2>D-03 Drum Atmosphere That Gets Out of the Way</h2>
+    <p class="use"><strong>Use when:</strong> Percussion needs a larger environment without blurring every transient.</p>
+    <div class="chain"><span>Dry drum bus</span><i aria-hidden="true">→</i><span>output</span></div>
+    <div class="chain"><span>Post-fader send</span><i aria-hidden="true">→</i><span>NTRSTLLR</span><i aria-hidden="true">→</i><span>Cathedral</span><i aria-hidden="true">→</i><span>ANUBIS (kick or drum bus keyed, Duck on)</span><i aria-hidden="true">→</i><span>Drum Space return</span></div>
+    <ul><li>NTRSTLLR supplies timed movement, and Cathedral adds density after it.</li><li>Key ANUBIS from kick or dry drums so the return yields during hits and fills the gaps.</li><li>If low-end wash develops, restrain the return in the host before adding more processors.</li></ul>
+    <p class="test"><strong>Success test:</strong> Muting the return makes the track smaller, not cleaner.</p>
+  </section>
+  <section id="b01">
+    <h2>B-01 808 Translation / Kick-Pocket Low End</h2>
+    <p class="use"><strong>Use when:</strong> An 808 needs readable pitch and weight while a separate kick keeps its first impact.</p>
+    <div class="chain"><b class="lane">808 source</b><span>NTRPL</span><i aria-hidden="true">→</i><span>MARIANA</span><i aria-hidden="true">→</i><span>MONOLITH</span><i aria-hidden="true">→</i><span>Bass Bus</span></div>
+    <div class="chain"><span>Kick send</span><i aria-hidden="true">→</i><span>MARIANA key and/or MONOLITH key</span></div>
+    <ul><li>Use NTRPL at low Mix to create upper harmonic readability while Originality Guard preserves the fundamental.</li><li>Start the MARIANA key firm for a clear kick pocket, or gentle for a subtler one.</li><li>Enable the MONOLITH key only if its added weight layer still crowds the kick.</li></ul>
+    <p class="test"><strong>Success test:</strong> The bass note translates on small speakers while the kick transient leads on full-range monitoring.</p>
+  </section>
+  <section id="b02">
+    <h2>B-02 Live Bass / Warm Stability</h2>
+    <p class="use"><strong>Use when:</strong> An electric or picked bass needs continuity and body without obvious pumping.</p>
+    <div class="chain"><b class="lane">Bass source</b><span>KHEPRI</span><i aria-hidden="true">→</i><span>MARIANA</span><i aria-hidden="true">→</i><span>MONOLITH</span><i aria-hidden="true">→</i><span>Bass Bus</span></div>
+    <ul><li>Begin KHEPRI on its bass setting with Gain Match enabled.</li><li>Use MARIANA Depth and Foundation only until held notes stop falling away. Keep the key off unless there is a real kick conflict.</li><li>Use MONOLITH Weight and Resonance modestly. Sustained resonance should get clearer, not louder.</li></ul>
+    <p class="test"><strong>Success test:</strong> Held notes are even, attacks keep their identity, and the lowest foundation stays mono-secure.</p>
+  </section>
+  <section id="b03">
+    <h2>B-03 Wide Bass Color / Protected Mono Foundation</h2>
+    <p class="use"><strong>Use when:</strong> Upper bass character needs width while the true foundation remains central.</p>
+    <div class="chain"><b class="lane">Main bass</b><span>MARIANA</span><i aria-hidden="true">→</i><span>MONOLITH</span><i aria-hidden="true">→</i><span>Bass Bus</span></div>
+    <div class="chain"><b class="lane">Upper-color aux</b><span>band-limited bass send</span><i aria-hidden="true">→</i><span>Depth Boost Pro</span><i aria-hidden="true">→</i><span>PARALLAX</span><i aria-hidden="true">→</i><span>return</span></div>
+    <ul><li>Keep MARIANA and MONOLITH as the centered, authoritative lane.</li><li>Feed the aux only upper bass character, not the deepest sub.</li><li>Use Spatial Gain in Depth Boost Pro to avoid loudness bias, and reduce the aux first if mono weakens.</li></ul>
+    <p class="test"><strong>Success test:</strong> Stereo feels larger, while mono retains pitch, punch, and sub weight.</p>
+  </section>
+  <section id="i01">
+    <h2>I-01 Music-Bed Pocket / Vocal-Aware Instruments</h2>
+    <p class="use"><strong>Use when:</strong> Keys, guitars, samples, or a full music bus compete with the lead vocal.</p>
+    <div class="chain"><b class="lane">Source tracks</b><span>KHEPRI</span><i aria-hidden="true">→</i><span>PTAHTUBE</span><i aria-hidden="true">→</i><span>APIS</span><i aria-hidden="true">→</i><span>Music Bus</span></div>
+    <div class="chain"><b class="lane">Music Bus</b><span>TEHUTI (lead vocal keyed)</span><i aria-hidden="true">→</i><span>output</span></div>
+    <ul><li>Use tape, tube, and body or air as separate decisions. Omit a stage if it adds no value.</li><li>TEHUTI begins with Mid Duck. Add a little High Duck only if vocal consonants or air are masked.</li><li>Avoid Low Duck unless low-mid buildup is genuinely competing with the voice.</li></ul>
+    <p class="test"><strong>Success test:</strong> The music is full in vocal pauses and only moves in the vocal range when the singer enters.</p>
+  </section>
+  <section id="i02">
+    <h2>I-02 Pad Breathing / Cinematic Support</h2>
+    <p class="use"><strong>Use when:</strong> Pads need depth but must pulse around the vocal instead of covering it.</p>
+    <div class="chain"><b class="lane">Pad source</b><span>AU</span><i aria-hidden="true">→</i><span>THOTH</span><i aria-hidden="true">→</i><span>TEHUTI (lead vocal keyed)</span><i aria-hidden="true">→</i><span>Pad Bus</span></div>
+    <div class="chain"><span>Pad Bus send</span><i aria-hidden="true">→</i><span>PARALLAX</span><i aria-hidden="true">→</i><span>NSR</span><i aria-hidden="true">→</i><span>Pad Depth return</span></div>
+    <ul><li>Establish the AU envelope before harmonic or spatial processing.</li><li>Use THOTH shelves as broad tonal decisions, not surgical correction.</li><li>Set TEHUTI depth and speed for natural breathing. Put width and motion on the return, and monitor NSR correlation.</li></ul>
+    <p class="test"><strong>Success test:</strong> Vocal lines stay intelligible while held chords deepen between phrases.</p>
+  </section>
+  <section id="i03">
+    <h2>I-03 Articulate Guitar or Piano / Focused Color</h2>
+    <p class="use"><strong>Use when:</strong> A live harmonic instrument needs to speak through a busy arrangement without heavy compression.</p>
+    <div class="chain"><b class="lane">Instrument source</b><span>THOTH</span><i aria-hidden="true">→</i><span>KHEPRI</span><i aria-hidden="true">→</i><span>LOOKOUT</span><i aria-hidden="true">→</i><span>Instrument Bus</span></div>
+    <ul><li>Choose the broad THOTH low and high relationship first.</li><li>Start KHEPRI on its cleanest tape setting, or a brighter one for an open top.</li><li>Use LOOKOUT Attack for pick or hammer definition, or Sustain reduction for room and pedal wash.</li></ul>
+    <p class="test"><strong>Success test:</strong> Articulation becomes clearer at the same fader position, not merely brighter or louder.</p>
+  </section>
+  <section id="i04">
+    <h2>I-04 Creative Synth Hook / Movement With a Clean Anchor</h2>
+    <p class="use"><strong>Use when:</strong> A hook needs a moving signature but must keep its original pitch and timing.</p>
+    <div class="chain"><b class="lane">Instrument source</b><span>AU</span><i aria-hidden="true">→</i><span>NTRPL</span><i aria-hidden="true">→</i><span>THOTH</span><i aria-hidden="true">→</i><span>Hook Bus</span></div>
+    <div class="chain"><span>Kick or rhythm guide</span><i aria-hidden="true">→</i><span>NTRPL key (optional, rewrite layer only)</span></div>
+    <ul><li>Finalize the AU envelope first, then begin NTRPL close to the source.</li><li>Raise Novelty, Chord Rewrite, and Interval Distance gradually. Use Mix to preserve the original center.</li><li>Use the optional key only when the generated layer crowds the rhythm. The source remains audible.</li></ul>
+    <p class="test"><strong>Success test:</strong> The hook is identifiable dry, and unmistakable but still musical with the rewrite blended in.</p>
+  </section>
+  <section id="map">
+    <h2>Fast decision map</h2>
+    <ul><li>Vocal too exposed: AEGIS NOVA before dynamics, then duck a Cathedral or NTRSTLLR return with ANUBIS.</li><li>Vocal lacks size: set a SILVER baseline and compare optional GOLD color at equal loudness, then use Halo 2.</li><li>Drums lack punch: LOOKOUT or BALLPARK on the dry path, then blend DrumKrushGlue on a parallel lane.</li><li>Kick and bass collide: a MARIANA or MONOLITH key on the bass layer. Preserve the dry bass, and move only the added weight.</li><li>Bass is felt but not heard: low-Mix NTRPL before the bass processors, then an upper-only Depth Boost Pro and PARALLAX aux.</li><li>Instruments hide the lyric: TEHUTI keyed from the vocal on the music bus. Place width and motion on a return, not the dry source.</li></ul>
+  </section>
+  <section id="save">
+    <h2>Before saving a chain</h2>
+    <ul><li>Bypass-match every active insert and aux return.</li><li>Confirm the sidechain source is not audible in the target destination.</li><li>Test the entire arrangement, then test mono compatibility.</li><li>Name saved presets by source, function, tempo or key, and sidechain source, never a vague adjective alone.</li></ul>
+  </section>
+  <footer>DIHWorld Audio · Hybrid Chain Library</footer>
+</main>
+<!-- DIH close button v1 -->
+<style>
+.dih-close{position:fixed;top:14px;right:14px;z-index:2147483000;width:44px;height:44px;padding:0;display:grid;place-items:center;border-radius:50%;border:1px solid #f0c96b;background:rgba(7,16,15,.92);color:#f0c96b;cursor:pointer;box-shadow:0 4px 18px rgba(0,0,0,.5);-webkit-tap-highlight-color:transparent}
+.dih-close svg{width:18px;height:18px;display:block}
+.dih-close:hover,.dih-close:focus-visible{background:#f0c96b;color:#07100f;outline:none}
+.dih-close:focus-visible{box-shadow:0 0 0 3px rgba(240,201,107,.45)}
+.masthead{padding-right:calc(clamp(18px,4vw,68px) + 60px)}
+@media (max-width:720px){.dih-close{top:10px;right:10px;width:40px;height:40px}}
+@media print{.dih-close{display:none}}
+</style>
+<button type="button" class="dih-close" id="dih-close" aria-label="Close this page and go back" title="Close (Esc)"><svg viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M3 3l12 12M15 3L3 15"/></svg></button>
+<script>
+(function(){var b=document.getElementById("dih-close");if(!b)return;var home="../../index.html",hops=0;
+window.addEventListener("hashchange",function(){hops++;});
+function ref(){try{var r=document.referrer;if(!r)return null;var u=new URL(r);return(u.origin===location.origin&&u.pathname!==location.pathname)?r:null;}catch(e){return null;}}
+function go(){var r=ref();if(r){if(hops===0&&history.length>1){history.back();}else{location.assign(r);}return;}location.assign(new URL(home,location.href).href);}
+b.addEventListener("click",go);
+document.addEventListener("keydown",function(e){if(e.key!=="Escape"||e.defaultPrevented)return;var a=document.activeElement;if(a&&/^(INPUT|TEXTAREA|SELECT)$/.test(a.tagName))return;go();});
+})();
+</script>
+<script src="../../assets/js/dih-doc-viewer.js?v=20261223d" defer></script>
+<script src="../../assets/maat/maat-data.js?v=20261223d" defer></script>
+<script src="../../assets/maat/maat.js?v=20261223d" defer></script>
+<script src="../../assets/maat/maat-read-data.js?v=20261223d" defer></script>
+<script src="../../assets/maat/maat-read.js?v=20261223d" data-page="sheet-hybrid-chain-library" defer></script>
+</body>
+</html>

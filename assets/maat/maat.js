@@ -22,7 +22,8 @@
   var body = el('div', 'maat-body'), title = el('p', 'maat-title'), text = el('p', 'maat-text'), bar = el('div', 'maat-bar'), fill = el('i');
   var ctl = el('div', 'maat-ctl'), play = btn('maat-btn main', 'Play'), stop = btn('maat-btn', 'Stop'), link = el('a', 'maat-link'), note = el('p', 'maat-note'), chips = el('div', 'maat-chips');
   bar.appendChild(fill); text.setAttribute('aria-live', 'polite'); note.setAttribute('role', 'status'); note.hidden = true;
-  ctl.append(play, stop, link); body.append(title, text, bar, ctl, note, chips);
+  ctl.append(play, stop, link); var fl = el('label', 'maat-follow'), fb = el('input'); fb.type = 'checkbox'; fb.setAttribute('data-maat-follow', ''); fl.append(fb, el('span', '', 'Ma’at follows me and reads each section'));
+  body.append(title, text, bar, ctl, note, chips, fl);
   var form = el('form', 'maat-ask'), input = el('input'), go = el('button', 'maat-btn main', 'Ask');
   go.type = 'submit'; input.type = 'text'; input.placeholder = 'What are you working on?'; input.setAttribute('aria-label', 'Ask Ma’at'); input.maxLength = 200; input.autocomplete = 'off';
   form.append(input, go); panel.append(head, body, form); ui.append(open, panel); document.body.appendChild(ui);
@@ -38,12 +39,12 @@
     if (!on) wfill.style.width = '0';
     wnote.hidden = !on || note.hidden; wnote.textContent = 'The audio didn’t load, but you can read the welcome here.';
   }
-  function start() { wanted = true; note.hidden = true; sync(); var p = audio.play(); if (p) p.catch(fail); }
+  function start() { document.dispatchEvent(new CustomEvent('maat:quiet', { detail: 'panel' })); wanted = true; note.hidden = true; sync(); var p = audio.play(); if (p) p.catch(fail); }
   function halt() { wanted = false; audio.pause(); try { audio.currentTime = 0; } catch (e) {} fill.style.width = wfill.style.width = '0'; sync(); }
   function href(l) { return l.charAt(0) === '#' ? (document.getElementById(l.slice(1)) ? l : new URL('index.html' + l, root).href) : new URL(l, root).href; }
   function show(id, speak) {
     var c = C[id]; if (!c) return; current = id;
-    wanted = false; audio.pause(); audio.src = new URL('audio/' + id + '.mp3', base).href; fill.style.width = '0';
+    wanted = false; audio.pause(); audio.src = new URL('audio/' + id + '.mp3?v=20261223d', base).href; fill.style.width = '0';
     title.textContent = c.title; text.textContent = c.text; note.hidden = true; body.scrollTop = 0;
     link.hidden = !c.link; if (c.link) { link.textContent = c.label; link.href = href(c.link); }
     sync(); if (speak) start();
@@ -52,6 +53,8 @@
   audio.addEventListener('ended', function () { wanted = false; sync(); });
   audio.addEventListener('error', function () { if (wanted) fail(); });
   function toggle() { if (wanted) { wanted = false; audio.pause(); sync(); } else start(); }
+  /* When she starts reading a section, or a document opens, her panel goes quiet. */
+  document.addEventListener('maat:quiet', function (e) { if (e.detail !== 'panel' && (wanted || audio.currentTime > 0)) halt(); });
   play.addEventListener('click', toggle);
   stop.addEventListener('click', halt);
 
@@ -100,24 +103,25 @@
   window.MAAT_FIND = find;
 
   /* Ma'at's welcome on the home page: her words and her voice together. Browsers block sound before a tap, so she waits for one. */
-  var hero = !onManuals && document.querySelector('.hero');
+  var onHome = !!document.getElementById('control-hub'), hero = onHome && document.querySelector('.hero');
   if (hero && C.welcome) {
     wel = el('section', 'maat maat-welcome'); wel.setAttribute('aria-label', 'Welcome from Ma’at');
     var wm = el('span', 'maat-mark'), wc = el('div', 'maat-wcopy'), wb = el('div', 'maat-bar'), wr = el('div', 'maat-ctl'), wask = btn('maat-btn', 'Ask Ma’at');
     wm.innerHTML = feather; wb.appendChild(wfill); wr.append(wplay, wask);
-    wc.append(el('h2', 'maat-wtitle', C.welcome.title), el('p', 'maat-text', C.welcome.text), wb, wr, wnote, el('p', 'maat-small', 'Recorded guide with an AI-generated voice.'));
+    wc.append(el('h2', 'maat-wtitle', C.welcome.title), el('p', 'maat-text', C.welcome.text), wb, wr, wnote, el('p', 'maat-small', 'Recorded guide with an AI-generated voice. She floats beside each section. Tap her to hear it.'));
     wplay.addEventListener('click', function () { if (current === 'welcome') toggle(); else show('welcome', true); });
     wask.addEventListener('click', function () { reveal('welcome', false); input.focus(); });
     wel.append(wm, wc); hero.parentNode.insertBefore(wel, hero.nextSibling);
   }
 
   /* "Hear Ma'at" buttons beside each section heading on the home page. */
-  if (!onManuals) Object.keys(C).forEach(function (id) {
+  if (onHome) Object.keys(C).forEach(function (id) {
     if (id.indexOf('sec-') !== 0) return;
     var key = id.slice(4), sec = key === 'families' ? document.querySelector('.canon-map') : document.getElementById(key); if (!sec) return;
     var spot = sec.querySelector('.section-heading, .manual-band-copy, .account-copy, div'); if (!spot) return;
     var wrap = el('div', 'maat'), b = btn('maat-hear'); b.innerHTML = feather; b.appendChild(el('span', '', 'Hear Ma’at'));
-    b.setAttribute('aria-label', 'Hear Ma’at: ' + C[id].title); b.addEventListener('click', function () { reveal(id, true); play.focus(); });
+    b.setAttribute('aria-label', 'Hear Ma’at read: ' + C[id].title);
+    b.addEventListener('click', function () { if (window.MaatRead && MaatRead.toggleFor(sec)) return; reveal(id, true); play.focus(); });
     wrap.appendChild(b); spot.appendChild(wrap);
   });
 })();

@@ -33,22 +33,27 @@
     .button { display:inline-block; padding:11px 15px; border:1px solid var(--gold); border-radius:9px; text-decoration:none; color:var(--gold); background:rgba(15,30,50,.8); }
     footer { margin-top:48px; color:var(--muted); font-size:.9rem; border-top:1px solid var(--line); padding-top:18px; }
   </style>
+  <link rel="stylesheet" href="../../assets/maat/maat.css?v=20261223d">
 </head>
 <body>
 <main>
-  <section class="hero">
+  <section class="hero" id="djg-hero">
     <p class="eyebrow">DIHWORLD AUDIO · CHEAT SHEETS · DJ WORKFLOW</p>
     <h1>DJ FX Send Routing</h1>
     <p>Use DIHWorld Audio in the DJ system you already have. This current workflow keeps the dry deck path in the mixer and places a DIHWorld plugin on a dedicated effect return for transitions, vocal throws, width, depth, and movement.</p>
     <div class="notice"><strong>Current boundary:</strong> DIH Live is not in production yet. This guide does not promise direct Serato, Rekordbox, Traktor, or controller integration. It documents the effect-send/return workflow available now. Preset categories are a verification-gated delivery blueprint until each plugin passes its individual return test.</div>
+    <div class="maat maat-row"><label class="maat-follow"><input type="checkbox" data-maat-follow checked><span>Ma’at follows me and reads each section</span></label></div>
   </section>
 
+  <section id="djg-flow">
   <h2>Reference signal flow</h2>
   <div class="flow" aria-label="DJ effect send routing diagram">
     <span>Deck A / B</span><b>→</b><span>DJ mixer FX Send</span><b>→</b><span>DIHWorld plugin return</span><b>→</b><span>FX Return</span><b>→</b><span>Master</span>
   </div>
   <p>The mixer remains authoritative for the dry signal. Put the plugin on an effect return, set it 100% wet, keep the return at unity, and perform intensity from the mixer send.</p>
+  </section>
 
+  <section id="djg-logic">
   <h2>Logic Pro wiring</h2>
   <div class="panel">
     <ul>
@@ -59,7 +64,9 @@
     </ul>
     <p>Ableton Live uses the same topology: monitored live input on the send pair and output on the return pair. Aim for interface peaks around –12 to –6 dBFS. The deck BPM is not automatically known to the Mac, so use free-time settings, tap tempo, or a manually set host tempo.</p>
   </div>
+  </section>
 
+  <section id="djg-first">
   <h2>Best first returns</h2>
   <div class="grid">
     <div class="card"><strong>SACREDVERB</strong><p>Transition tails and vocal throws. Start 100% wet with a short-to-medium decay.</p></div>
@@ -68,7 +75,9 @@
     <div class="card"><strong>EchoLocate</strong><p>Source-position and vocal movement. Automate the send, not the dry source.</p></div>
     <div class="card"><strong>TEHUTI</strong><p>Spectral movement when the host exposes a separate key/sidechain input.</p></div>
   </div>
+  </section>
 
+  <section id="djg-cats">
   <h2>Preset categories</h2>
   <p>The DJ delivery uses plugin-specific factory categories plus one single-return bank. These entries are now present in the relevant plugin browsers, while audio-return audition remains part of release QA.</p>
   <div class="grid">
@@ -78,7 +87,9 @@
     <div class="card"><strong>DJ PREP / INSERT OR STEM</strong><p>OTIS, ANUBIS, MARIANA, MONOLITH, DrumKrushGlue, MAAT, SPHYNX, PLATINUM, and IMHOTEP.</p></div>
   </div>
   <p><strong>Single-return bank:</strong> DJ RETURN / VOCAL THROW, DJ RETURN / TRANSITION SPACE, DJ RETURN / WIDE BREAK, DJ RETURN / DEEP RETURN, DJ RETURN / CLUB SAFE FX, and DJ RETURN / DRY/WET CUT. Each entry loads one existing plugin on one return lane; it is a delivery category, not a new multi-effect processor.</p>
+  </section>
 
+  <section id="djg-rules">
   <h2>DJ rules that keep the return safe</h2>
   <ul>
     <li>Return plugins are 100% wet; the dry deck stays in the mixer.</li>
@@ -88,10 +99,14 @@
     <li>Check mono/correlation and output headroom before a club set.</li>
     <li>Use sidechain only when the host provides a separate detector/key input.</li>
   </ul>
+  </section>
 
+  <section id="djg-gate">
   <h2>Verification gate</h2>
   <p>The factory entries are implemented and compile-validated individually. Before a public bulk release, audition each return for wet-only output, no feedback loop, matched return level, acceptable latency, mono/correlation safety, and click-free preset recall.</p>
+  </section>
 
+  <section id="djg-start">
   <h2>Starter workflows</h2>
   <div class="grid">
     <div class="card"><strong>DJ RETURN / VOCAL THROW</strong><p>SACREDVERB on a wet return. Raise the send for the last phrase, then pull it back before the downbeat.</p></div>
@@ -99,14 +114,17 @@
     <div class="card"><strong>DJ RETURN / WIDE BREAK</strong><p>PARALLAX at moderate width/depth for an intro or breakdown; verify mono first.</p></div>
     <div class="card"><strong>DJ RETURN / CLUB SAFE FX</strong><p>SACREDVERB with a conservative ceiling and matched return level.</p></div>
   </div>
+  </section>
 
+  <section id="djg-stems">
   <h2>Better as inserts or prepared stems</h2>
   <p>OTIS, ANUBIS, MARIANA, MONOLITH, DrumKrushGlue, MAAT, SPHYNX, PLATINUM, and IMHOTEP are usually better as inserts, family-bus processors, or pre-rendered DJ stems. Prepare a dry reference alongside the processed version so the DJ can choose confidently.</p>
+  </section>
 
   <div class="links">
-    <a class="button" href="DIH_DJ_FX_SEND_PACK_HANDOFF_20261004.pdf">Open full handoff PDF ↗</a>
-    <a class="button" href="DIH_DJ_FX_SEND_PRESET_STARTERS_20261004.pdf">Open preset starters PDF ↗</a>
-    <a class="button" href="DIH_DJ_FX_SEND_PRESET_CATALOG_20261004.pdf">Open preset catalog PDF ↗</a>
+    <a class="button" href="dj-fx-send-pack.html">Open the send pack ↗</a>
+    <a class="button" href="dj-return-presets.html">Open the return presets ↗</a>
+    <a class="button" href="dj-preset-catalog.html">Open the preset catalog ↗</a>
     <a class="button" href="../../manuals/#documents">Complete documentation ↗</a>
   </div>
   <footer>DIHWorld Audio · DJ FX Send Pack v1.0 · Current workflow only. DIH Live and direct DJ software integration remain future roadmap items.</footer>
@@ -131,6 +149,10 @@ b.addEventListener("click",go);
 document.addEventListener("keydown",function(e){if(e.key!=="Escape"||e.defaultPrevented)return;var a=document.activeElement;if(a&&/^(INPUT|TEXTAREA|SELECT)$/.test(a.tagName))return;go();});
 })();
 </script>
-<script src="../../assets/js/dih-doc-viewer.js" defer></script>
+<script src="../../assets/js/dih-doc-viewer.js?v=20261223d" defer></script>
+<script src="../../assets/maat/maat-data.js?v=20261223d" defer></script>
+<script src="../../assets/maat/maat.js?v=20261223d" defer></script>
+<script src="../../assets/maat/maat-read-data.js?v=20261223d" defer></script>
+<script src="../../assets/maat/maat-read.js?v=20261223d" data-page="dj-routing" defer></script>
 </body>
 </html>

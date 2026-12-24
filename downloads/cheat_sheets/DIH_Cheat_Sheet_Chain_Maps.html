@@ -24,24 +24,28 @@
     .button { display:inline-block; padding:10px 14px; border:1px solid var(--gold); border-radius:9px; text-decoration:none; color:var(--gold); }
     footer { margin-top:42px; color:var(--muted); font-size:.9rem; }
   </style>
+  <link rel="stylesheet" href="../../assets/maat/maat.css?v=20261223d">
 </head>
 <body>
 <main>
+<section class="map-intro">
   <p class="eyebrow">DIHWORLD AUDIO · CHEAT SHEETS</p>
   <h1>DIH Chain Maps</h1>
   <p>Five visual starting points for real sessions. Choose the lane that matches the job, then open the full Hybrid Chain Library for gain-matched, source-aware recipes.</p>
   <div class="notice"><strong>Use the maps as starting points, not automatic stacks.</strong> Keep the source identity intact, use one clear job per stage, and treat a sidechain as detector/control information only. Compare at matched loudness before committing.</div>
+  <div class="maat maat-row"><label class="maat-follow"><input type="checkbox" data-maat-follow checked><span>Ma’at follows me and reads each section</span></label></div>
+</section>
   <div class="maps">
-    <figure><img src="DIH_Producer_Beat_Core_Chains_20260908.png" alt="Producer and beat core chain map"><figcaption>Producer / Beat Core Chains</figcaption></figure>
-    <figure><img src="DIH_Dialogue_Content_Core_Chains_20260908.png" alt="Dialogue and content core chain map"><figcaption>Dialogue / Content Core Chains</figcaption></figure>
-    <figure><img src="DIH_Mix_Master_Core_Chains_20260908.png" alt="Mix and master core chain map"><figcaption>Mix / Master Core Chains</figcaption></figure>
-    <figure><img src="DIH_Vocal_Production_Core_Chains_20260908.png" alt="Vocal production core chain map"><figcaption>Vocal Production Core Chains</figcaption></figure>
-    <figure><img src="DIH_Spatial_Creative_Core_Chains_20260908.png" alt="Spatial and creative core chain map"><figcaption>Spatial / Creative Core Chains</figcaption></figure>
+    <figure><a href="producer-beat-chains.html"><img src="DIH_Producer_Beat_Core_Chains_20260908.png" alt="Producer and beat core chain map"></a><figcaption><a href="producer-beat-chains.html">Producer / Beat Core Chains ↗</a></figcaption></figure>
+    <figure><a href="dialogue-content-chains.html"><img src="DIH_Dialogue_Content_Core_Chains_20260908.png" alt="Dialogue and content core chain map"></a><figcaption><a href="dialogue-content-chains.html">Dialogue / Content Core Chains ↗</a></figcaption></figure>
+    <figure><a href="mix-master-chains.html"><img src="DIH_Mix_Master_Core_Chains_20260908.png" alt="Mix and master core chain map"></a><figcaption><a href="mix-master-chains.html">Mix / Master Core Chains ↗</a></figcaption></figure>
+    <figure><a href="vocal-production-chains.html"><img src="DIH_Vocal_Production_Core_Chains_20260908.png" alt="Vocal production core chain map"></a><figcaption><a href="vocal-production-chains.html">Vocal Production Core Chains ↗</a></figcaption></figure>
+    <figure><a href="spatial-creative-chains.html"><img src="DIH_Spatial_Creative_Core_Chains_20260908.png" alt="Spatial and creative core chain map"></a><figcaption><a href="spatial-creative-chains.html">Spatial / Creative Core Chains ↗</a></figcaption></figure>
   </div>
   <h2>Further reading</h2>
   <div class="links">
-    <a class="button" href="DIH_Hybrid_Chain_Library_20260904.pdf">Hybrid Chain Library ↗</a>
-    <a class="button" href="DIHWorld_Ideal_Short_Demos_Handoff_20260703.pdf">Ideal Short Demo Slate ↗</a>
+    <a class="button" href="hybrid-chain-library.html">Hybrid Chain Library ↗</a>
+    <a class="button" href="short-demo-slate.html">Short Demo Slate ↗</a>
     <a class="button" href="../../manuals/#documents">Complete documentation ↗</a>
   </div>
   <footer>Public cheat-sheet assets are curated from the current DIHWorld Audio workflow. Private development references and internal positioning briefs are intentionally not exposed here.</footer>
@@ -66,6 +70,10 @@ b.addEventListener("click",go);
 document.addEventListener("keydown",function(e){if(e.key!=="Escape"||e.defaultPrevented)return;var a=document.activeElement;if(a&&/^(INPUT|TEXTAREA|SELECT)$/.test(a.tagName))return;go();});
 })();
 </script>
-<script src="../../assets/js/dih-doc-viewer.js" defer></script>
+<script src="../../assets/js/dih-doc-viewer.js?v=20261223d" defer></script>
+<script src="../../assets/maat/maat-data.js?v=20261223d" defer></script>
+<script src="../../assets/maat/maat.js?v=20261223d" defer></script>
+<script src="../../assets/maat/maat-read-data.js?v=20261223d" defer></script>
+<script src="../../assets/maat/maat-read.js?v=20261223d" data-page="chain-maps" defer></script>
 </body>
 </html>

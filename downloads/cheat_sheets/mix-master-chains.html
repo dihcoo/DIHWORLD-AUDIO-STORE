@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mix and Master Core — DIHWorld Audio Cheat Sheets</title>
+  <meta name="description" content="Make translation, tonal balance, and low-end decisions with a consistent reference workflow.">
+  <link rel="stylesheet" href="sheet.css?v=20261223d">
+  <link rel="stylesheet" href="../../assets/maat/maat.css?v=20261223d">
+</head>
+<body>
+<main>
+  <section id="intro" class="lead">
+    <p class="eyebrow">DIHWORLD AUDIO · CORE CHAINS</p>
+    <h1>Mix and Master Core</h1>
+    <p>Make translation, tonal balance, and low-end decisions with a consistent reference workflow.</p><p class="inc"><strong>Included:</strong> MA&#x27;AT, MONOLITH, SPHYNX, PLATINUM, ANKH</p>
+    <div class="links"><a class="button" href="DIH_Mix_Master_Core_Chains_20260908.pdf" download>Download the PDF</a><a class="button" href="../../manuals/#cheat-sheets" target="_top">All cheat sheets</a></div>
+    <div class="maat maat-row"><label class="maat-follow"><input type="checkbox" data-maat-follow checked><span>Ma’at follows me and reads each section</span></label></div>
+  </section>
+  <section id="mixbus">
+    <h2>1. Mix Bus Translation</h2>
+    <div class="chain"><span>MA&#x27;AT</span><i aria-hidden="true">→</i><span>MONOLITH</span><i aria-hidden="true">→</i><span>SPHYNX</span></div>
+    <p>Establish tonal balance before weight. Start SPHYNX gently, match gain after every processor, and compare against bypass.</p>
+  </section>
+  <section id="safety">
+    <h2>2. Master Revision Safety</h2>
+    <div class="chain"><span>MA&#x27;AT</span><i aria-hidden="true">→</i><span>SPHYNX</span><i aria-hidden="true">→</i><span>PLATINUM</span><i aria-hidden="true">→</i><span>ANKH</span></div>
+    <p>Use MA&#x27;AT only for a defined imbalance. SPHYNX sets the level, PLATINUM supplies master-bus character, and ANKH contains the final peaks.</p>
+  </section>
+  <section id="lowend">
+    <h2>3. Low-End Decision Pass</h2>
+    <div class="chain"><span>MA&#x27;AT</span><i aria-hidden="true">→</i><span>MONOLITH</span><i aria-hidden="true">→</i><span>SPHYNX</span></div>
+    <p>Alternate with reference checks. Make one low-frequency decision per pass, verify in mono, then level-match before printing.</p>
+  </section>
+  <section id="before">
+    <h2>Before you commit</h2>
+    <p>Starting-point guidance: gain-match every stage, bypass-check the routing, and tune for the source and arrangement.</p>
+  </section>
+  <footer>DIHWorld Audio · Mix and Master Core</footer>
+</main>
+<!-- DIH close button v1 -->
+<style>
+.dih-close{position:fixed;top:14px;right:14px;z-index:2147483000;width:44px;height:44px;padding:0;display:grid;place-items:center;border-radius:50%;border:1px solid #f0c96b;background:rgba(7,16,15,.92);color:#f0c96b;cursor:pointer;box-shadow:0 4px 18px rgba(0,0,0,.5);-webkit-tap-highlight-color:transparent}
+.dih-close svg{width:18px;height:18px;display:block}
+.dih-close:hover,.dih-close:focus-visible{background:#f0c96b;color:#07100f;outline:none}
+.dih-close:focus-visible{box-shadow:0 0 0 3px rgba(240,201,107,.45)}
+.masthead{padding-right:calc(clamp(18px,4vw,68px) + 60px)}
+@media (max-width:720px){.dih-close{top:10px;right:10px;width:40px;height:40px}}
+@media print{.dih-close{display:none}}
+</style>
+<button type="button" class="dih-close" id="dih-close" aria-label="Close this page and go back" title="Close (Esc)"><svg viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M3 3l12 12M15 3L3 15"/></svg></button>
+<script>
+(function(){var b=document.getElementById("dih-close");if(!b)return;var home="../../index.html",hops=0;
+window.addEventListener("hashchange",function(){hops++;});
+function ref(){try{var r=document.referrer;if(!r)return null;var u=new URL(r);return(u.origin===location.origin&&u.pathname!==location.pathname)?r:null;}catch(e){return null;}}
+function go(){var r=ref();if(r){if(hops===0&&history.length>1){history.back();}else{location.assign(r);}return;}location.assign(new URL(home,location.href).href);}
+b.addEventListener("click",go);
+document.addEventListener("keydown",function(e){if(e.key!=="Escape"||e.defaultPrevented)return;var a=document.activeElement;if(a&&/^(INPUT|TEXTAREA|SELECT)$/.test(a.tagName))return;go();});
+})();
+</script>
+<script src="../../assets/js/dih-doc-viewer.js?v=20261223d" defer></script>
+<script src="../../assets/maat/maat-data.js?v=20261223d" defer></script>
+<script src="../../assets/maat/maat.js?v=20261223d" defer></script>
+<script src="../../assets/maat/maat-read-data.js?v=20261223d" defer></script>
+<script src="../../assets/maat/maat-read.js?v=20261223d" data-page="sheet-mix-master-chains" defer></script>
+</body>
+</html>
