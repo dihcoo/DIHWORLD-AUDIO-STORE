@@ -4581,70 +4581,64 @@
       "VST3"
     ],
     "placement": "Bus Preferred",
-    "placementNote": "tone balance and dispersal field; secondary gold vocal-first dot",
-    "description": "Field-tone balancer with intensity, tilt, power, and optional Flower of Life dispersal.",
+    "placementNote": "tone balance, nine-by-seven Solfeggio and harmonic support, and optional dispersal",
+    "description": "Field-tone processor with nine Solfeggio anchors from 174 to 963 Hz and seven Phi-weighted harmonic bands. Intensity shapes the band cascade; Tilt selects a range and steers field balance.",
     "parameters": [
       {
         "id": "INTENSITY",
         "name": "Intensity",
-        "type": "Float"
+        "type": "Float (0.00-1.00; step 0.01; default 0.618)"
       },
       {
         "id": "TILT",
         "name": "Tilt",
-        "type": "Float"
+        "type": "Float (0.00-1.00; step 0.01; default 0.50)"
       },
       {
         "id": "POWER",
         "name": "Power",
-        "type": "Bool"
+        "type": "Bool (Off / On; default On)"
       },
       {
         "id": "gainmatch",
         "name": "Gain Match",
-        "type": "Bool"
+        "type": "Bool (Off / On; default Off)"
       },
       {
         "id": "FLOWER_DISPERSAL",
         "name": "Flower of Life Dispersal",
-        "type": "Bool"
+        "type": "Bool (Off / On; default Off)"
       },
       {
         "id": "channelmode",
         "name": "Channel Mode",
-        "type": "Choice"
+        "type": "Choice (Mono / Stereo / Dual Mono; default Stereo)"
       },
       {
         "id": "dualmonolink",
         "name": "Dual Mono Link",
-        "type": "Choice"
+        "type": "Choice (Linked / Independent; default Linked)"
       }
     ],
     "presets": [
-      "NIGHT BALANCE [Stereo]",
-      "LUNAR LIFT [Stereo]",
-      "SOLAR REVEAL [Stereo]",
-      "VELVET BODY [Stereo]",
-      "SHADOW DEPTH [Stereo]",
-      "AIR LIFT REVEAL [Stereo]",
-      "MASTER SUPPORT [Stereo]",
-      "FLOWER BLOOM [Stereo]",
-      "NIGHT BALANCE [Mono]",
-      "LUNAR LIFT [Mono]",
-      "SOLAR REVEAL [Mono]",
-      "VELVET BODY [Mono]",
-      "SHADOW DEPTH [Mono]",
-      "AIR LIFT REVEAL [Mono]",
-      "MASTER SUPPORT [Mono]",
-      "MAXIMUM TILT [Mono]",
-      "NIGHT BALANCE [Dual Mono]",
-      "LUNAR LIFT [Dual Mono]",
-      "SOLAR REVEAL [Dual Mono]",
-      "VELVET BODY [Dual Mono]",
-      "SHADOW DEPTH [Dual Mono]",
-      "AIR LIFT REVEAL [Dual Mono]",
-      "MASTER SUPPORT [Dual Mono]",
-      "MAXIMUM TILT [Dual Mono]"
+      "Solfeggio 1 - 174 Hz",
+      "Solfeggio 2 - 285 Hz",
+      "Solfeggio 3 - 396 Hz",
+      "Solfeggio 4 - 417 Hz",
+      "Solfeggio 5 - 528 Hz",
+      "Solfeggio 6 - 639 Hz",
+      "Solfeggio 7 - 741 Hz",
+      "Solfeggio 8 - 852 Hz",
+      "Solfeggio 9 - 963 Hz",
+      "Balanced",
+      "Gentle Bright",
+      "Strong Bright",
+      "Warm Body",
+      "Dark",
+      "Air",
+      "Light Master",
+      "Flower Bloom",
+      "Maximum Bright"
     ],
     "meters": [],
     "channelMode": true,
@@ -4655,30 +4649,75 @@
       "assets/auset_bg.png"
     ],
     "presetDescriptions": {
-      "NIGHT BALANCE [Stereo]": "NIGHT BALANCE [Stereo] — Quiet balanced tone. Uses restrained Intensity and a darker Tilt for a quieter, deeper field. Factory recipe: Intensity 38%, Tilt 50%, Flower Dispersal off. Stereo variant: keep the linked center intact and audition width in the full mix.",
-      "LUNAR LIFT [Stereo]": "LUNAR LIFT [Stereo] — Gentle bright lift. Raises Tilt toward an open lift while keeping Intensity controlled. Factory recipe: Intensity 58%, Tilt 58%, Flower Dispersal off. Stereo variant: keep the linked center intact and audition width in the full mix.",
-      "SOLAR REVEAL [Stereo]": "SOLAR REVEAL [Stereo] — Strong bright reveal. Uses high Intensity/Tilt for an assertive reveal; match output before committing. Factory recipe: Intensity 86%, Tilt 86%, Flower Dispersal off. Stereo variant: keep the linked center intact and audition width in the full mix.",
-      "VELVET BODY [Stereo]": "VELVET BODY [Stereo] — Soft warm body. Tilts the field toward soft body and away from a sharp top. Factory recipe: Intensity 50%, Tilt 24%, Flower Dispersal off. Stereo variant: keep the linked center intact and audition width in the full mix.",
-      "SHADOW DEPTH [Stereo]": "SHADOW DEPTH [Stereo] — Dark, deeper tone. Uses restrained Intensity and a darker Tilt for a quieter, deeper field. Factory recipe: Intensity 62%, Tilt 24%, Flower Dispersal off. Stereo variant: keep the linked center intact and audition width in the full mix.",
-      "AIR LIFT REVEAL [Stereo]": "AIR LIFT REVEAL [Stereo] — Full-strength air lift. Raises Tilt toward an open lift while keeping Intensity controlled. Factory recipe: Intensity 100%, Tilt 74%, Flower Dispersal off. Stereo variant: keep the linked center intact and audition width in the full mix.",
-      "MASTER SUPPORT [Stereo]": "MASTER SUPPORT [Stereo] — Subtle master support. Provides moderate Intensity/Tilt support for a master or bus rather than a special effect. Factory recipe: Intensity 40%, Tilt 62%, Flower Dispersal off. Stereo variant: keep the linked center intact and audition width in the full mix.",
-      "FLOWER BLOOM [Stereo]": "FLOWER BLOOM [Stereo] — Maximum rich bloom. The canonical Flower Bloom demonstration engages Flower of Life Dispersal with both Intensity and Tilt fully open. Factory recipe: Intensity 100%, Tilt 100%, Flower Dispersal on. Stereo variant: keep the linked center intact and audition width in the full mix.",
-      "NIGHT BALANCE [Mono]": "NIGHT BALANCE [Mono] — Quiet balanced tone. Uses restrained Intensity and a darker Tilt for a quieter, deeper field. Factory recipe: Intensity 38%, Tilt 50%, Flower Dispersal off. Mono variant: collapse the field and use it as a center-focused insert.",
-      "LUNAR LIFT [Mono]": "LUNAR LIFT [Mono] — Gentle bright lift. Raises Tilt toward an open lift while keeping Intensity controlled. Factory recipe: Intensity 58%, Tilt 58%, Flower Dispersal off. Mono variant: collapse the field and use it as a center-focused insert.",
-      "SOLAR REVEAL [Mono]": "SOLAR REVEAL [Mono] — Strong bright reveal. Uses high Intensity/Tilt for an assertive reveal; match output before committing. Factory recipe: Intensity 86%, Tilt 86%, Flower Dispersal off. Mono variant: collapse the field and use it as a center-focused insert.",
-      "VELVET BODY [Mono]": "VELVET BODY [Mono] — Soft warm body. Tilts the field toward soft body and away from a sharp top. Factory recipe: Intensity 50%, Tilt 24%, Flower Dispersal off. Mono variant: collapse the field and use it as a center-focused insert.",
-      "SHADOW DEPTH [Mono]": "SHADOW DEPTH [Mono] — Dark, deeper tone. Uses restrained Intensity and a darker Tilt for a quieter, deeper field. Factory recipe: Intensity 62%, Tilt 24%, Flower Dispersal off. Mono variant: collapse the field and use it as a center-focused insert.",
-      "AIR LIFT REVEAL [Mono]": "AIR LIFT REVEAL [Mono] — Full-strength air lift. Raises Tilt toward an open lift while keeping Intensity controlled. Factory recipe: Intensity 100%, Tilt 74%, Flower Dispersal off. Mono variant: collapse the field and use it as a center-focused insert.",
-      "MASTER SUPPORT [Mono]": "MASTER SUPPORT [Mono] — Subtle master support. Provides moderate Intensity/Tilt support for a master or bus rather than a special effect. Factory recipe: Intensity 40%, Tilt 62%, Flower Dispersal off. Mono variant: collapse the field and use it as a center-focused insert.",
-      "MAXIMUM TILT [Mono]": "MAXIMUM TILT [Mono] — Maximum bright tilt. Sets AUSET’s intensity/tilt field for a named tonal direction. Mono variant: collapse the field and use it as a center-focused insert.",
-      "NIGHT BALANCE [Dual Mono]": "NIGHT BALANCE [Dual Mono] — Quiet balanced tone. Uses restrained Intensity and a darker Tilt for a quieter, deeper field. Factory recipe: Intensity 38%, Tilt 50%, Flower Dispersal off. Dual-mono variant: preserve independent left/right decisions for asymmetric sources.",
-      "LUNAR LIFT [Dual Mono]": "LUNAR LIFT [Dual Mono] — Gentle bright lift. Raises Tilt toward an open lift while keeping Intensity controlled. Factory recipe: Intensity 58%, Tilt 58%, Flower Dispersal off. Dual-mono variant: preserve independent left/right decisions for asymmetric sources.",
-      "SOLAR REVEAL [Dual Mono]": "SOLAR REVEAL [Dual Mono] — Strong bright reveal. Uses high Intensity/Tilt for an assertive reveal; match output before committing. Factory recipe: Intensity 86%, Tilt 86%, Flower Dispersal off. Dual-mono variant: preserve independent left/right decisions for asymmetric sources.",
-      "VELVET BODY [Dual Mono]": "VELVET BODY [Dual Mono] — Soft warm body. Tilts the field toward soft body and away from a sharp top. Factory recipe: Intensity 50%, Tilt 24%, Flower Dispersal off. Dual-mono variant: preserve independent left/right decisions for asymmetric sources.",
-      "SHADOW DEPTH [Dual Mono]": "SHADOW DEPTH [Dual Mono] — Dark, deeper tone. Uses restrained Intensity and a darker Tilt for a quieter, deeper field. Factory recipe: Intensity 62%, Tilt 24%, Flower Dispersal off. Dual-mono variant: preserve independent left/right decisions for asymmetric sources.",
-      "AIR LIFT REVEAL [Dual Mono]": "AIR LIFT REVEAL [Dual Mono] — Full-strength air lift. Raises Tilt toward an open lift while keeping Intensity controlled. Factory recipe: Intensity 100%, Tilt 74%, Flower Dispersal off. Dual-mono variant: preserve independent left/right decisions for asymmetric sources.",
-      "MASTER SUPPORT [Dual Mono]": "MASTER SUPPORT [Dual Mono] — Subtle master support. Provides moderate Intensity/Tilt support for a master or bus rather than a special effect. Factory recipe: Intensity 40%, Tilt 62%, Flower Dispersal off. Dual-mono variant: preserve independent left/right decisions for asymmetric sources.",
-      "MAXIMUM TILT [Dual Mono]": "MAXIMUM TILT [Dual Mono] — Maximum bright tilt. Sets AUSET’s intensity/tilt field for a named tonal direction. Dual-mono variant: preserve independent left/right decisions for asymmetric sources."
+      "Solfeggio 1 - 174 Hz": "Selects Solfeggio step 1, anchored at 174 Hz. Intensity starts at 62%; Flower of Life Dispersal is off. All seven Phi-weighted harmonic bands follow this anchor.",
+      "Solfeggio 2 - 285 Hz": "Selects Solfeggio step 2, anchored at 285 Hz. Intensity starts at 62%; Flower of Life Dispersal is off. All seven Phi-weighted harmonic bands follow this anchor.",
+      "Solfeggio 3 - 396 Hz": "Selects Solfeggio step 3, anchored at 396 Hz. Intensity starts at 62%; Flower of Life Dispersal is off. All seven Phi-weighted harmonic bands follow this anchor.",
+      "Solfeggio 4 - 417 Hz": "Selects Solfeggio step 4, anchored at 417 Hz. Intensity starts at 62%; Flower of Life Dispersal is off. All seven Phi-weighted harmonic bands follow this anchor.",
+      "Solfeggio 5 - 528 Hz": "Selects Solfeggio step 5, anchored at 528 Hz. Intensity starts at 62%; Flower of Life Dispersal is off. All seven Phi-weighted harmonic bands follow this anchor.",
+      "Solfeggio 6 - 639 Hz": "Selects Solfeggio step 6, anchored at 639 Hz. Intensity starts at 62%; Flower of Life Dispersal is off. All seven Phi-weighted harmonic bands follow this anchor.",
+      "Solfeggio 7 - 741 Hz": "Selects Solfeggio step 7, anchored at 741 Hz. Intensity starts at 62%; Flower of Life Dispersal is off. All seven Phi-weighted harmonic bands follow this anchor.",
+      "Solfeggio 8 - 852 Hz": "Selects Solfeggio step 8, anchored at 852 Hz. Intensity starts at 62%; Flower of Life Dispersal is off. All seven Phi-weighted harmonic bands follow this anchor.",
+      "Solfeggio 9 - 963 Hz": "Selects Solfeggio step 9, anchored at 963 Hz. Intensity starts at 62%; Flower of Life Dispersal is off. All seven Phi-weighted harmonic bands follow this anchor.",
+      "Balanced": "Balanced field start. Factory recipe: Intensity 0.382, Tilt 0.500, Flower Dispersal off. The selected channel mode is controlled by the single mode cycle button.",
+      "Gentle Bright": "Gentle bright lift. Factory recipe: Intensity 0.580, Tilt 0.580, Flower Dispersal off. The selected channel mode is controlled by the single mode cycle button.",
+      "Strong Bright": "Assertive bright reveal. Factory recipe: Intensity 0.860, Tilt 0.860, Flower Dispersal off. The selected channel mode is controlled by the single mode cycle button.",
+      "Warm Body": "Soft body with a darker field tilt. Factory recipe: Intensity 0.500, Tilt 0.236, Flower Dispersal off. The selected channel mode is controlled by the single mode cycle button.",
+      "Dark": "Deeper tonal starting point. Factory recipe: Intensity 0.618, Tilt 0.236, Flower Dispersal off. The selected channel mode is controlled by the single mode cycle button.",
+      "Air": "Full-strength air lift. Factory recipe: Intensity 1.000, Tilt 0.741, Flower Dispersal off. The selected channel mode is controlled by the single mode cycle button.",
+      "Light Master": "Moderate master or bus support. Factory recipe: Intensity 0.404, Tilt 0.618, Flower Dispersal off. The selected channel mode is controlled by the single mode cycle button.",
+      "Flower Bloom": "Flower of Life Dispersal demonstration. Factory recipe: Intensity 1.000, Tilt 1.000, Flower Dispersal on. The selected channel mode is controlled by the single mode cycle button.",
+      "Maximum Bright": "Full-range bright setting; dispersal off. Factory recipe: Intensity 1.000, Tilt 1.000, Flower Dispersal off. The selected channel mode is controlled by the single mode cycle button."
+    },
+    "harmonicModel": {
+      "solfeggioAnchorsHz": [
+        174,
+        285,
+        396,
+        417,
+        528,
+        639,
+        741,
+        852,
+        963
+      ],
+      "harmonicBandCount": 7,
+      "phiBandWeights": [
+        1.0,
+        0.618033989,
+        0.381966011,
+        0.236067978,
+        0.145898034,
+        0.090169944,
+        0.055728091
+      ],
+      "bandRule": "Harmonic band n is n times the selected Solfeggio anchor, for n 1 through 7.",
+      "rangePresetIntensity": 0.62,
+      "presetGroups": {
+        "solfeggioRanges": [
+          "Solfeggio 1 - 174 Hz",
+          "Solfeggio 2 - 285 Hz",
+          "Solfeggio 3 - 396 Hz",
+          "Solfeggio 4 - 417 Hz",
+          "Solfeggio 5 - 528 Hz",
+          "Solfeggio 6 - 639 Hz",
+          "Solfeggio 7 - 741 Hz",
+          "Solfeggio 8 - 852 Hz",
+          "Solfeggio 9 - 963 Hz"
+        ],
+        "suggestedMasteringAssistantSettings": [
+          "Balanced",
+          "Gentle Bright",
+          "Strong Bright",
+          "Warm Body",
+          "Dark",
+          "Air",
+          "Light Master",
+          "Flower Bloom",
+          "Maximum Bright"
+        ]
+      },
+      "modeControl": "One cycle button changes Mono, Stereo, and Dual Mono without triplicating these choices in the editor preset menu.",
+      "crownTickMarks": 7
     }
   },
   {
