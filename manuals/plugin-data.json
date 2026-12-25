@@ -4718,6 +4718,11 @@
       },
       "modeControl": "One cycle button changes Mono, Stereo, and Dual Mono without triplicating these choices in the editor preset menu.",
       "crownTickMarks": 7
+    },
+    "channelModeBehavior": {
+      "mono": "Folds the input to a centered signal before processing and keeps the output centered.",
+      "stereo": "Processes a linked Mid/Side pair, then decodes back to left and right.",
+      "dualMono": "Processes left and right independently. Dual Mono Link selects linked or independent lane Gain Match when Gain Match is enabled."
     }
   },
   {
