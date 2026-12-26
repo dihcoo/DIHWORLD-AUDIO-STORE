@@ -4189,7 +4189,7 @@
       "VST3"
     ],
     "placement": "Insert Safe",
-    "placementNote": "tube color; vocal clarity required",
+    "placementNote": "Start on a bus to keep the source clean. Use a track insert when printing an effect.",
     "description": "Phi-based tube color processor with input, drive, energy, balance, focus, output, and Flower of Life dispersal tied to its illuminated tube field.",
     "parameters": [
       {
@@ -4249,14 +4249,15 @@
       }
     ],
     "presets": [
-      "Canon Clear",
-      "Warm Filament",
-      "NETER LOW GROWL",
-      "Memphis Grit",
-      "Vocal Copper Edge",
-      "Bus Tube Glue",
-      "Drum Ember Forge",
-      "Ra Saturation"
+      "Default",
+      "Warm",
+      "Low Growl",
+      "Grit",
+      "Vocal Edge",
+      "Bus Glue",
+      "Drum Drive",
+      "Bright Saturation",
+      "Drum Punch"
     ],
     "meters": [],
     "channelMode": true,
@@ -4267,14 +4268,15 @@
       "Assets/Ptah.png"
     ],
     "presetDescriptions": {
-      "Canon Clear": "Canon Clear — Clean tube start. Returns the tube stage to a clean reference with low Drive and stable Balance.",
-      "Warm Filament": "Warm Filament — Gentle tube warmth. Adds gentle filament warmth without asking the output control to create the effect.",
-      "NETER LOW GROWL": "NETER LOW GROWL — Growling low saturation.",
-      "Memphis Grit": "Memphis Grit — Rough gritty edge. Raises Drive/Energy for a rougher Memphis-style edge while Focus limits the mess.",
-      "Vocal Copper Edge": "Vocal Copper Edge — Vocal tube edge. Puts tube edge around a vocal center for articulation and body.",
-      "Bus Tube Glue": "Bus Tube Glue — Bus tube glue. Uses moderate Drive and Balance for bus glue rather than a single-source distortion.",
-      "Drum Ember Forge": "Drum Ember Forge — Hot drum drive. Forges drum transients with controlled tube energy and a firm center.",
-      "Ra Saturation": "Ra Saturation — Bright rich saturation. Sets a named tube/filament color with Drive, Energy, Balance, and Focus in a controlled relationship."
+      "Default": "Default — Start here for gentle color and clear attacks.",
+      "Warm": "Warm — Add warmth to a vocal or instrument group.",
+      "Low Growl": "Low Growl — Emphasize the weight and sustain of bass notes.",
+      "Grit": "Grit — Give percussion or an instrument bus a rougher edge.",
+      "Vocal Edge": "Vocal Edge — Bring out consonants and definition on a vocal bus.",
+      "Bus Glue": "Bus Glue — Add subtle tube color to a mix bus while keeping the vocal clear.",
+      "Drum Drive": "Drum Drive — Push drums harder for a dense, saturated return.",
+      "Bright Saturation": "Bright Saturation — Bring upper harmonics forward on a darker source.",
+      "Drum Punch": "Drum Punch — Keep the snare attack clear with less drive than Drum Drive."
     }
   },
   {

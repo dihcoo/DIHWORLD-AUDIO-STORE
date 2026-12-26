@@ -38,6 +38,12 @@ const specialFlows = {
 };
 
 const specialWorkflows = {
+  PTAHTUBE: [
+    "Route clean tracks to a drum or mix bus and insert PTAHTUBE on that bus.",
+    "Try Drum Punch for snare attack, Drum Drive for a denser return or Bus Glue for a lighter mix.",
+    "For bus-only processing, route the signal through the bus once. For parallel color, blend the return with the dry path.",
+    "Match loudness against bypass. Use a track insert when you want to print the effect."
+  ],
   DIH_ROUTING_STUDIO: [
     "Open the workflow page (see the Documents chapter) in any browser, or insert DIH Routing Studio on any track in Logic Pro to see the same page in the plug-in window.",
     "Pick the modules you plan to use from the ten: ANUBIS, TEHUTI, DrumKrushGlue, MARIANA, MONOLITH, Drum Morpher, SacredVerb, LookOut, SILVER and NTRPL.",
@@ -224,7 +230,7 @@ function renderChapter() {
         <div><span>Sidechain</span><strong>${selected.sidechain ? "Supported" : "Main input"}</strong></div>
         <div><span>Channel modes</span><strong>${selected.channelMode ? "Selectable" : "Host managed"}</strong></div>
       </div>
-      <div class="canon-note"><strong>DIH operating law</strong><p>Begin from Canon Reset or a purpose-matched preset. Compare at equal loudness, adjust one system at a time, and judge the result in the full arrangement—not in solo alone.</p></div>`);
+      <div class="canon-note"><strong>DIH operating law</strong><p>Begin from ${selected.id === "PTAHTUBE" ? "Default" : "Canon Reset"} or a purpose-matched preset. Compare at equal loudness, adjust one system at a time, and judge the result in the full arrangement—not in solo alone.</p></div>`);
   } else if (activeChapter === "flow") {
     const flow = specialFlows[selected.id] || ["INPUT", "CORE ENGINE", "HARMONIC CONTROL", "MIX", "OUTPUT"];
     const illustration = sidechainIllustrations[selected.id] ? `<figure class="routing"><img src="${sidechainIllustrations[selected.id]}" alt="${name} sidechain routing diagram"><figcaption>Cyan marks the host detector/key path. It controls the target processor and is not mixed into the audible output.</figcaption></figure>` : "";
@@ -235,7 +241,7 @@ function renderChapter() {
     const body = selected.meters.length ? `<div class="meter-table">${selected.meters.map((meter) => `<div><strong>${escapeHtml(meter.display)}</strong><span>${escapeHtml(meter.measures)}</span><p>${escapeHtml(meter.reading)}</p></div>`).join("")}</div>` : `<div class="canon-note">No nonstandard reactive display requires a separate interpretation guide. Standard host and input/output meters retain their conventional meaning.</div>`;
     chapterContent.innerHTML = chapterFrame("04", "ANALYZER & METERING", "Read the interface correctly", `${body}<p class="fineprint">Meters observe; they do not improve audio by themselves. Bypass-match, check mono where relevant, and investigate sustained warnings before changing controls.</p>`);
   } else if (activeChapter === "presets") {
-    const body = selected.presets.length ? `<ol class="preset-list">${selected.presets.map((preset, index) => `<li><span>${String(index).padStart(2, "0")}</span><strong>${escapeHtml(preset)}</strong><p>${escapeHtml(presetPurpose(selected, preset))}</p></li>`).join("")}</ol>` : `<div class="canon-note">No named factory preset list is currently published for this processor. Use Reset and the parameter map as your starting point.</div>`;
+    const body = selected.presets.length ? `<ol class="preset-list">${selected.presets.map((preset, index) => `<li><span>${String(selected.id === "PTAHTUBE" ? index + 1 : index).padStart(2, "0")}</span><strong>${escapeHtml(preset)}</strong><p>${escapeHtml(presetPurpose(selected, preset))}</p></li>`).join("")}</ol>` : `<div class="canon-note">No named factory preset list is currently published for this processor. Use Reset and the parameter map as your starting point.</div>`;
     chapterContent.innerHTML = chapterFrame("05", "FACTORY PRESETS", "Purpose-built starting points", body);
   } else if (activeChapter === "workflows") {
     const fallback = [`Insert ${selected.name} at its recommended ${selected.placement.toLowerCase()} position.`, "Load Canon Reset or the closest factory preset and establish level-matched bypass.", `Use ${selected.parameters.slice(0, 3).map((p) => p.name).join(", ")} to shape the result.`, "Automate only after the static sound works in the full arrangement."];
@@ -276,7 +282,7 @@ familyFilter.addEventListener("change", () => {
   list.scrollTop = 0;
 });
 
-fetch("plugin-data.json?v=20261223-eleven")
+fetch("plugin-data.json?v=20261226-ptahtube")
   .then((response) => {
     if (!response.ok) throw new Error(`HTTP ${response.status}`);
     return response.json();
