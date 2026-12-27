@@ -3876,7 +3876,7 @@
       "VST3"
     ],
     "placement": "Creative Transform",
-    "placementNote": "instrument/drum function",
+    "placementNote": "Drum track or drum bus. Optional mastering support on macOS with Gentle Mix Bus. A slow silver pulse indicates a recognized master or mix bus during safe playback.",
     "description": "Drum impact and placement processor whose base progression and hit calls turn performance energy into an audible stadium-response field.",
     "parameters": [
       {
