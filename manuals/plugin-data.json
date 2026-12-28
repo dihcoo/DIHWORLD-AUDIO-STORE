@@ -8187,12 +8187,24 @@
     ],
     "meters": [
       {
-        "display": "CLIP DRIVE",
-        "measures": "Percentage readout of how hard the output stage is being driven"
+        "display": "INPUT",
+        "measures": "Audio-derived input RMS level"
       },
       {
-        "display": "Prism visualizer",
-        "measures": "Width, motion and focus state drawn as a prism"
+        "display": "SIDE ENERGY",
+        "measures": "Audio-derived side-signal energy"
+      },
+      {
+        "display": "OUTPUT",
+        "measures": "Audio-derived output RMS level"
+      },
+      {
+        "display": "CLIP DRIVE",
+        "measures": "Peak proximity to the output ceiling; not a true-peak reading"
+      },
+      {
+        "display": "Field Path ribbons and portrait",
+        "measures": "Sting changes spread, Venom changes motion, and Focus converges the ribbons; all three affect the portrait"
       }
     ],
     "channelMode": true,
