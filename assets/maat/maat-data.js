@@ -101,7 +101,7 @@ window.MAAT_CLIPS = {
  },
  "sec-contact": {
   "title": "Contact",
-  "text": "Need a person? Email freqflowcoo@icloud.com. The team can help you choose plugins, find a manual, or sort out an account question.",
+  "text": "Need a person? Email info@dihworldaudio.com. The team can help you choose plugins, find a manual, or sort out an account question.",
   "keys": "contact email support human person phone talk team problem",
   "link": "#contact",
   "label": "Contact the team"

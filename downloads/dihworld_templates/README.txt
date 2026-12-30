@@ -11,4 +11,4 @@ This customer pack includes routing workflow guides and a preset recall map:
 - Seven Main Buses - Core Mix Routing
 
 Documentation: https://www.dihworldaudio.com/#documentation
-Questions and support: freqflowcoo@icloud.com
+Questions and support: info@dihworldaudio.com
