@@ -60,3 +60,23 @@
 .maat-pause{display:none!important}.maat-float.live.mine .maat-fly>svg:not(.maat-ring){display:none}.maat-float.live.mine .maat-fly>.maat-pause{display:block!important}
 @media(max-width:560px){.maat-fly{width:48px;height:48px}.maat-tag{min-height:44px;padding:8px 13px}.maat-float.mine .maat-tag:not(.maat-stop){display:none}}
 @media(prefers-reduced-motion:reduce){.maat-float,.maat-tag{transition:none!important}.maat-float.live .maat-fly{animation:none}}
+/* Collapsible voice-settings strip: section picker, voice picker, speed slider, identity note. */
+.maat-controls{position:fixed;left:16px;bottom:16px;z-index:2147481500;max-width:min(360px,calc(100vw - 32px))}
+.maat-controls-details{background:var(--mk);border:1px solid rgba(230,185,93,.5);border-radius:14px;box-shadow:0 10px 28px rgba(0,0,0,.45);overflow:hidden;color:var(--mt)}
+.maat-controls-summary{list-style:none;display:flex;align-items:center;gap:8px;padding:10px 14px;font-size:13px!important;font-weight:700;color:var(--mg);cursor:pointer}
+.maat-controls-summary::-webkit-details-marker{display:none}
+.maat-controls-summary::before{content:"\25B8";display:inline-block;transition:transform .18s ease;color:var(--mg)}
+.maat-controls-details[open] .maat-controls-summary::before{transform:rotate(90deg)}
+.maat-controls-details[open] .maat-controls-summary{border-bottom:1px solid rgba(230,185,93,.22)}
+.maat-controls-body{padding:12px 14px 14px;display:flex;flex-direction:column;gap:10px;max-height:60vh;overflow:auto}
+.maat-controls-field{display:flex;flex-direction:column;gap:4px;font-size:12px;color:var(--mm)}
+.maat-controls-input{min-height:36px;padding:6px 10px;border:1px solid rgba(230,185,93,.35);border-radius:8px;background:#141914;color:var(--mt);font-size:14px}
+.maat-controls-rate{display:flex;align-items:center;gap:10px}
+.maat-controls-rate input[type=range]{flex:1;accent-color:var(--mg);min-height:28px}
+.maat-controls-rate-out{min-width:48px;font-variant-numeric:tabular-nums;font-size:13px;color:var(--mm)}
+.maat-controls-btn{min-height:40px;padding:8px 14px;border:1px solid var(--mg);border-radius:999px;background:transparent;color:var(--mt);font-size:13px!important;font-weight:600;cursor:pointer;align-self:flex-start}
+.maat-controls-btn:hover,.maat-controls-input:hover{border-color:var(--mc)}
+.maat-controls-note{font-size:12px;color:var(--mm);line-height:1.45}
+.maat-controls-identity{margin:6px 0 0;padding-top:10px;font-size:12px;color:var(--mm);line-height:1.5;border-top:1px solid rgba(230,185,93,.15)}
+@media(max-width:560px){.maat-controls{left:12px;bottom:12px;max-width:calc(100vw - 24px)}}
+@media print{.maat-controls{display:none!important}}
