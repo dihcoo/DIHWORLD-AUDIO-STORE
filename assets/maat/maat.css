@@ -27,6 +27,11 @@
 .maat-ask input::placeholder{color:#a8a396}
 .maat-hear{min-height:44px;margin:14px 0 0;padding:8px 16px 8px 12px;display:inline-flex;align-items:center;gap:8px;border:1px solid #a98233;border-radius:999px;background:#0b0f0d;color:#f4ead2;font-size:15px!important;font-weight:600;cursor:pointer}
 .maat-hear svg{width:18px;height:18px;color:#e6b95d}
+/* Per-section injected link: quiet secondary. The global panel and floating avatar remain the prominent entry points. */
+.maat-hear[data-maat-read]{min-height:0;margin:16px 0 0;padding:8px 2px;display:inline-block;border:0;border-radius:0;background:transparent;color:#b9b3a5;font-size:13px!important;font-weight:500;text-decoration:underline;text-decoration-color:rgba(230,185,93,.45);text-underline-offset:4px;cursor:pointer}
+.maat-hear[data-maat-read]:hover{color:#f4ead2;text-decoration-color:#e6b95d}
+.maat-hear[data-maat-read]:focus-visible{outline:2px solid #50dfd4;outline-offset:3px;border-radius:3px}
+@media(max-width:560px){.maat-hear[data-maat-read]{padding:10px 2px;font-size:14px!important}}
 .maat button:hover,.maat-link:hover{border-color:var(--mc,#50dfd4)}
 .maat button:focus-visible,.maat input:focus-visible,.maat a:focus-visible{outline:3px solid #50dfd4;outline-offset:2px}
 .maat-welcome{display:flex;gap:26px;align-items:flex-start;padding:38px clamp(20px,6vw,88px);background:#0b0f0d;border-block:1px solid rgba(230,185,93,.35);color:var(--mt)}
